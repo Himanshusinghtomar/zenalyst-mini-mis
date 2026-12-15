@@ -11,7 +11,7 @@ Source: [TRD](design/trd.html), [HLD](design/hld.html), [LLD](design/lld.html).
 | B05 — Monthly MIS | Posting/bank/voucher cutoffs, full-gross outstanding, vendor ranking (§6; FR-05) | July metrics within ₹1, target exact paise; opening invoices and future-voucher cutoff tests | Complete |
 | B06 — Dashboard and publication | Exact exports, month-filtered offline dashboard, coherent versioned bundle (§2/7/9; FR-06/07) | Official command; repeat output hashes; dashboard/export parity; failure preserves prior generation | Complete |
 | B07 — Optional AI rules | Typed DSL, compile/cache, deterministic execution and field lineage (§8; FR-09) | Changed rules tests; 874 July rows field comparison; unsupported rules diagnosed; provider-independent tests | Complete: live NVIDIA sample and exact 874-row comparison |
-| B08 — Release checks | Developer validation CLI, Docker, README, concise design note, complete run evidence (§10–12; FR-08/10) | Fresh-state run; all months; no-key offline core; documented limitations; recording checklist | Ready locally: GitHub publication pending; Docker/recording unverified |
+| B08 — Release checks | Developer validation CLI, Docker, README, concise design note, complete run evidence (§10–12; FR-08/10) | Fresh-state run; all months; no-key offline core; documented limitations; recording checklist | Private GitHub repository published; CI passed; Docker/recording unverified |
 
 ## Quality gate for every batch
 
@@ -23,7 +23,7 @@ Source: [TRD](design/trd.html), [HLD](design/hld.html), [LLD](design/lld.html).
 
 ## Scope of authorization
 
-Implementation is now authorized by the user's follow-up. Email sending, repository publication and assignment submission remain separate candidate actions. The optional bonus may need provider credentials at runtime; core must never need them.
+Implementation and private GitHub publication are authorized by the user's follow-ups. Email sending and assignment submission remain separate candidate actions. The optional bonus may need provider credentials at runtime; core must never need them.
 
 ## Current verified milestone
 
@@ -51,7 +51,7 @@ B07 uses the NVIDIA provider to compile a restricted JSON plan and applies it lo
 
 ## Remaining release evidence
 
-Docker is not installed in this environment, so its packaging path is provided but unexecuted. A candidate-owned screen recording, remote repository visibility and email submission are separate remaining actions. Hidden October and future 50-client scale remain unverified. August/September outputs are generated, but no answer keys were supplied for those months.
+Docker is not installed in this environment, so its packaging path is provided but unexecuted. The [private repository](https://github.com/Himanshusinghtomar/zenalyst-mini-mis) and pushed implementation commit `1950477` are verified; its [initial GitHub Actions run](https://github.com/Himanshusinghtomar/zenalyst-mini-mis/actions/runs/49588879406) passed. A candidate-owned screen recording and email submission remain separate actions. Hidden October and future 50-client scale remain unverified. August/September outputs are generated, but no answer keys were supplied for those months.
 
 
 ## B07 verification details

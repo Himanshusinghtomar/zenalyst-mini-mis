@@ -2,6 +2,8 @@
 
 Start with [the detailed HTML run guide](how-to-run.html). GitHub displays HTML as source; clone/download the repository and open this file locally for the formatted guide.
 
+Private repository: [Himanshusinghtomar/zenalyst-mini-mis](https://github.com/Himanshusinghtomar/zenalyst-mini-mis). Its [initial CI run](https://github.com/Himanshusinghtomar/zenalyst-mini-mis/actions/runs/49588879406) passed; original-data comparisons are recorded locally because confidential inputs are supplied separately.
+
 Suggested review order:
 
 1. Run the core command against the separately supplied data folder.

@@ -1,5 +1,5 @@
 {
-  "scope": "B01\u2013B07 implemented; private GitHub handover prepared locally",
+  "scope": "B01–B07 implemented; private GitHub handover published",
   "python": "3.12.13",
   "engine_version": "0.1.0+0eb01d744cb0",
   "checks": {
@@ -26,8 +26,15 @@
     "additional live modified-rules compilation"
   ],
   "publication": {
-    "status": "ready locally; remote repository creation pending",
-    "intended_owner": "Himanshusinghtomar",
-    "intended_visibility": "private"
+    "status": "published; initial implementation commit verified remotely",
+    "repository": "https://github.com/Himanshusinghtomar/zenalyst-mini-mis",
+    "owner": "Himanshusinghtomar",
+    "visibility": "private",
+    "implementation_commit": "1950477ea5f9172d93cfac02e2e57b8286b824c9",
+    "ci": {
+      "status": "success",
+      "run_url": "https://github.com/Himanshusinghtomar/zenalyst-mini-mis/actions/runs/49588879406",
+      "scope": "Formatting, lint, tests without confidential source inputs, and tracked credential scanning"
+    }
   }
 }

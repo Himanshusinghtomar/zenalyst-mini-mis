@@ -4,6 +4,8 @@ A local, explainable reconciliation pipeline for SAP invoices, Tally bank-book v
 
 [Detailed HTML run guide](docs/how-to-run.html) · [Reviewer guide](docs/REVIEWER_GUIDE.md) · [Implementation batches](docs/BATCHES.md) · [Visual batch board](docs/batches.html) · [Code quality and design decisions](docs/QUALITY.md)
 
+Private repository: [Himanshusinghtomar/zenalyst-mini-mis](https://github.com/Himanshusinghtomar/zenalyst-mini-mis). [GitHub Actions](https://github.com/Himanshusinghtomar/zenalyst-mini-mis/actions) checks formatting, lint, tests and outgoing credentials. Reviewers need repository access to clone or download it.
+
 ## Run the core
 
 Install Python 3.12 or newer. From this checkout:
@@ -154,7 +156,7 @@ See [the HTML run guide](docs/how-to-run.html) for setup, data placement, output
 
 Matching uses bounded group search and evidence heuristics. Oversized or tied cases remain unresolved instead of being guessed. A full operator review workflow and in-place source corrections are not implemented. Accepted decisions are persisted with evidence; the current implementation does not persist every rejected candidate. Normalization is re-run per snapshot, so extending the input may provide new evidence; reproducibility means the same complete inputs, engine and settings yield the same exports, not that historical interpretation can never improve.
 
-SQLite is the single-client local baseline. The supplied design documents explain the PostgreSQL/tenant/worker evolution for 50 clients; that future scale has not been benchmarked. Repository publication is an explicitly authorized handover step. The application does not send hiring emails or submit the assignment. GitHub publication is being prepared separately under the user’s authorization.
+SQLite is the single-client local baseline. The supplied design documents explain the PostgreSQL/tenant/worker evolution for 50 clients; that future scale has not been benchmarked. Repository publication is an explicitly authorized handover step. The application does not send hiring emails or submit the assignment. The private GitHub repository is published under the user’s authorization; the initial implementation passed GitHub Actions.
 
 
 ## Review package
