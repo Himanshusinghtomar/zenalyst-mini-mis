@@ -1,0 +1,17 @@
+{
+  "provider": "nvidia",
+  "base_url": "https://integrate.api.nvidia.com/v1",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "sample_rules_live_compilation": "passed",
+  "bonus_comparison": "874 exact rows / 7866 exact fields",
+  "reviewed_plan_offline_replay": "all four scored files byte-identical",
+  "changed_rules_tests": "offline category, threshold and reference-format mutations passed",
+  "live_variant": "not measured; changed-rule behavior tested offline",
+  "credentials_in_artifacts": false,
+  "transactions_sent_to_model": false,
+  "approved_payload": [
+    "supplied rules text",
+    "SAP party IDs/names/types",
+    "supported schema"
+  ]
+}

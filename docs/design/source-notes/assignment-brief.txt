@@ -1,0 +1,411 @@
+=== PAGE 1 ===
+We don't expect you to ﬁnish all of it. Whatever share you do complete, you should understand it
+clearly and own all of it. In the review we'll go through every part you submit, so a working half that
+you can fully explain beats a complete solution you can't.
+0 1 The problem
+Zenalyst builds AI agents for ﬁnance teams. One of our clients, a mid-size construction company, keeps its
+numbers in three places:
+SAP holds its sales and purchase invoices.
+Tally holds the payment and receipt vouchers the accounts team records.
+The bank statement shows the money that actually moved.
+At every month end, the accounts team spends days matching these three by hand before the CFO gets
+the MIS report. Your job is to automate that. Link each invoice to its voucher and its bank line, ﬂag
+whatever doesn't match, and calculate the month's MIS numbers. Then show them on a simple dashboard.
+There is no single right design. We care about how accurate your output is, and how you got there.
+02 How the money ﬂows
+Every rupee leaves a trail across the three systems. Reconciliation means following that trail.
+1. SAP: an invoice is raised. A sales invoice is for a customer, and a purchase invoice comes from a
+vendor. It carries the net amount, GST and the gross amount.
+2. Tally: when money moves, the accounts team records a voucher in the bank book. A Receipt brings
+money in, and a Payment sends it out. The amount is usually the gross amount minus TDS (tax
+deducted at source).
+3. Bank: the money actually moves and shows up as a line on the statement. It can be a day or more
+after the Tally date, and the description is whatever the other side's bank sent.
+ZENALYST T H E  A I  W O R K F O R C E  F O R  M O D E R N  F I N A N C E
+T A K E - H O M E  A S S I G N M E N T
+Mini MIS Dashboard
+Build a small system that takes a company's data from SAP, Tally and its bank,
+reconciles them, and produces the monthly MIS numbers a CFO reads. Your
+score comes from how accurate your output is on a month of data you have
+never seen.
+F O R
+Backend, full stack, data
+T I M E  A L LO W E D
+2 days (48 hours)
+S C O R E D  O N
+Accuracy (100 + 30 bonus)
+I S S U E D
+December 2026
+ZENALYST  ·  Take-home assignment: Mini MIS Dashboard  ·  Conﬁdential, for candidate use only 1 / 9
+
+=== PAGE 2 ===
+Some records have no partner in the other systems. Salaries, GST, rent and loan payments appear in Tally
+and the bank but not in SAP. Bank charges and interest start at the bank, and show up in Tally only if
+someone books them.
+Worked example 1 · one invoice, one receipt
+Source Record What it shows
+SAP 9000045131 , INV-2113,
+posted 21.05.2026
+Kanchi Educational Society. Net ₹13,89,607.00 + GST ₹2,50,129.26 =
+gross ₹16,39,736.26
+Tally RCT-0417 , 4-Jul-26 Ledger "Kanchi Edu Society", narration "against Inv 2113, TDS
+deducted", Debit 16,11,944.26
+Bank T26070400053 , 04/07/2026 "RTGS CR-KARB0626117-KANCHI EDUCATIONAL SOC INV-2113", Credit
+1611944.26
+The customer deducted TDS of 2% on the net amount: 2% of ₹13,89,607 is ₹27,792 (rounded to the rupee),
+and ₹16,39,736.26 minus ₹27,792 is ₹16,11,944.26. Notice that the same customer has three different names
+across the three ﬁles. This gives two links: 9000045131  to RCT-0417 , and RCT-0417  to T26070400053 .
+Worked example 2 · one bank credit, two invoices
+Source Record What it shows
+Bank T26070600055 , 06/07/2026 "RTGS CR-...-TUNGABHADRA BUILDERS L INV 2103 INV 2140", Credit
+2261146.70
+Tally RCT-0419  and RCT-0420 ,
+6-Jul-26
+Two receipts: 12,37,185.02 against Inv 2103, and 10,23,961.68 against Inv
+2140. Together they add up to the bank credit.
+SAP INV-2103 and INV-2140 Gross ₹12,58,516.02 and ₹10,41,616.68, each less 2% TDS on its net
+amount
+This gives four links: each invoice to its voucher, and each voucher to the same bank line. Sometimes the
+team records a combined payment as one voucher instead. Then one voucher links to several invoices.
+Worked example 3 · a vendor payment
+Source Record What it shows
+SAP 5100078278 , SBC/897/26-27 Sri Balaji Cements Pvt Ltd, a purchase. Net ₹1,90,814.34, gross
+₹2,44,242.36
+Tally PMT-1791 , 2-Jul-26 Ledger "Balaji Cements (Sri)", "against bill no SBC/897/26-27", Credit
+2,44,051.36
+Bank T26070300007 , 03/07/2026 "RTGS DR-HDFC0966203-BALAJI CEMENTS", Debit 244051.36, one
+day after the voucher
+The company deducted TDS of 0.1% on this materials purchase (₹191). The rate differs by type of vendor,
+and working out which rate applies is part of the job. These examples are the easy cases. Many records
+have missing or mistyped references, and you'll have to match those on party, amount and date.
+ZENALYST  ·  Take-home assignment: Mini MIS Dashboard  ·  Conﬁdential, for candidate use only 2 / 9
+
+=== PAGE 3 ===
+0 3 Your data
+You get three CSV ﬁles for July to September 2026, plus an answer key for July so you can check your
+work, the opening bank balance on 1 July, and a README explaining the ﬁles and the answer key's
+conventions. We keep October 2026 back as the hidden test month.
+File Source Rows / month Key columns ID column
+sap_invoices.csv SAP ~290 Posting Date, Document No, Document Type
+(Sales / Purchase), Customer/Vendor ID,
+Customer/Vendor Name, Reference, Net
+Amount, GST Amount, Gross Amount, Due Date
+Also includes ~300 invoices from before July
+that were still open on 1 July.
+Document
+No
+tally_vouchers.csv Tally ~260 Date, Voucher Type (Receipt / Payment /
+Journal), Voucher No, Party Ledger, Narration,
+Debit, Credit
+Voucher
+No
+bank_statement.csv Bank ~325 Txn Date, Value Date, Description, Ref / Cheque
+No, Debit, Credit, Balance, Txn ID
+Txn ID
+answer_key_july/ Our
+answers
+– The matches.csv , exceptions.csv  and
+mis_summary.json  we expect for July
+–
+The data is messy on purpose, as real client data is. Among other things, you'll ﬁnd:
+Dates in three formats, sometimes different between ﬁles for the same transaction.
+One bank credit that settles several invoices, and invoices paid in two parts.
+References that are missing, mistyped or only in the narration (for example, "NEFT/INV-2231 PART").
+Party names written differently in each system ("Sri Balaji Cements Pvt Ltd", "BALAJI CEMENTS").
+Bank charges and TDS, so the amount received is slightly less than the invoice.
+Duplicate vouchers, and bank lines with no entry in the books at all.
+Part of the job is ﬁnding these yourself. We don't give you a full list.
+What the ﬁles look like
+These are real rows from the pack, the same records as in the worked examples above.
+sap_invoices.csv
+Posting Date,Document No,Document Type,Customer/Vendor ID,Customer/Vendor Name,Reference,Net Amount,GST Amount,G
+ross Amount,Due Date
+21.05.2026,9000045131,Sales,C10061,Kanchi Educational Society,INV-2113,1389607.00,250129.26,1639736.26,05.07.202
+6
+06.06.2026,5100078278,Purchase,V20104,Sri Balaji Cements Pvt Ltd,SBC/897/26-27,190814.34,53428.02,244242.36,06.0
+7.2026
+tally_vouchers.csv · Debit is money in and Credit is money out, with Indian digit grouping
+Date,Voucher Type,Voucher No,Party Ledger,Narration,Debit,Credit
+2-Jul-26,Payment,PMT-1791,Balaji Cements (Sri),Being payment to Balaji Cements (Sri) against bill no SBC/897/26-
+27,,"2,44,051.36"
+4-Jul-26,Receipt,RCT-0417,Kanchi Edu Society,"Recd from Kanchi Edu Society against Inv 2113, TDS deducted","16,1
+1,944.26",
+ZENALYST  ·  Take-home assignment: Mini MIS Dashboard  ·  Conﬁdential, for candidate use only 3 / 9
+
+=== PAGE 4 ===
+bank_statement.csv
+Txn Date,Value Date,Description,Ref / Cheque No,Debit,Credit,Balance,Txn ID
+03/07/2026,03/07/2026,RTGS DR-HDFC0966203-BALAJI CEMENTS,HDFCR2607032589356459,244051.36,,39306356.52,T260703000
+07
+04/07/2026,04/07/2026,RTGS CR-KARB0626117-KANCHI EDUCATIONAL SOC INV-2113,KARBN2607044941106778,,1611944.26,3242
+8694.35,T26070400053
+The pack also has a README that explains each ﬁle and the conventions used in the July answer key. Read
+it before you start.
+0 4 What to build
+1. Ingest all three ﬁles into a database (Postgres or SQLite), using a schema you design. Running the
+import twice must not create duplicates.
+2. Reconcile. Link SAP invoices to Tally vouchers, and Tally vouchers to bank lines, so that each invoice
+can be traced to the money. Links can be one-to-one, one-to-many or many-to-many. Every link
+records why it was made.
+3. Flag exceptions: records with no match, duplicates, amount differences, and anything your system
+isn't sure about.
+4. Calculate the MIS numbers for each month, using the deﬁnitions below.
+5. Show them on a dashboard with a month ﬁlter. The dashboard must show the same numbers as your
+output ﬁles. It doesn't need to look polished.
+6. Run with one command. Ours will be:
+run --input <folder with the three CSVs> --output <folder>
+Output ﬁles (this is what we score)
+File One row per Columns
+matches.csv Link between two
+records
+match_id  (shared by all links in one group), left_source ,
+left_id , right_source , right_id , match_type  (exact /
+fuzzy / review), confidence  (0 to 1), reason
+exceptions.csv Flagged record source , record_id , exception_type  (unmatched / duplicate /
+amount_mismatch / needs_review), note
+mis_summary.json Month The ﬁgures in the next table, keyed by month ( "2026-10" )
+Sources are written as sap , tally  or bank , and IDs are the ID columns from the data table above. The
+July answer key shows the exact format.
+Here is what the July answer key holds for the worked examples, so you can see the exact shape we score.
+matches.csv · one row per link; all links from one payment share a match_id
+match_id,left_source,left_id,right_source,right_id,match_type,confidence,reason
+M00038,sap,9000045131,tally,RCT-0417,exact,1.0,Reference INV-2113 in narration
+M00038,tally,RCT-0417,bank,T26070400053,exact,1.0,"Same amount, party and date window"
+M00044,tally,RCT-0419,bank,T26070600055,fuzzy,0.8,One bank line for several vouchers
+M00045,tally,RCT-0420,bank,T26070600055,fuzzy,0.8,One bank line for several vouchers
+ZENALYST  ·  Take-home assignment: Mini MIS Dashboard  ·  Conﬁdential, for candidate use only 4 / 9
+
+=== PAGE 5 ===
+exceptions.csv · one row per ﬂagged record, with a note a ﬁnance person can act on
+source,record_id,exception_type,note
+bank,T26071700170,unmatched,Bank charge not booked in Tally
+tally,PMT-1841,duplicate,Same payment entered twice (see PMT-1831)
+mis_summary.json · shortened here to two vendors
+{"2026-07": {"revenue": 49632299.0, "expenses": 40326028.86, "net_cash_flow": -19604077.61,
+  "closing_bank_balance": 16845922.39, "receivables_outstanding": 100053528.96, "payables_outstanding": 4564302
+7.69,
+  "top_5_vendors": [{"vendor": "Ravi Kumar Labour Contractor", "net_amount": 3833817.74},
+                    {"vendor": "Patil Bar Bending Works", "net_amount": 2980527.82}],
+  "unreconciled_count": 1, "unreconciled_amount": 590.0}}
+MIS deﬁnitions
+Figure Deﬁnition
+revenue Net amount (before GST) of SAP sales invoices posted in the month
+expenses Net amount of SAP purchase invoices posted in the month
+net_cash_flow Bank credits minus bank debits in the month
+closing_bank_balance Balance on the last bank line of the month
+receivables_outstanding Gross amount of sales invoices not fully received by month end
+payables_outstanding Gross amount of purchase invoices not fully paid by month end
+top_5_vendors Vendors by net purchase amount in the month, highest ﬁrst
+unreconciled_count ,
+unreconciled_amount
+Bank lines with no link to the books by month end
+All amounts are in rupees, rounded to 2 decimals. If a deﬁnition is unclear for a case you ﬁnd, choose an
+approach and write it down in your README.
+What good looks like at each step
+Step What good looks like Common traps
+Ingest Raw ﬁles are loaded as they are, then cleaned into tables
+you designed: parties, invoices, vouchers, bank lines and
+links. Dates and amounts are parsed into proper types.
+Keys and constraints stop duplicates when you re-run.
+Treating "16,11,944.26" as text. Parsing 4-
+Jul-26 and 04/07/2026 differently. One
+wide table for everything.
+Reconcile Matching runs in passes. The surest matches go ﬁrst
+(reference and amount), then fuzzier ones (party, amount
+within TDS, a date window). Each pass only looks at what is
+still unmatched. Every link records the rule that made it.
+Matching on amount alone, since two
+vendors can be paid the same amount
+on the same day. Forgetting TDS. Forcing
+a match when two candidates are
+equally likely.
+Exceptions Every record either has a link or an exception with a useful
+note. Ambiguous cases are marked review  instead of
+guessed.
+Flagging unpaid invoices as exceptions.
+Listing the same record twice under
+different types.
+MIS Each ﬁgure follows the deﬁnition exactly. A short test
+checks it against the July answer key.
+Using the Tally date where the deﬁnition
+says the bank, or the reverse. Counting
+GST in revenue.
+ZENALYST  ·  Take-home assignment: Mini MIS Dashboard  ·  Conﬁdential, for candidate use only 5 / 9
+
+=== PAGE 6 ===
+Step What good looks like Common traps
+Dashboard One page with a month ﬁlter. It shows the MIS ﬁgures, a
+trend across the three months, and the list of exceptions.
+Spending half a day on styling. Numbers
+that differ from the output ﬁles.
+Running it One command, a clear README, and settings such as ﬁle
+paths passed in rather than hard-coded.
+Code that only works on your laptop or
+only on the sample ﬁle names.
+0 5 Bonus: an AI rule engine +30
+Finance teams change their rules all the time: a new category, a different approval limit, a new way of
+writing references. Today each change means a developer rewrites code. For the bonus, build an engine
+where the rules are written in plain English, and the engine applies them whenever new data arrives.
+What the engine does
+1. Reads a rules ﬁle written in natural language. bonus/rules_sample.md  in the data pack is an example.
+2. When data arrives, converts every record (SAP invoices, Tally vouchers and bank lines) according to
+the rules, and stores it in one standard format the application can use.
+3. Writes the result to standard_records.csv  in the output folder.
+The standard format has ﬁxed columns, with one row per record:
+Column What it holds
+source sap , tally  or bank
+source_id The record's ID column (Document No, Voucher No or Txn ID)
+txn_date Date as YYYY-MM-DD
+party_id The customer or vendor ID from SAP, or blank
+direction in  or out
+amount Positive number with 2 decimals
+category As the rules say
+reference As the rules say
+flags As the rules say, sorted and separated by ";"
+An example. Under the sample rules, this bank line:
+03/07/2026,03/07/2026,RTGS DR-KKBK0285356-GANESH PLUMBING SUPPLI 636,HDFCR2607037923572907,810245.75,,37703000.4
+9,T26070300014
+becomes this standard record:
+source,source_id,txn_date,party_id,direction,amount,category,reference,flags
+bank,T26070300014,2026-07-03,V20129,out,810245.75,Materials,GPS/636/26-27,
+The engine had to work out three things. The truncated name is the vendor Ganesh Plumbing Supplies
+(V20129). "636" is that vendor's bill GPS/636/26-27. And a plumbing supplier counts as Materials under the
+rules.
+How we test it. The data pack has the sample rules and the expected July output, so you can check your
+engine. For scoring, we run it on the July to October data with a different rules ﬁle that you haven't seen.
+ZENALYST  ·  Take-home assignment: Mini MIS Dashboard  ·  Conﬁdential, for candidate use only 6 / 9
+
+=== PAGE 7 ===
+Categories, thresholds, reference formats and ﬂags will change, and new rules may be added. We compare
+your October output with ours, ﬁeld by ﬁeld. An engine that hard-codes the sample rules will score poorly.
+run --input <folder> --output <folder> --rules <rules file>
+You can use any model. Your engine reads the API key from an environment variable, and we'll run it with
+our own key.
+What we discuss in the review. None of this is scored automatically, but we'll ask about each point:
+Turning rules into code once: does the engine convert the rules into something it can run, such as
+code, SQL or JSON, and show it for a person to check before applying it the same way every time? An
+LLM call for every row is slow, costly and gives different results from run to run.
+Unclear rules: what happens when a rule is ambiguous or contradicts another one? Flagging it is
+better than guessing.
+New data: when new data arrives, is it processed without duplicating what's already stored?
+Rule changes: when the rules change, are the records re-processed? Can you show which rule
+produced each value?
+0 6 How we score
+Your score is based on accuracy. We run your system with the command above on the same ﬁles
+extended to 31 October and compare your output ﬁles with our answer key. The core assignment is worth
+100 points, and the bonus adds up to 30.
+What we measure How Points
+Reconciliation links F1 score of your links against ours (it rewards ﬁnding the right links and
+penalises wrong ones equally), multiplied by 40
+40
+Exceptions F1 score on record and exception type, multiplied by 20 20
+MIS ﬁgures Share of ﬁgures within ₹1 of ours, multiplied by 30. top_5_vendors  counts
+only if the vendors and their order are both right
+30
+Runs ﬁrst time Our command produces all three ﬁles with no help from us 10
+Core total 100
+Bonus · AI rule engine Field-by-ﬁeld accuracy of your October standard records under the hidden
+rules. Category, reference and ﬂags carry the most weight; a missing record
+scores zero
++30
+U N S U R E? F L AG I T
+A link you mark review  neither earns nor
+loses points. A wrong guess costs you, so ﬂag
+what you're unsure of instead of guessing.
+I F I T WO N' T S TA R T
+We'll tell you once, and you get 24 hours for
+one ﬁx. You lose the 10 "runs ﬁrst time" points
+but keep everything else.
+In the follow-up interview, you'll walk us through your solution and change a small part of it live. We'll also
+ask about your database design and how it would scale to 50 clients. You have to be able to explain your
+code for your score to count.
+ZENALYST  ·  Take-home assignment: Mini MIS Dashboard  ·  Conﬁdential, for candidate use only 7 / 9
+
+=== PAGE 8 ===
+07 A suggested plan for the two days
+This is a guide, not a rule. Get one month right end to end before you polish anything.
+When Focus Done when
+Day 1, ﬁrst half Read the brief and the README, and explore the data.
+Write down every kind of mess you ﬁnd. Design the
+schema.
+You can explain your tables and
+every date and amount format in the
+ﬁles.
+Day 1, second
+half
+Ingestion, plus the ﬁrst matching pass (exact reference
+and amount) for July.
+Your July links start to agree with the
+answer key.
+Day 2, ﬁrst half Fuzzy matching, exceptions and MIS ﬁgures. Compare
+against the July key and ﬁx the gaps.
+July output is close to the key, and
+the command runs end to end on all
+three months.
+Day 2, second
+half
+Dashboard, README, design note and screen recording.
+Then the bonus, if you have time.
+Everything on the submission list is
+ready.
+If you're short of time, hand in a smaller part that works and that you understand fully. That beats a larger
+part you can't explain.
+0 8 What to submit and the rules
+Submit within 2 days (48 hours) of receiving this, by replying to the email it came in.
+Rules
+Use any language, framework or tools, including ChatGPT, Claude and Copilot. We expect you to use AI.
+You still need to understand and explain everything you submit.
+It must run on a clean machine with one command. Docker is welcome but not required.
+The work must be your own. Don't share the data or the assignment.
+If something is unclear, reply to the email with your question. If we don't answer in time, make a
+reasonable assumption and write it in your README. We count that as part of the job.
+0 9 Glossary
+You don't need a ﬁnance background for this assignment. These are the terms that come up.
+Term Meaning
+MIS Management Information System: the monthly ﬁgures a CFO uses to run the business.
+Reconciliation Proving that two records of the same money agree, and explaining any difference.
+SAP, Tally Accounting software. In this assignment, SAP holds the invoices and Tally holds the bank
+book.
+A link to a Git repository (public, or shared with us)
+A README covering how to run it, your matching rules and why you chose them, and your assumptions
+A design note of one page or less: how your database is structured, which indexes you added and why,
+and what you would change to serve 50 clients with 10 lakh transactions a month each
+Your output ﬁles for July to September
+A screen recording of up to 5 minutes showing it running and the dashboard
+ZENALYST  ·  Take-home assignment: Mini MIS Dashboard  ·  Conﬁdential, for candidate use only 8 / 9
+
+=== PAGE 9 ===
+Term Meaning
+Voucher One entry in Tally. A Receipt is money in, a Payment is money out, and a Journal is a book
+adjustment.
+Bank book The company's own record of its bank account, kept in Tally. It should agree with the bank
+statement once timing is allowed for.
+GST Goods and Services Tax, added to the net amount to give the gross amount on an invoice.
+TDS Tax Deducted at Source. The payer keeps a small percentage of the net amount and pays
+it to the government, so the cash that moves is less than the invoice.
+Gross, net Net is the amount before GST. Gross is the amount including GST.
+NEFT, RTGS Bank transfers. RTGS is used for ₹2 lakh and above and carries a small bank charge.
+Cheque clearing A cheque takes a few days to reach the bank statement after it's written or deposited.
+RA bill Running Account bill: a construction contractor's periodic invoice for work done so far.
+Open item An invoice that hasn't been fully paid yet.
+Bank reconciliation
+statement (BRS)
+A list of items that explains the difference between the book balance and the bank
+balance on a date.
+Lakh, crore 1 lakh = 1,00,000. 1 crore = 1,00,00,000 (100 lakh).
+1 0 Frequently asked questions
+Can I use pandas, SQL or a spreadsheet for parts of this? Yes. The data must end up in a database you
+designed, and the whole ﬂow must run with one command. Inside that, use whatever you like.
+Do I need a frontend framework for the dashboard? No. Streamlit, a plain HTML page, Metabase or a
+notebook are all ﬁne. The numbers matter more than the look.
+Can I change the output format or column names? No. We score your ﬁles automatically, so they must
+match the format exactly. The July answer key is the reference.
+Should I use an LLM inside the solution? In the core assignment, only if it clearly helps, and the result
+must be the same every time you run it. The bonus rule engine is where we expect an LLM, to read the
+rules; once the rules are read, applying them should still be repeatable.
+What if I ﬁnd something in the data that the brief doesn't cover? Decide, write the decision in your
+README, and move on. Good judgement on unclear cases is part of what we're looking for.
+Will you look at my code, or only the score? Both. The score comes from accuracy, and the review call
+covers your code, schema and design note. You have to be able to explain everything you submit.
+Ofﬁce of CTO, Zenalyst Good luck. We look forward to seeing how you think.
+ZENALYST  ·  Take-home assignment: Mini MIS Dashboard  ·  Conﬁdential, for candidate use only 9 / 9

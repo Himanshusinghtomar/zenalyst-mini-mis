@@ -1,0 +1,13 @@
+#!/bin/sh
+# Run from a checkout without a virtual environment or package installation.
+set -eu
+PROJECT_ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ -n "${MIS_PYTHON:-}" ]; then
+    PYTHON_EXECUTABLE=$MIS_PYTHON
+elif command -v python3.12 >/dev/null 2>&1; then
+    PYTHON_EXECUTABLE=python3.12
+else
+    PYTHON_EXECUTABLE=python3
+fi
+export PYTHONPATH="$PROJECT_ROOT/src${PYTHONPATH:+:$PYTHONPATH}"
+exec "$PYTHON_EXECUTABLE" -m mini_mis "$@"

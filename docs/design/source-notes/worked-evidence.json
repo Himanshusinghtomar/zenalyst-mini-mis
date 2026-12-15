@@ -1,0 +1,177 @@
+[
+  {
+    "source": "sap",
+    "id": "9000045129",
+    "record": {
+      "Posting Date": "21.05.2026",
+      "Document No": "9000045129",
+      "Document Type": "Sales",
+      "Customer/Vendor ID": "C10061",
+      "Customer/Vendor Name": "Kanchi Educational Society",
+      "Reference": "INV-2113",
+      "Net Amount": "1389607.00",
+      "GST Amount": "250129.26",
+      "Gross Amount": "1639736.26",
+      "Due Date": "05.07.2026"
+    },
+    "july_edges": [
+      {
+        "match_id": "M00038",
+        "left_source": "sap",
+        "left_id": "9000045129",
+        "right_source": "tally",
+        "right_id": "RCT-0417",
+        "match_type": "exact",
+        "confidence": "1.0",
+        "reason": "Reference INV-2113 in narration"
+      }
+    ]
+  },
+  {
+    "source": "sap",
+    "id": "5100078276",
+    "record": {
+      "Posting Date": "06.06.2026",
+      "Document No": "5100078276",
+      "Document Type": "Purchase",
+      "Customer/Vendor ID": "V20104",
+      "Customer/Vendor Name": "Sri Balaji Cements Pvt Ltd",
+      "Reference": "SBC/897/26-27",
+      "Net Amount": "190814.34",
+      "GST Amount": "53428.02",
+      "Gross Amount": "244242.36",
+      "Due Date": "06.07.2026"
+    },
+    "july_edges": [
+      {
+        "match_id": "M00003",
+        "left_source": "sap",
+        "left_id": "5100078276",
+        "right_source": "tally",
+        "right_id": "PMT-1791",
+        "match_type": "exact",
+        "confidence": "1.0",
+        "reason": "Reference SBC/897/26-27 in narration"
+      }
+    ]
+  },
+  {
+    "source": "tally",
+    "id": "RCT-0424",
+    "record": {
+      "Date": "13-Jul-26",
+      "Voucher Type": "Receipt",
+      "Voucher No": "RCT-0424",
+      "Party Ledger": "Malabar Coast Properties",
+      "Narration": "Recd from Malabar Coast Properties against Inv 2118 (part payment), TDS deducted",
+      "Debit": "2,92,500.00",
+      "Credit": ""
+    },
+    "july_edges": [
+      {
+        "match_id": "M00077",
+        "left_source": "sap",
+        "left_id": "9000045140",
+        "right_source": "tally",
+        "right_id": "RCT-0424",
+        "match_type": "exact",
+        "confidence": "1.0",
+        "reason": "Reference INV-2118 in narration; part payment"
+      },
+      {
+        "match_id": "M00077",
+        "left_source": "tally",
+        "left_id": "RCT-0424",
+        "right_source": "bank",
+        "right_id": "T26071300102",
+        "match_type": "fuzzy",
+        "confidence": "0.8",
+        "reason": "Same transaction, amounts differ (see exceptions)"
+      }
+    ]
+  },
+  {
+    "source": "tally",
+    "id": "RCT-0433",
+    "record": {
+      "Date": "20-Jul-26",
+      "Voucher Type": "Receipt",
+      "Voucher No": "RCT-0433",
+      "Party Ledger": "Tungabhadra Builders",
+      "Narration": "Recd from Tungabhadra Builders against Inv 3105, TDS deducted",
+      "Debit": "4,50,716.82",
+      "Credit": ""
+    },
+    "july_edges": [
+      {
+        "match_id": "M00134",
+        "left_source": "sap",
+        "left_id": "9000045109",
+        "right_source": "tally",
+        "right_id": "RCT-0433",
+        "match_type": "fuzzy",
+        "confidence": "0.85",
+        "reason": "Party, amount (net of TDS) and date"
+      },
+      {
+        "match_id": "M00134",
+        "left_source": "tally",
+        "left_id": "RCT-0433",
+        "right_source": "bank",
+        "right_id": "T26072000172",
+        "match_type": "fuzzy",
+        "confidence": "0.8",
+        "reason": "Same transaction, amounts differ (see exceptions)"
+      }
+    ]
+  },
+  {
+    "source": "tally",
+    "id": "PMT-1888",
+    "record": {
+      "Date": "17-Jul-26",
+      "Voucher Type": "Payment",
+      "Voucher No": "PMT-1888",
+      "Party Ledger": "Deccan Paints",
+      "Narration": "Being payment to Deccan Paints against bill no DPC/426/26-27",
+      "Debit": "",
+      "Credit": "1,05,686.66"
+    },
+    "july_edges": [
+      {
+        "match_id": "M00114",
+        "left_source": "sap",
+        "left_id": "5100078281",
+        "right_source": "tally",
+        "right_id": "PMT-1888",
+        "match_type": "exact",
+        "confidence": "1.0",
+        "reason": "Reference DPC/426/26-27 in narration"
+      },
+      {
+        "match_id": "M00114",
+        "left_source": "tally",
+        "left_id": "PMT-1888",
+        "right_source": "bank",
+        "right_id": "T26071700152",
+        "match_type": "fuzzy",
+        "confidence": "0.8",
+        "reason": "Same transaction, amounts differ (see exceptions)"
+      }
+    ]
+  },
+  {
+    "source": "tally",
+    "id": "PMT-1841",
+    "record": {
+      "Date": "7-Jul-26",
+      "Voucher Type": "Payment",
+      "Voucher No": "PMT-1841",
+      "Party Ledger": "Navaratna Steel Mills",
+      "Narration": "Being payment to Navaratna Steel Mills against bill no NSRM/697/26-27",
+      "Debit": "",
+      "Credit": "74,912.95"
+    },
+    "july_edges": []
+  }
+]

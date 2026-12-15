@@ -1,0 +1,300 @@
+{
+  "cache_key": "a917f3c9b8d43eb9fc804232a1b707d7eb3f4b29e4dc731dc084a12120353bf0",
+  "compiler_version": "1",
+  "master_hash": "dd195a5fa04b9159c26cf862deb193a1e11aee1a3687526efbe5dbe3f7a6ac63",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "plan": {
+    "amount_basis": {
+      "bank": "cash",
+      "sap": "gross",
+      "tally": "cash"
+    },
+    "collections_category": "Collections",
+    "diagnostics": [],
+    "flags": [
+      {
+        "condition": {
+          "field": "is_cheque",
+          "operator": "eq",
+          "value": true
+        },
+        "name": "cheque",
+        "rule_id": "7"
+      },
+      {
+        "condition": {
+          "field": "amount_paise",
+          "operator": "gte",
+          "value": 100000000
+        },
+        "name": "high_value",
+        "rule_id": "7"
+      },
+      {
+        "condition": {
+          "all": [
+            {
+              "field": "party_id",
+              "operator": "not_blank",
+              "value": null
+            },
+            {
+              "field": "reference",
+              "operator": "blank",
+              "value": null
+            },
+            {
+              "any": [
+                {
+                  "field": "source",
+                  "operator": "eq",
+                  "value": "bank"
+                },
+                {
+                  "all": [
+                    {
+                      "field": "source",
+                      "operator": "eq",
+                      "value": "tally"
+                    },
+                    {
+                      "field": "voucher_type",
+                      "operator": "in",
+                      "value": [
+                        "Receipt",
+                        "Payment"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "name": "no_reference",
+        "rule_id": "7"
+      }
+    ],
+    "operating_categories": [
+      {
+        "category": "Bank charges",
+        "kind": "bank_charges",
+        "rule_id": "5"
+      },
+      {
+        "category": "Interest income",
+        "kind": "interest",
+        "rule_id": "5"
+      },
+      {
+        "category": "Payroll",
+        "kind": "payroll",
+        "rule_id": "5"
+      },
+      {
+        "category": "Statutory",
+        "kind": "tds",
+        "rule_id": "5"
+      },
+      {
+        "category": "Statutory",
+        "kind": "pf_esi",
+        "rule_id": "5"
+      },
+      {
+        "category": "Statutory",
+        "kind": "gst",
+        "rule_id": "5"
+      },
+      {
+        "category": "Rent",
+        "kind": "rent",
+        "rule_id": "5"
+      },
+      {
+        "category": "Finance cost",
+        "kind": "loan",
+        "rule_id": "5"
+      }
+    ],
+    "reference_policy": {
+      "purchase_template": "{prefix}/{number}/{year}",
+      "sales_template": "INV-{number}",
+      "same_party_only": true
+    },
+    "sales_category": "Revenue",
+    "unknown_category": "Uncategorized",
+    "vendor_categories": [
+      {
+        "category": "Materials",
+        "party_id": "V20104",
+        "rule_id": "5"
+      },
+      {
+        "category": "Materials",
+        "party_id": "V20107",
+        "rule_id": "5"
+      },
+      {
+        "category": "Materials",
+        "party_id": "V20111",
+        "rule_id": "5"
+      },
+      {
+        "category": "Materials",
+        "party_id": "V20115",
+        "rule_id": "5"
+      },
+      {
+        "category": "Materials",
+        "party_id": "V20118",
+        "rule_id": "5"
+      },
+      {
+        "category": "Materials",
+        "party_id": "V20122",
+        "rule_id": "5"
+      },
+      {
+        "category": "Materials",
+        "party_id": "V20125",
+        "rule_id": "5"
+      },
+      {
+        "category": "Materials",
+        "party_id": "V20129",
+        "rule_id": "5"
+      },
+      {
+        "category": "Materials",
+        "party_id": "V20133",
+        "rule_id": "5"
+      },
+      {
+        "category": "Materials",
+        "party_id": "V20136",
+        "rule_id": "5"
+      },
+      {
+        "category": "Materials",
+        "party_id": "V20140",
+        "rule_id": "5"
+      },
+      {
+        "category": "Materials",
+        "party_id": "V20143",
+        "rule_id": "5"
+      },
+      {
+        "category": "Materials",
+        "party_id": "V20147",
+        "rule_id": "5"
+      },
+      {
+        "category": "Materials",
+        "party_id": "V20150",
+        "rule_id": "5"
+      },
+      {
+        "category": "Materials",
+        "party_id": "V20154",
+        "rule_id": "5"
+      },
+      {
+        "category": "Subcontract",
+        "party_id": "V20211",
+        "rule_id": "5"
+      },
+      {
+        "category": "Subcontract",
+        "party_id": "V20214",
+        "rule_id": "5"
+      },
+      {
+        "category": "Subcontract",
+        "party_id": "V20218",
+        "rule_id": "5"
+      },
+      {
+        "category": "Subcontract",
+        "party_id": "V20221",
+        "rule_id": "5"
+      },
+      {
+        "category": "Subcontract",
+        "party_id": "V20225",
+        "rule_id": "5"
+      },
+      {
+        "category": "Subcontract",
+        "party_id": "V20228",
+        "rule_id": "5"
+      },
+      {
+        "category": "Subcontract",
+        "party_id": "V20232",
+        "rule_id": "5"
+      },
+      {
+        "category": "Equipment hire",
+        "party_id": "V20311",
+        "rule_id": "5"
+      },
+      {
+        "category": "Equipment hire",
+        "party_id": "V20314",
+        "rule_id": "5"
+      },
+      {
+        "category": "Equipment hire",
+        "party_id": "V20318",
+        "rule_id": "5"
+      },
+      {
+        "category": "Equipment hire",
+        "party_id": "V20321",
+        "rule_id": "5"
+      },
+      {
+        "category": "Professional fees",
+        "party_id": "V20411",
+        "rule_id": "5"
+      },
+      {
+        "category": "Professional fees",
+        "party_id": "V20414",
+        "rule_id": "5"
+      },
+      {
+        "category": "Professional fees",
+        "party_id": "V20418",
+        "rule_id": "5"
+      },
+      {
+        "category": "Professional fees",
+        "party_id": "V20421",
+        "rule_id": "5"
+      },
+      {
+        "category": "Professional fees",
+        "party_id": "V20425",
+        "rule_id": "5"
+      },
+      {
+        "category": "Logistics",
+        "party_id": "V20511",
+        "rule_id": "5"
+      },
+      {
+        "category": "Logistics",
+        "party_id": "V20514",
+        "rule_id": "5"
+      }
+    ],
+    "version": 1
+  },
+  "plan_hash": "27f00c14947b899e536824450555a71f09135a90cf83195596885871b8baadb9",
+  "prompt_hash": "c4f9c7c6fb8829633b7e848d980979529dfa3a8fd2a2b7930c466a968ec4d02b",
+  "provider": "nvidia",
+  "rules_hash": "a4b2781b94f8434136682be5e3f1336fd8631eeb04fb9101a49960ca7194bd8b"
+}

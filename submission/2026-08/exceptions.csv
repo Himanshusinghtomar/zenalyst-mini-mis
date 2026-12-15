@@ -1,0 +1,6 @@
+source,record_id,exception_type,note
+bank,T26081200447,unmatched,No unique supported counterpart; inspect source records and candidate evidence
+bank,T26081700479,unmatched,No unique supported counterpart; inspect source records and candidate evidence
+bank,T26082100562,unmatched,No unique supported counterpart; inspect source records and candidate evidence
+tally,PMT-2043,duplicate,Repeated payment entry; retained original PMT-2030
+tally,RCT-0497,unmatched,No unique supported counterpart; inspect source records and candidate evidence

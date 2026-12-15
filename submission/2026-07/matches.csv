@@ -1,0 +1,592 @@
+match_id,left_source,left_id,right_source,right_id,match_type,confidence,reason
+M43546d73bee80915,sap,5100078202,tally,PMT-1804,exact,1.000000,Reference DPC/424/26-27; cash allocated INR 149489.09
+Mc4044c0bdb9f25f6,sap,5100078203,tally,PMT-1882,fuzzy,0.850000,Party and cash target VST/706/26-27; cash allocated INR 78791.14
+Mcf64e97b5aa14c0f,sap,5100078206,tally,PMT-1800,fuzzy,0.850000,Party and cash target VST/710/26-27; cash allocated INR 197026.98
+Me4e4ec68a2a04d1e,sap,5100078208,tally,PMT-1816,fuzzy,0.850000,Party and cash target CFW/890/26-27; cash allocated INR 119056.18
+M966cb560237b3f80,sap,5100078211,tally,PMT-1831,exact,1.000000,Reference NSRM/697/26-27; cash allocated INR 74912.95
+M7e0ef1e2bdf15322,sap,5100078214,tally,PMT-1838,fuzzy,0.850000,Party and cash target RSR/511/26-27; cash allocated INR 186544.59
+M658190dfe95f2d7a,sap,5100078216,tally,PMT-1824,fuzzy,0.850000,Party and cash target SCH/488/26-27; cash allocated INR 335155.06
+Mde1e0a8b935b7fe3,sap,5100078219,tally,PMT-1867,fuzzy,0.850000,Party and cash target PTD/652/26-27; cash allocated INR 950565.99
+M74929eaa87da5a00,sap,5100078220,tally,PMT-1793,exact,1.000000,Reference GPS/636/26-27; cash allocated INR 810245.75
+M88da7f364071a489,sap,5100078221,tally,PMT-1849,exact,1.000000,Reference TTM/772/26-27; cash allocated INR 31318.25
+M7ee5b4edd68c5775,sap,5100078222,tally,PMT-1845,exact,1.000000,Reference SLSA/795/26-27; cash allocated INR 89130.74
+M69743c37ee0b4b5b,sap,5100078225,tally,PMT-1794,fuzzy,0.850000,Party and cash target RKLC/791/26-27; cash allocated INR 263326.56
+M95509d4cb1a9c7ed,sap,5100078228,tally,PMT-1859,exact,1.000000,Reference VST/712/26-27; cash allocated INR 998590.51
+M1857147426f89f08,sap,5100078231,tally,PMT-1814,fuzzy,0.850000,Party and cash target SDEC/360/26-27; cash allocated INR 107523.54
+Mb58e633c2fd10f78,sap,5100078232,tally,PMT-1879,exact,1.000000,Reference PLS/364/26-27; cash allocated INR 88445.01
+M0c0d5b16efe253c0,sap,5100078234,tally,PMT-1792,exact,1.000000,Reference SLSA/798/26-27; cash allocated INR 167330.15
+Md929888b94262b35,sap,5100078235,tally,PMT-1801,exact,1.000000,Reference SLSA/800/26-27; cash allocated INR 102913.60
+Md3657a277ff1a7d6,sap,5100078236,tally,PMT-1808,exact,1.000000,Reference MSW/713/26-27; cash allocated INR 749534.43
+M27387477fabee235,sap,5100078237,tally,PMT-1797,exact,1.000000,Reference PLS/365/26-27; cash allocated INR 320165.14
+M244e54a355bd116e,sap,5100078240,tally,PMT-1827,exact,1.000000,Reference SBC/887/26-27; cash allocated INR 48608.14
+M6c53bd5381a5c097,sap,5100078242,tally,PMT-1798,fuzzy,0.850000,Party and cash target PLS/367/26-27; cash allocated INR 220904.53
+M74f3085deadaefc0,sap,5100078243,tally,PMT-1858,exact,1.000000,Reference SBC/888/26-27; cash allocated INR 105746.88
+M70e80755671762fc,sap,5100078245,tally,PMT-1829,exact,1.000000,Reference MBB/856/26-27; cash allocated INR 904455.96
+Made25af0382895d0,sap,5100078246,tally,PMT-1877,fuzzy,0.850000,Party and cash target HEH/707/26-27; cash allocated INR 96804.56
+M5abf5992e34aeb40,sap,5100078248,tally,PMT-1802,fuzzy,0.850000,Party and cash target SLSA/804/26-27; cash allocated INR 325780.55
+M6c191492695a68cb,sap,5100078251,tally,PMT-1868,exact,1.000000,Reference PTD/655/26-27; cash allocated INR 258428.21
+Ma45dc8a31420f4c1,sap,5100078254,tally,PMT-1803,exact,1.000000,Reference GPS/640/26-27; cash allocated INR 136191.18
+M93f38e1243e297ea,sap,5100078257,tally,PMT-1806,exact,1.000000,Reference RKLC/795/26-27; cash allocated INR 751524.75
+M064d219e6f325d74,sap,5100078260,tally,PMT-1799,fuzzy,0.850000,Party and cash target SBC/891/26-27; cash allocated INR 57404.56
+M9ec96b6cff088440,sap,5100078263,tally,PMT-1863,exact,1.000000,Reference MBB/860/26-27; cash allocated INR 280688.83
+M095554a97487e57b,sap,5100078266,tally,PMT-1908,exact,1.000000,Reference SBC/893/26-27; cash allocated INR 230634.13
+M34ca448e6017a2d0,sap,5100078269,tally,PMT-1866,fuzzy,0.850000,Party and cash target HGAW/442/26-27; cash allocated INR 23148.69
+Mb0330a74b3cb9ad8,sap,5100078270,tally,PMT-1805,exact,1.000000,Reference PTD/656/26-27; cash allocated INR 66341.02
+M7c9c5c43209dc810,sap,5100078273,tally,PMT-1862,fuzzy,0.850000,Party and cash target KRMC/584/26-27; cash allocated INR 280743.87
+M3f24241c713ebc62,sap,5100078276,tally,PMT-1791,exact,1.000000,Reference SBC/897/26-27; cash allocated INR 244051.36
+M9b86af2f61ea8b18,sap,5100078278,tally,PMT-1904,exact,1.000000,Reference SLSA/805/26-27; cash allocated INR 120185.64
+Mca322d7ce383f009,sap,5100078280,tally,PMT-1809,exact,1.000000,Reference MSW/715/26-27; cash allocated INR 295930.30
+Mcb03737d1fc09b26,sap,5100078281,tally,PMT-1888,exact,1.000000,Reference DPC/426/26-27; cash allocated INR 105668.66
+M0e995f0aeed54186,sap,5100078283,tally,PMT-1825,fuzzy,0.850000,Party and cash target PLS/369/26-27; cash allocated INR 27113.17
+M4c422bfa87d8ef53,sap,5100078286,tally,PMT-1815,exact,1.000000,Reference PBBW/871/26-27; cash allocated INR 231319.16
+M7b328dbfecfd1d29,sap,5100078289,tally,PMT-1883,exact,1.000000,Reference SLSA/809/26-27; cash allocated INR 605946.13
+M8965b221e4c7b1de,sap,5100078291,tally,PMT-1909,exact,1.000000,Reference SBC/898/26-27; cash allocated INR 281091.37
+M15b4cbfd3375fa6e,sap,5100078292,tally,PMT-1828,exact,1.000000,Reference SBC/900/26-27; cash allocated INR 128344.21
+M0de1060f3d25239f,sap,5100078293,tally,PMT-1886,fuzzy,0.850000,Party and cash target MBB/863/26-27; cash allocated INR 219414.70
+Mb95fb36667761e32,sap,5100078294,tally,PMT-1899,fuzzy,0.850000,Party and cash target HEH/710/26-27; cash allocated INR 43861.98
+Mf9e9b2feb458df03,sap,5100078296,tally,PMT-1810,exact,1.000000,Reference MSW/719/26-27; cash allocated INR 141215.34
+M92f25d702be7a2a1,sap,5100078299,tally,PMT-1811,exact,1.000000,Reference MSW/720/26-27; cash allocated INR 443135.96
+M5aaffef9eb22c370,sap,5100078302,tally,PMT-1848,fuzzy,0.850000,Party and cash target HEH/712/26-27; cash allocated INR 94172.33
+M32c44549b5c69d8c,sap,5100078303,tally,PMT-1818,exact,1.000000,Reference SKE/351/26-27; cash allocated INR 116719.60
+Mfe635f3a95b5c634,sap,5100078304,tally,PMT-1836,fuzzy,0.850000,Party and cash target HEH/713/26-27; cash allocated INR 76697.42
+Ma133e17ed4fa2abb,sap,5100078307,tally,PMT-1832,exact,1.000000,Reference OSWS/470/26-27; cash allocated INR 54865.43
+M427e342d37bb2cb1,sap,5100078308,tally,PMT-1878,fuzzy,0.850000,Party and cash target RSR/513/26-27; cash allocated INR 183482.74
+M8feb1c3f0ca39f9b,sap,5100078311,tally,PMT-1837,fuzzy,0.850000,Party and cash target HEH/714/26-27; cash allocated INR 93348.48
+M447df9dd29dd9a7c,sap,5100078313,tally,PMT-1812,exact,1.000000,Reference MSW/724/26-27; cash allocated INR 357649.80
+Md7ffb178c8b94de5,sap,5100078316,tally,PMT-1842,exact,1.000000,Reference SLSA/812/26-27; cash allocated INR 124230.00
+M6914de9828a817ee,sap,5100078317,tally,PMT-1855,exact,1.000000,Reference BTS/886/26-27; cash allocated INR 236773.60
+M14e0485c167a3cb1,sap,5100078320,tally,PMT-1885,fuzzy,0.850000,Party and cash target KRMC/585/26-27; cash allocated INR 95432.09
+M446df9622b83aa58,sap,5100078321,tally,PMT-1915,exact,1.000000,Reference MBB/867/26-27; cash allocated INR 216866.54
+Me520d7acf518f9ff,sap,5100078323,tally,PMT-1819,fuzzy,0.850000,Party and cash target SKE/353/26-27; cash allocated INR 248659.00
+M4c7d939f661f7d0d,sap,5100078326,tally,PMT-1902,exact,1.000000,Reference SBC/901/26-27; cash allocated INR 110491.73
+M2c032f75b3466d7f,sap,5100078329,tally,PMT-1865,exact,1.000000,Reference GPS/641/26-27; cash allocated INR 173059.16
+M1857147426f89f08,sap,5100078330,tally,PMT-1814,fuzzy,0.850000,Party and cash target SDEC/364/26-27; cash allocated INR 74624.71
+Mcb02fcf37e31ae04,sap,5100078333,tally,PMT-1813,exact,1.000000,Reference MSW/726/26-27; cash allocated INR 77552.67
+Md2050f8e57693887,sap,5100078334,tally,PMT-1861,exact,1.000000,Reference SLSA/814/26-27; cash allocated INR 37964.34
+M71635d60a161eb05,sap,5100078336,tally,PMT-1889,fuzzy,0.850000,Party and cash target DPC/429/26-27; cash allocated INR 38282.72
+M3853cb1dd56de505,sap,5100078338,tally,PMT-1844,exact,1.000000,Reference SBC/905/26-27; cash allocated INR 601287.06
+Mcd9833268ce7e9af,sap,5100078340,tally,PMT-1830,exact,1.000000,Reference GPS/645/26-27; cash allocated INR 409599.11
+Mfbcceef69316cc80,sap,5100078343,tally,PMT-1857,fuzzy,0.850000,Party and cash target RSR/514/26-27; cash allocated INR 156928.79
+M30d29883464d4431,sap,5100078345,tally,PMT-1820,fuzzy,0.850000,Party and cash target NRL/893/26-27; cash allocated INR 43454.36
+M30b4b3f877b2cf38,sap,5100078348,tally,PMT-1906,exact,1.000000,Reference SCH/489/26-27; cash allocated INR 171121.85
+M6914de9828a817ee,sap,5100078350,tally,PMT-1855,exact,1.000000,Reference BTS/889/26-27; cash allocated INR 162753.83
+M317fb5a7bc4a8c15,sap,5100078352,tally,PMT-1930,exact,1.000000,Reference VST/713/26-27; cash allocated INR 202750.20
+M3795a6a952b78634,sap,5100078355,tally,PMT-1834,exact,1.000000,Reference MSW/729/26-27; cash allocated INR 199284.03
+Ma188d58fbff5739d,sap,5100078356,tally,PMT-1817,exact,1.000000,Reference CFW/892/26-27; cash allocated INR 463061.53
+Me0c514c9a46bac68,sap,5100078357,tally,PMT-1933,exact,1.000000,Reference AHS/881/26-27; cash allocated INR 89133.90
+M39a0075231b0e1be,sap,5100078359,tally,PMT-1892,fuzzy,0.850000,Party and cash target SVG/879/26-27; cash allocated INR 204429.37
+Mc0e0446b48e03749,sap,5100078360,tally,PMT-1870,fuzzy,0.850000,Party and cash target NSRM/701/26-27; cash allocated INR 167277.79
+M206065602526cf79,sap,5100078363,tally,PMT-1869,exact,1.000000,Reference PTD/659/26-27; cash allocated INR 163555.49
+M3af629ae244b6c7e,sap,5100078366,tally,PMT-1917,exact,1.000000,Reference SEC/612/26-27; cash allocated INR 99624.74
+Md2050f8e57693887,sap,5100078369,tally,PMT-1861,exact,1.000000,Reference SLSA/815/26-27; cash allocated INR 115172.65
+Mec349891ae930285,sap,5100078372,tally,PMT-1891,exact,1.000000,Reference BTS/892/26-27; cash allocated INR 100050.72
+M1d7820cc2c2a5746,sap,5100078374,tally,PMT-1887,exact,1.000000,Reference AHS/884/26-27; cash allocated INR 138150.33
+M4d8246b37ba15660,sap,5100078376,tally,PMT-1884,exact,1.000000,Reference SEC/615/26-27; cash allocated INR 72394.20
+M5db81065ed150573,sap,5100078378,tally,PMT-1957,fuzzy,0.850000,Party and cash target BTS/895/26-27; cash allocated INR 488865.29
+M2b31c9b78b301262,sap,5100078379,tally,PMT-1795,fuzzy,0.850000,Party and cash target RKLC/798/26-27; cash allocated INR 834090.73
+M55c64de233c1f809,sap,5100078381,tally,PMT-1959,exact,1.000000,Reference NSRM/703/26-27; cash allocated INR 251907.22
+M73d66f25efbc7f45,sap,5100078384,tally,PMT-1952,exact,1.000000,Reference KRMC/589/26-27; cash allocated INR 123578.82
+Mf85b35066034b019,sap,5100078385,tally,PMT-1833,fuzzy,0.850000,Party and cash target RKLC/800/26-27; cash allocated INR 671304.41
+M5fcfefca79ca463a,sap,5100078387,tally,PMT-1875,fuzzy,0.850000,Party and cash target PBBW/873/26-27; cash allocated INR 109476.81
+Mcf345ef42fe215ff,sap,5100078388,tally,PMT-1932,exact,1.000000,Reference MBB/870/26-27; cash allocated INR 58472.31
+M9d624000c9033c3c,sap,5100078390,tally,PMT-1821,exact,1.000000,Reference NRL/897/26-27; cash allocated INR 339977.29
+Med1d8aa6bd5ccd24,sap,5100078393,tally,PMT-1941,fuzzy,0.850000,Party and cash target RSR/516/26-27; cash allocated INR 157219.75
+M32d7ef09fbd57c09,sap,5100078394,tally,PMT-1860,exact,1.000000,Reference VST/717/26-27; cash allocated INR 141352.25
+M5e6128a9aa21c7fe,sap,5100078395,tally,PMT-1843,exact,1.000000,Reference MSW/730/26-27; cash allocated INR 187047.43
+Md552fb607168188c,sap,5100078396,tally,PMT-1911,exact,1.000000,Reference VST/719/26-27; cash allocated INR 35392.82
+M3367fa9f0baa9e8b,sap,5100078397,tally,PMT-1850,exact,1.000000,Reference SSS/835/26-27; cash allocated INR 195999.15
+Mef93f7597ab593a5,sap,5100078400,tally,PMT-1961,fuzzy,0.850000,Party and cash target SVG/880/26-27; cash allocated INR 51731.22
+M5dbd3098af13fede,sap,5100078403,tally,PMT-1945,fuzzy,0.850000,Party and cash target DPC/432/26-27; cash allocated INR 74374.09
+Ma5ebdccc718f3d75,sap,5100078404,tally,PMT-1936,fuzzy,0.850000,Party and cash target GPS/646/26-27; cash allocated INR 133372.36
+M899a142b5e424512,sap,5100078406,tally,PMT-1910,fuzzy,0.850000,Party and cash target SBC/906/26-27; cash allocated INR 110155.97
+M84512c30756b6293,sap,5100078407,tally,PMT-1966,fuzzy,0.850000,Party and cash target HEH/718/26-27; cash allocated INR 546327.92
+Mcf345ef42fe215ff,sap,5100078409,tally,PMT-1932,exact,1.000000,Reference MBB/874/26-27; cash allocated INR 238504.16
+M2477ccdd4717ed1c,sap,5100078412,tally,PMT-1987,exact,1.000000,Reference HGAW/444/26-27; cash allocated INR 266787.93
+M3af629ae244b6c7e,sap,5100078414,tally,PMT-1917,exact,1.000000,Reference SEC/619/26-27; cash allocated INR 261426.96
+Meec9e538211bf234,sap,5100078417,tally,PMT-1914,fuzzy,0.850000,Party and cash target KRMC/591/26-27; cash allocated INR 199075.24
+Mfa0964526fa68133,sap,5100078418,tally,PMT-1953,exact,1.000000,Reference KRMC/594/26-27; cash allocated INR 218718.33
+Ma1cace187051374d,sap,5100078419,tally,PMT-1900,fuzzy,0.850000,Party and cash target RSR/520/26-27; cash allocated INR 264463.28
+Md0a6e240ba09c0b5,sap,5100078422,tally,PMT-1807,exact,1.000000,Reference RKLC/801/26-27; cash allocated INR 599698.49
+M19144aac33405764,sap,5100078424,tally,PMT-1823,exact,1.000000,Reference SKE/357/26-27; cash allocated INR 320512.40
+M39b8656967ad9323,sap,5100078426,tally,PMT-1903,exact,1.000000,Reference VST/720/26-27; cash allocated INR 370687.26
+M06fc3f9526d3d719,sap,5100078427,tally,PMT-1934,exact,1.000000,Reference AHS/886/26-27; cash allocated INR 990692.15
+Me38312732a719e9e,sap,5100078429,tally,PMT-1955,exact,1.000000,Reference SEC/621/26-27; cash allocated INR 395602.36
+M2ca21f90b15e28d7,sap,5100078430,tally,PMT-1846,exact,1.000000,Reference RKLC/804/26-27; cash allocated INR 287656.27
+M6441736858ead11f,sap,5100078432,tally,PMT-1978,fuzzy,0.850000,Party and cash target VST/722/26-27; cash allocated INR 323161.51
+M43b61a69fd523b2d,sap,5100078433,tally,PMT-1935,exact,1.000000,Reference AHS/890/26-27; cash allocated INR 211179.11
+M728a37bbfde3decd,sap,5100078434,tally,PMT-1981,exact,1.000000,Reference AHS/892/26-27; cash allocated INR 47646.20
+Mca09e99bcf73bf86,sap,5100078436,tally,PMT-1983,fuzzy,0.850000,Party and cash target SEC/625/26-27; cash allocated INR 148485.96
+Me34c3d5686090e6e,sap,5100078439,tally,PMT-1864,fuzzy,0.850000,Party and cash target SEC/627/26-27; cash allocated INR 564275.04
+M1c9016729e37d5a2,sap,5100078440,tally,PMT-1890,exact,1.000000,Reference DPC/433/26-27; cash allocated INR 181825.65
+M07e1872b99bf7905,sap,5100078443,tally,PMT-1979,exact,1.000000,Reference VST/723/26-27; cash allocated INR 216391.47
+Mb0d5da6141838418,sap,5100078444,tally,PMT-1901,fuzzy,0.850000,Party and cash target RSR/521/26-27; cash allocated INR 1223933.38
+Me1628d09ee627a82,sap,5100078445,tally,PMT-1972,exact,1.000000,Reference DPC/435/26-27; cash allocated INR 156296.10
+M882f2831a5167209,sap,5100078447,tally,PMT-1968,fuzzy,0.850000,Party and cash target SCH/491/26-27; cash allocated INR 154087.39
+M58f6cbdff0e3f677,sap,5100078448,tally,PMT-1916,exact,1.000000,Reference MBB/878/26-27; cash allocated INR 59121.30
+M6c470b39269d2175,sap,5100078450,tally,PMT-1918,exact,1.000000,Reference BTS/899/26-27; cash allocated INR 262710.12
+M5140a9e845b74214,sap,5100078453,tally,PMT-1796,exact,1.000000,Reference RKLC/807/26-27; cash allocated INR 105304.98
+Md832a5b069d56aac,sap,5100078456,tally,PMT-1926,fuzzy,0.850000,Party and cash target TTM/775/26-27; cash allocated INR 62780.59
+Ma8b701b0692dd025,sap,5100078457,tally,PMT-1881,fuzzy,0.850000,Party and cash target SBC/910/26-27; cash allocated INR 158321.94
+Mbe3b164ad23a5b4b,sap,5100078460,tally,PMT-1871,exact,1.000000,Reference RKLC/808/26-27; cash allocated INR 360528.33
+M6c3f7dc53ef28915,sap,5100078461,tally,PMT-1822,exact,1.000000,Reference SDEC/366/26-27; cash allocated INR 166276.45
+M40b7726574238706,sap,5100078462,tally,PMT-1835,fuzzy,0.850000,Party and cash target SDEC/369/26-27; cash allocated INR 340805.97
+Mb95fb36667761e32,sap,5100078464,tally,PMT-1899,fuzzy,0.850000,Party and cash target HEH/720/26-27; cash allocated INR 99115.07
+M3c7d160aef6f0123,sap,5100078466,tally,PMT-1912,fuzzy,0.850000,Party and cash target VST/726/26-27; cash allocated INR 81096.86
+Md3eb8c886c25767f,sap,5100078469,tally,PMT-1920,exact,1.000000,Reference NSRM/712/26-27; cash allocated INR 89072.34
+Mac6ca56fe33c6aa8,sap,5100078470,tally,PMT-1897,exact,1.000000,Reference CFW/896/26-27; cash allocated INR 358384.38
+Mfc31dfbd011aa7f7,sap,5100078473,tally,PMT-1984,exact,1.000000,Reference DPC/438/26-27; cash allocated INR 85507.01
+Mf85b35066034b019,sap,5100078475,tally,PMT-1833,fuzzy,0.850000,Party and cash target RKLC/811/26-27; cash allocated INR 228631.81
+Mcf345ef42fe215ff,sap,5100078478,tally,PMT-1932,exact,1.000000,Reference MBB/881/26-27; cash allocated INR 91589.62
+M28e52e7dced7e367,sap,5100078479,tally,PMT-1839,exact,1.000000,Reference NRL/900/26-27; cash allocated INR 25795.60
+Me036ff2446169bf8,sap,5100078483,tally,PMT-1896,fuzzy,0.850000,Party and cash target PBBW/874/26-27; cash allocated INR 554656.95
+M2e2c3ac692cdbecc,sap,5100078485,tally,PMT-1927,exact,1.000000,Reference RSR/522/26-27; cash allocated INR 54757.05
+Me4d16cf4ec03bf35,sap,5100078486,tally,PMT-1919,exact,1.000000,Reference HGAW/446/26-27; cash allocated INR 46232.40
+M239a7667f0baba01,sap,5100078488,tally,PMT-1921,exact,1.000000,Reference OSWS/474/26-27; cash allocated INR 89071.41
+M5e1ccf26f3df54cf,sap,5100078489,tally,PMT-1856,exact,1.000000,Reference RKLC/815/26-27; cash allocated INR 196313.74
+M19144aac33405764,sap,5100078491,tally,PMT-1823,exact,1.000000,Reference SKE/358/26-27; cash allocated INR 446905.68
+M98e41699c803e451,sap,5100078492,tally,PMT-1847,exact,1.000000,Reference BPC/509/26-27; cash allocated INR 593359.26
+M9332360b45541cc6,sap,5100078496,tally,PMT-1893,fuzzy,0.850000,Party and cash target RKLC/819/26-27; cash allocated INR 38442.68
+M48a02c4d4438ecfa,sap,5100078502,tally,PMT-1894,fuzzy,0.850000,Party and cash target RKLC/822/26-27; cash allocated INR 183155.59
+Mc88d0d62e7d99594,sap,5100078505,tally,PMT-1913,exact,1.000000,Reference VST/728/26-27; cash allocated INR 61868.83
+M903adc4fd53924cf,sap,5100078509,tally,PMT-1950,exact,1.000000,Reference SBC/911/26-27; cash allocated INR 437387.64
+Mcd33cb5fb83ca209,sap,5100078511,tally,PMT-1958,exact,1.000000,Reference PTD/661/26-27; cash allocated INR 123739.49
+Mc6caa07eacd055b7,sap,5100078512,tally,PMT-1985,exact,1.000000,Reference BTS/900/26-27; cash allocated INR 447527.48
+M00c21c6edd13ce92,sap,5100078518,tally,PMT-1970,fuzzy,0.850000,Party and cash target SSS/841/26-27; cash allocated INR 140720.83
+M712c397103d3a6a0,sap,5100078522,tally,PMT-1940,exact,1.000000,Reference TTM/779/26-27; cash allocated INR 156621.81
+M34e9181a99daab49,sap,5100078525,tally,PMT-1980,fuzzy,0.850000,Party and cash target KRMC/601/26-27; cash allocated INR 35851.71
+M38f63099d0e52949,sap,5100078526,tally,PMT-1924,exact,1.000000,Reference SDEC/372/26-27; cash allocated INR 398616.94
+Ma410371a2ddce71c,sap,5100078529,tally,PMT-1905,fuzzy,0.850000,Party and cash target BTS/902/26-27; cash allocated INR 83756.26
+M1252a7200e1efc72,sap,5100078531,tally,PMT-1967,fuzzy,0.850000,Party and cash target HEH/723/26-27; cash allocated INR 301093.92
+M6057f0fa89cc1eb7,sap,5100078534,tally,PMT-1982,fuzzy,0.850000,Party and cash target AHS/893/26-27; cash allocated INR 290529.29
+Me38312732a719e9e,sap,5100078536,tally,PMT-1955,exact,1.000000,Reference SEC/634/26-27; cash allocated INR 27165.72
+M05abe647c54635db,sap,5100078539,tally,PMT-1960,fuzzy,0.850000,Party and cash target NSRM/716/26-27; cash allocated INR 83275.70
+Mb084f8b641f2b524,sap,5100078541,tally,PMT-1948,exact,1.000000,Reference NRL/902/26-27; cash allocated INR 7539.86
+M72ae1c223630902a,sap,5100078544,tally,PMT-1937,exact,1.000000,Reference NSRM/719/26-27; cash allocated INR 253495.93
+Me8597dcbafdd2a2b,sap,5100078547,tally,PMT-1951,exact,1.000000,Reference SBC/919/26-27; cash allocated INR 78713.85
+M5dcc2a8958ac574c,sap,5100078548,tally,PMT-1929,fuzzy,0.850000,Party and cash target SBC/923/26-27; cash allocated INR 133445.34
+M1a2c785fa149268a,sap,5100078557,tally,PMT-1965,fuzzy,0.850000,Party and cash target BPC/511/26-27; cash allocated INR 225342.22
+M1428a3033dfd91cb,sap,5100078559,tally,PMT-1872,exact,1.000000,Reference RKLC/826/26-27; cash allocated INR 206956.26
+M58e5fecd56ee5ef8,sap,5100078560,tally,PMT-1931,exact,1.000000,Reference KRMC/602/26-27; cash allocated INR 71049.34
+Mb01c47b0c33aef52,sap,5100078563,tally,PMT-1962,exact,1.000000,Reference SDEC/376/26-27; cash allocated INR 397471.42
+M2a4991ae374e3558,sap,5100078567,tally,PMT-1938,exact,1.000000,Reference SDEC/379/26-27; cash allocated INR 78336.22
+M3332264afb9b98e3,sap,5100078570,tally,PMT-1956,exact,1.000000,Reference DPC/440/26-27; cash allocated INR 56566.61
+M515a4582fa2c853f,sap,5100078573,tally,PMT-1986,exact,1.000000,Reference BTS/904/26-27; cash allocated INR 330645.36
+M66d9acabce363bfb,sap,5100078574,tally,PMT-1876,fuzzy,0.850000,Party and cash target CFW/900/26-27; cash allocated INR 133600.26
+M4adb135d32a78ff1,sap,5100078577,tally,PMT-1925,exact,1.000000,Reference SKE/362/26-27; cash allocated INR 92381.99
+M16870b366a085c1a,sap,5100078578,tally,PMT-1947,fuzzy,0.850000,Party and cash target RSR/523/26-27; cash allocated INR 62183.97
+Mc369cf588eb8a98c,sap,5100078583,tally,PMT-1895,exact,1.000000,Reference RKLC/830/26-27; cash allocated INR 210826.79
+Mc4d23cf37825d9ab,sap,5100078589,tally,PMT-1969,exact,1.000000,Reference TTM/782/26-27; cash allocated INR 212617.82
+M65c2ba6ddbc54d68,sap,5100078595,tally,PMT-1873,exact,1.000000,Reference RKLC/834/26-27; cash allocated INR 465734.60
+Mbe599deaca9aacfd,sap,5100078600,tally,PMT-1971,exact,1.000000,Reference NRL/904/26-27; cash allocated INR 23774.83
+M187d44dad2225df6,sap,5100078601,tally,PMT-1954,exact,1.000000,Reference MBB/883/26-27; cash allocated INR 268710.91
+M4c27231af5bae26b,sap,5100078603,tally,PMT-1973,exact,1.000000,Reference BTS/905/26-27; cash allocated INR 378591.40
+M0888d47999aac0c0,sap,5100078607,tally,PMT-1874,fuzzy,0.850000,Party and cash target MSW/732/26-27; cash allocated INR 199446.18
+M71d2af560eb357ad,sap,5100078616,tally,PMT-1944,exact,1.000000,Reference SBC/929/26-27; cash allocated INR 284502.20
+Mb275d48f722d9f85,sap,5100078619,tally,PMT-1898,exact,1.000000,Reference SKE/365/26-27; cash allocated INR 159430.62
+M5db81065ed150573,sap,5100078622,tally,PMT-1957,fuzzy,0.850000,Party and cash target BTS/906/26-27; cash allocated INR 38468.11
+Mb27682f6fea5c869,sap,5100078637,tally,PMT-1991,exact,1.000000,Reference IA/854/26-27; cash allocated INR 221507.96
+Md21511193491d8b7,sap,5100078646,tally,PMT-1851,fuzzy,0.850000,Party and cash target HEH/725/26-27; cash allocated INR 194916.50
+Md222c51d51c39f7d,sap,5100078647,tally,PMT-1852,fuzzy,0.850000,Party and cash target HEH/726/26-27; cash allocated INR 194475.99
+Me6cd156128a1ce3a,sap,5100078650,tally,PMT-1854,exact,1.000000,Reference HEH/727/26-27; cash allocated INR 184861.51
+M85f2ef2f22c3906f,sap,5100078657,tally,PMT-1974,exact,1.000000,Reference RKLC/838/26-27; cash allocated INR 202071.59
+M92a0e2dfa834bd75,sap,5100078662,tally,PMT-1922,exact,1.000000,Reference RKLC/839/26-27; cash allocated INR 203249.99
+M2c026a61c837deee,sap,5100078679,tally,PMT-1975,exact,1.000000,Reference RKLC/842/26-27; cash allocated INR 2164629.73
+M586357eafda01068,sap,5100078688,tally,PMT-1923,exact,1.000000,Reference MSW/737/26-27; cash allocated INR 244160.75
+M57d15a1ec9492196,sap,5100078702,tally,PMT-1939,exact,1.000000,Reference PBBW/881/26-27; cash allocated INR 138698.38
+Mb2e9bc2caee689cf,sap,5100078710,tally,PMT-1963,fuzzy,0.850000,Party and cash target PBBW/885/26-27; cash allocated INR 181562.06
+Me080dd4ff0c25167,sap,5100078713,tally,PMT-1964,fuzzy,0.850000,Party and cash target CFW/904/26-27; cash allocated INR 281822.93
+M91caa9815c0465df,sap,5100078734,tally,PMT-1928,exact,1.000000,Reference SKE/374/26-27; cash allocated INR 253916.74
+M1f90ef93db93ce74,sap,5100078740,tally,PMT-1992,fuzzy,0.850000,Party and cash target NRL/910/26-27; cash allocated INR 75346.57
+M69e468a959cfec96,sap,5100078743,tally,PMT-1946,fuzzy,0.850000,Party and cash target CFW/908/26-27; cash allocated INR 130658.20
+Mbf249e63e12893c5,sap,5100078764,tally,PMT-1990,exact,1.000000,Reference SDEC/380/26-27; cash allocated INR 328342.76
+Md1ba00512659771c,sap,5100078814,tally,PMT-1988,fuzzy,0.850000,Party and cash target RKLC/854/26-27; cash allocated INR 192222.54
+Mc0d2bb1cbb88d53d,sap,5100078851,tally,PMT-1989,fuzzy,0.850000,Party and cash target MSW/738/26-27; cash allocated INR 164351.36
+M689f8d1a3383ce04,sap,5100078870,tally,PMT-1976,fuzzy,0.850000,Party and cash target RKLC/855/26-27; cash allocated INR 304698.36
+M8c4dbd2a8c7428ed,sap,5100078872,tally,PMT-1942,exact,1.000000,Reference HEH/740/26-27; cash allocated INR 190456.00
+M8d341fe997a6d9a4,sap,5100078875,tally,PMT-1943,fuzzy,0.850000,Party and cash target HEH/741/26-27; cash allocated INR 190277.50
+Mfc40135231dc7ca0,sap,5100078876,tally,PMT-1949,exact,1.000000,Reference HEH/742/26-27; cash allocated INR 191834.00
+M8da832a28fa086ee,sap,9000045101,tally,RCT-0429,exact,1.000000,Reference INV-2101; cash allocated INR 582605.28
+M702caf5e4d9a8d71,sap,9000045102,tally,RCT-0415,exact,1.000000,Reference INV-2102; cash allocated INR 121953.94
+M65a1d3d6706d7a27,sap,9000045105,tally,RCT-0419,exact,1.000000,Reference INV-2103; cash allocated INR 1237185.02
+M884a9b2eea824417,sap,9000045109,tally,RCT-0433,fuzzy,0.850000,Party and cash target INV-2105; cash allocated INR 450716.82
+M0066453bca4a4ca2,sap,9000045112,tally,RCT-0438,exact,1.000000,Reference INV-2106; cash allocated INR 867453.90
+M0dffa031c79dc3d4,sap,9000045113,tally,RCT-0413,exact,1.000000,Reference INV-2107; cash allocated INR 191800.00
+M0dffa031c79dc3d4,sap,9000045113,tally,RCT-0443,fuzzy,0.850000,Party and cash target INV-2107; cash allocated INR 82138.72
+Mc7066bba11dc5e4d,sap,9000045119,tally,RCT-0430,exact,1.000000,Reference INV-2109; cash allocated INR 541071.38
+Ma92314d48ae2bb4f,sap,9000045122,tally,RCT-0416,fuzzy,0.850000,Party and cash target INV-2110; cash allocated INR 152187.28
+M990d234e9252b7de,sap,9000045124,tally,RCT-0411,exact,1.000000,Reference INV-2111; cash allocated INR 884938.04
+Ma92314d48ae2bb4f,sap,9000045127,tally,RCT-0416,fuzzy,0.850000,Party and cash target INV-2112; cash allocated INR 338600.46
+M9adf94260df50d47,sap,9000045129,tally,RCT-0417,exact,1.000000,Reference INV-2113; cash allocated INR 1611944.26
+M172129a8f72a386d,sap,9000045135,tally,RCT-0432,exact,1.000000,Reference INV-2115; cash allocated INR 610038.10
+Mf63346dc7d5c38c0,sap,9000045137,tally,RCT-0440,fuzzy,0.850000,Party and cash target INV-2117; cash allocated INR 791388.76
+Me11cadd32f193679,sap,9000045140,tally,RCT-0424,exact,1.000000,Reference INV-2118; cash allocated INR 292500.00
+Me11cadd32f193679,sap,9000045140,tally,RCT-0451,exact,1.000000,Reference INV-2118; cash allocated INR 292406.40
+Mae1e442ba3aa5fe8,sap,9000045148,tally,RCT-0454,exact,1.000000,Reference INV-2121; cash allocated INR 362694.06
+M36209680a6de6f96,sap,9000045151,tally,RCT-0418,exact,1.000000,Reference INV-2122; cash allocated INR 298300.00
+M36209680a6de6f96,sap,9000045151,tally,RCT-0436,fuzzy,0.850000,Party and cash target INV-2122; cash allocated INR 127843.70
+M02e594f6eec36eab,sap,9000045152,tally,RCT-0439,fuzzy,0.850000,Party and cash target INV-2123; cash allocated INR 252137.80
+M500bfef67ce1828d,sap,9000045155,tally,RCT-0412,exact,1.000000,Reference INV-2124; cash allocated INR 1170875.68
+M3ccfcb0b086e6c29,sap,9000045157,tally,RCT-0453,fuzzy,0.850000,Party and cash target INV-2125; cash allocated INR 527985.80
+Mde8041389b371f9f,sap,9000045159,tally,RCT-0421,exact,1.000000,Reference INV-2126; cash allocated INR 721712.88
+M0e1c6407de383726,sap,9000045162,tally,RCT-0414,exact,1.000000,Reference INV-2128; cash allocated INR 419410.98
+Mbd76199f583dd5fc,sap,9000045163,tally,RCT-0426,exact,1.000000,Reference INV-2129; cash allocated INR 1013606.82
+M537d734658ac19cb,sap,9000045166,tally,RCT-0427,exact,1.000000,Reference INV-2130; cash allocated INR 600895.34
+Mefebbdf0b5c0eb4e,sap,9000045169,tally,RCT-0441,exact,1.000000,Reference INV-2131; cash allocated INR 1029072.76
+Md22d812444e239e9,sap,9000045172,tally,RCT-0425,exact,1.000000,Reference INV-2132; cash allocated INR 804700.00
+Md22d812444e239e9,sap,9000045172,tally,RCT-0452,fuzzy,0.850000,Party and cash target INV-2132; cash allocated INR 344827.96
+M8295a7699d307247,sap,9000045174,tally,RCT-0448,exact,1.000000,Reference INV-2133; cash allocated INR 281930.92
+M1701ca4b4a9bf161,sap,9000045177,tally,RCT-0423,fuzzy,0.850000,Party and cash target INV-2135; cash allocated INR 257762.62
+M8172aa524eb59e2f,sap,9000045179,tally,RCT-0444,fuzzy,0.850000,Party and cash target INV-2137; cash allocated INR 1313548.42
+M3ccfcb0b086e6c29,sap,9000045183,tally,RCT-0453,fuzzy,0.850000,Party and cash target INV-2139; cash allocated INR 682400.86
+M65a1d3d6706d7a27,sap,9000045185,tally,RCT-0420,exact,1.000000,Reference INV-2140; cash allocated INR 1023961.68
+M344ea4904047a707,sap,9000045186,tally,RCT-0422,fuzzy,0.850000,Party and cash target INV-2141; cash allocated INR 586826.30
+M9cea56356dc93789,sap,9000045190,tally,RCT-0434,fuzzy,0.850000,Party and cash target INV-2143; cash allocated INR 506017.96
+Mbd76199f583dd5fc,sap,9000045191,tally,RCT-0426,exact,1.000000,Reference INV-2144; cash allocated INR 1559579.70
+Mae1e442ba3aa5fe8,sap,9000045193,tally,RCT-0454,exact,1.000000,Reference INV-2145; cash allocated INR 257222.92
+M6ef2968fee08c1a1,sap,9000045196,tally,RCT-0431,exact,1.000000,Reference INV-2146; cash allocated INR 501874.00
+Mc5f4c70b54681c66,sap,9000045198,tally,RCT-0458,exact,1.000000,Reference INV-2147; cash allocated INR 889297.48
+M6e97b86458529e71,sap,9000045200,tally,RCT-0428,exact,1.000000,Reference INV-2148; cash allocated INR 82802.76
+M733c07b29e561a86,sap,9000045202,tally,RCT-0450,exact,1.000000,Reference INV-2149; cash allocated INR 577445.64
+M7b34487dbef55bb9,sap,9000045205,tally,RCT-0437,exact,1.000000,Reference INV-2150; cash allocated INR 471000.00
+M8172aa524eb59e2f,sap,9000045208,tally,RCT-0444,fuzzy,0.850000,Party and cash target INV-2151; cash allocated INR 1486274.78
+M17be677e180d18dd,sap,9000045214,tally,RCT-0449,exact,1.000000,Reference INV-2153; cash allocated INR 270300.00
+M8072860fe66dbe43,sap,9000045224,tally,RCT-0435,exact,1.000000,Reference INV-2157; cash allocated INR 1513760.88
+Md0e05290b35c41af,sap,9000045227,tally,RCT-0446,fuzzy,0.850000,Party and cash target INV-2158; cash allocated INR 358498.00
+Mfe79a4fce876acea,sap,9000045238,tally,RCT-0442,exact,1.000000,Reference INV-2163; cash allocated INR 749151.60
+M8295a7699d307247,sap,9000045247,tally,RCT-0448,exact,1.000000,Reference INV-2168; cash allocated INR 1184040.32
+Mbc67599b5812dfec,sap,9000045254,tally,RCT-0445,fuzzy,0.850000,Party and cash target INV-2171; cash allocated INR 259373.64
+M18ffc418b55cf5e8,sap,9000045264,tally,RCT-0447,exact,1.000000,Reference INV-2176; cash allocated INR 542986.56
+M15e4eadd27fb7805,sap,9000045272,tally,RCT-0456,exact,1.000000,Reference INV-2179; cash allocated INR 284421.38
+Md7fba36d23159685,sap,9000045276,tally,RCT-0455,exact,1.000000,Reference INV-2182; cash allocated INR 271472.04
+M4e9db26a8e2b57f5,sap,9000045337,tally,RCT-0457,fuzzy,0.850000,Party and cash target INV-2214; cash allocated INR 463531.28
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300008,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300013,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300015,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300020,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300022,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300024,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300026,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300029,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300031,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300034,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300036,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300040,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300043,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300046,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300048,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070300051,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070700061,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070700063,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070700067,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070700070,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070700072,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26070700076,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071000085,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071000089,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071000092,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071400110,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071400114,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071400116,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071400118,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071400121,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071400124,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071400126,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071400130,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071700146,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071700149,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071700157,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071700161,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071700163,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071700167,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26071700169,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072100182,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072100184,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072100189,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072100195,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072100198,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072100200,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072100206,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072100208,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072100210,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072400222,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072400225,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072400228,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072400230,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072400233,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072400236,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072800251,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072800254,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072800257,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072800259,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072800261,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072800265,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072800268,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072800272,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072800275,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072800278,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072800280,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072800282,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26072800285,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26073100299,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26073100301,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26073100305,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26073100310,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26073100312,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26073100314,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26073100316,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26073100318,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26073100320,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26073100322,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26073100325,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26073100327,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+Mcddda35b818d3d94,tally,JNL-0089,bank,T26073100329,fuzzy,0.800000,"bank.journal_aggregate: party/type, direction, date and cash evidence"
+M131ba21939f7d0c1,tally,JNL-0090,bank,T26073100297,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M3f24241c713ebc62,tally,PMT-1791,bank,T26070300007,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M0c0d5b16efe253c0,tally,PMT-1792,bank,T26070300010,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M74929eaa87da5a00,tally,PMT-1793,bank,T26070300014,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M69743c37ee0b4b5b,tally,PMT-1794,bank,T26070300019,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M2b31c9b78b301262,tally,PMT-1795,bank,T26070300023,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M5140a9e845b74214,tally,PMT-1796,bank,T26070300027,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M27387477fabee235,tally,PMT-1797,bank,T26070300045,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M6c53bd5381a5c097,tally,PMT-1798,bank,T26070300047,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M064d219e6f325d74,tally,PMT-1799,bank,T26070300006,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mcf64e97b5aa14c0f,tally,PMT-1800,bank,T26070300009,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Md929888b94262b35,tally,PMT-1801,bank,T26070300011,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M5abf5992e34aeb40,tally,PMT-1802,bank,T26070300012,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Ma45dc8a31420f4c1,tally,PMT-1803,bank,T26070300016,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M43546d73bee80915,tally,PMT-1804,bank,T26070300017,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mb0330a74b3cb9ad8,tally,PMT-1805,bank,T26070300018,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M93f38e1243e297ea,tally,PMT-1806,bank,T26070300021,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Md0a6e240ba09c0b5,tally,PMT-1807,bank,T26070300025,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Md3657a277ff1a7d6,tally,PMT-1808,bank,T26070300028,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mca322d7ce383f009,tally,PMT-1809,bank,T26070300030,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mf9e9b2feb458df03,tally,PMT-1810,bank,T26070300032,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M92f25d702be7a2a1,tally,PMT-1811,bank,T26070300033,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M447df9dd29dd9a7c,tally,PMT-1812,bank,T26070300035,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mcb02fcf37e31ae04,tally,PMT-1813,bank,T26070300037,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M1857147426f89f08,tally,PMT-1814,bank,T26070300038,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M4c422bfa87d8ef53,tally,PMT-1815,bank,T26070300039,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Me4e4ec68a2a04d1e,tally,PMT-1816,bank,T26070300041,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Ma188d58fbff5739d,tally,PMT-1817,bank,T26070300042,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M32c44549b5c69d8c,tally,PMT-1818,bank,T26070300044,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Me520d7acf518f9ff,tally,PMT-1819,bank,T26070800081,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M30d29883464d4431,tally,PMT-1820,bank,T26070300049,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M9d624000c9033c3c,tally,PMT-1821,bank,T26070300050,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M6c3f7dc53ef28915,tally,PMT-1822,bank,T26070700068,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M19144aac33405764,tally,PMT-1823,bank,T26070700071,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M658190dfe95f2d7a,tally,PMT-1824,bank,T26070700075,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M0e995f0aeed54186,tally,PMT-1825,bank,T26070700078,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mfe66d5114c434f4c,tally,PMT-1826,bank,T26070600057,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M244e54a355bd116e,tally,PMT-1827,bank,T26070700058,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M15b4cbfd3375fa6e,tally,PMT-1828,bank,T26070700059,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M70e80755671762fc,tally,PMT-1829,bank,T26070700060,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mcd9833268ce7e9af,tally,PMT-1830,bank,T26070700062,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M966cb560237b3f80,tally,PMT-1831,bank,T26070700064,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Ma133e17ed4fa2abb,tally,PMT-1832,bank,T26070700065,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mf85b35066034b019,tally,PMT-1833,bank,T26070700066,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M3795a6a952b78634,tally,PMT-1834,bank,T26070900083,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M40b7726574238706,tally,PMT-1835,bank,T26070700069,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mfe635f3a95b5c634,tally,PMT-1836,bank,T26070700073,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M8feb1c3f0ca39f9b,tally,PMT-1837,bank,T26070700074,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M7e0ef1e2bdf15322,tally,PMT-1838,bank,T26070700077,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M28e52e7dced7e367,tally,PMT-1839,bank,T26071100098,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M1fe0d460057d8d55,tally,PMT-1840,bank,T26070700079,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Md7ffb178c8b94de5,tally,PMT-1842,bank,T26071000087,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M5e6128a9aa21c7fe,tally,PMT-1843,bank,T26071000090,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M3853cb1dd56de505,tally,PMT-1844,bank,T26071000084,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M7ee5b4edd68c5775,tally,PMT-1845,bank,T26071000086,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M2ca21f90b15e28d7,tally,PMT-1846,bank,T26071000088,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M98e41699c803e451,tally,PMT-1847,bank,T26071000091,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M5aaffef9eb22c370,tally,PMT-1848,bank,T26071000093,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M88da7f364071a489,tally,PMT-1849,bank,T26071000094,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M3367fa9f0baa9e8b,tally,PMT-1850,bank,T26071000095,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Md21511193491d8b7,tally,PMT-1851,bank,T26071100099,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Md222c51d51c39f7d,tally,PMT-1852,bank,T26071100100,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M4dd4f4d5295ff558,tally,PMT-1853,bank,T26071000096,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Me6cd156128a1ce3a,tally,PMT-1854,bank,T26071100101,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M6914de9828a817ee,tally,PMT-1855,bank,T26071400120,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M5e1ccf26f3df54cf,tally,PMT-1856,bank,T26071400131,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mfbcceef69316cc80,tally,PMT-1857,bank,T26071400137,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M74f3085deadaefc0,tally,PMT-1858,bank,T26071400108,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M95509d4cb1a9c7ed,tally,PMT-1859,bank,T26071400109,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M32d7ef09fbd57c09,tally,PMT-1860,bank,T26071400111,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Md2050f8e57693887,tally,PMT-1861,bank,T26071400112,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M7c9c5c43209dc810,tally,PMT-1862,bank,T26071400113,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M9ec96b6cff088440,tally,PMT-1863,bank,T26071400115,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Me34c3d5686090e6e,tally,PMT-1864,bank,T26071400117,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M2c032f75b3466d7f,tally,PMT-1865,bank,T26071400119,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M34ca448e6017a2d0,tally,PMT-1866,bank,T26071400122,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mde1e0a8b935b7fe3,tally,PMT-1867,bank,T26071400123,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M6c191492695a68cb,tally,PMT-1868,bank,T26071400125,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M206065602526cf79,tally,PMT-1869,bank,T26071400127,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mc0e0446b48e03749,tally,PMT-1870,bank,T26071400128,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mbe3b164ad23a5b4b,tally,PMT-1871,bank,T26071400129,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M1428a3033dfd91cb,tally,PMT-1872,bank,T26072000176,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M65c2ba6ddbc54d68,tally,PMT-1873,bank,T26071600141,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M0888d47999aac0c0,tally,PMT-1874,bank,T26071400132,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M5fcfefca79ca463a,tally,PMT-1875,bank,T26071400133,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M66d9acabce363bfb,tally,PMT-1876,bank,T26071400134,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Made25af0382895d0,tally,PMT-1877,bank,T26071400135,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M427e342d37bb2cb1,tally,PMT-1878,bank,T26071400136,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mb58e633c2fd10f78,tally,PMT-1879,bank,T26071400138,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mbb3d628aff469c14,tally,PMT-1880,bank,T26071500139,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Ma8b701b0692dd025,tally,PMT-1881,bank,T26071700143,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mc4044c0bdb9f25f6,tally,PMT-1882,bank,T26071700144,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M7b328dbfecfd1d29,tally,PMT-1883,bank,T26071700145,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M4d8246b37ba15660,tally,PMT-1884,bank,T26071700151,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M14e0485c167a3cb1,tally,PMT-1885,bank,T26071700147,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M0de1060f3d25239f,tally,PMT-1886,bank,T26071700148,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M1d7820cc2c2a5746,tally,PMT-1887,bank,T26071700150,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mcb03737d1fc09b26,tally,PMT-1888,bank,T26071700152,fuzzy,0.800000,"bank.amount_difference: party/type, direction, date and cash evidence"
+M71635d60a161eb05,tally,PMT-1889,bank,T26071700153,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M1c9016729e37d5a2,tally,PMT-1890,bank,T26071700154,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mec349891ae930285,tally,PMT-1891,bank,T26071700155,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M39a0075231b0e1be,tally,PMT-1892,bank,T26071700156,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M9332360b45541cc6,tally,PMT-1893,bank,T26071700158,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M48a02c4d4438ecfa,tally,PMT-1894,bank,T26071700159,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mc369cf588eb8a98c,tally,PMT-1895,bank,T26071700160,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Me036ff2446169bf8,tally,PMT-1896,bank,T26072000177,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mac6ca56fe33c6aa8,tally,PMT-1897,bank,T26071700162,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mb275d48f722d9f85,tally,PMT-1898,bank,T26071700164,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mb95fb36667761e32,tally,PMT-1899,bank,T26071700165,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Ma1cace187051374d,tally,PMT-1900,bank,T26071700166,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mb0d5da6141838418,tally,PMT-1901,bank,T26071700168,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M4c7d939f661f7d0d,tally,PMT-1902,bank,T26072100185,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M39b8656967ad9323,tally,PMT-1903,bank,T26072100188,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M9b86af2f61ea8b18,tally,PMT-1904,bank,T26072100192,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Ma410371a2ddce71c,tally,PMT-1905,bank,T26072100201,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M30b4b3f877b2cf38,tally,PMT-1906,bank,T26072100212,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M019a384c9fd9eb09,tally,PMT-1907,bank,T26072000178,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M095554a97487e57b,tally,PMT-1908,bank,T26072100181,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M8965b221e4c7b1de,tally,PMT-1909,bank,T26072100183,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M899a142b5e424512,tally,PMT-1910,bank,T26072100186,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Md552fb607168188c,tally,PMT-1911,bank,T26072100187,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M3c7d160aef6f0123,tally,PMT-1912,bank,T26072100190,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mc88d0d62e7d99594,tally,PMT-1913,bank,T26072100191,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Meec9e538211bf234,tally,PMT-1914,bank,T26072100193,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M446df9622b83aa58,tally,PMT-1915,bank,T26072100194,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M58f6cbdff0e3f677,tally,PMT-1916,bank,T26072100196,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M3af629ae244b6c7e,tally,PMT-1917,bank,T26072100197,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M6c470b39269d2175,tally,PMT-1918,bank,T26072100199,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Me4d16cf4ec03bf35,tally,PMT-1919,bank,T26072100202,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Md3eb8c886c25767f,tally,PMT-1920,bank,T26072100203,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M239a7667f0baba01,tally,PMT-1921,bank,T26072100204,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M92a0e2dfa834bd75,tally,PMT-1922,bank,T26072100205,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M586357eafda01068,tally,PMT-1923,bank,T26072100207,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M38f63099d0e52949,tally,PMT-1924,bank,T26072100209,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M4adb135d32a78ff1,tally,PMT-1925,bank,T26072100211,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Md832a5b069d56aac,tally,PMT-1926,bank,T26072100213,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M2e2c3ac692cdbecc,tally,PMT-1927,bank,T26072100214,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M91caa9815c0465df,tally,PMT-1928,bank,T26072400235,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M5dcc2a8958ac574c,tally,PMT-1929,bank,T26072400220,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M317fb5a7bc4a8c15,tally,PMT-1930,bank,T26072400221,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M58e5fecd56ee5ef8,tally,PMT-1931,bank,T26072400223,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mcf345ef42fe215ff,tally,PMT-1932,bank,T26072400224,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Me0c514c9a46bac68,tally,PMT-1933,bank,T26072400226,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M06fc3f9526d3d719,tally,PMT-1934,bank,T26072400227,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M43b61a69fd523b2d,tally,PMT-1935,bank,T26072400229,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Ma5ebdccc718f3d75,tally,PMT-1936,bank,T26072400231,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M72ae1c223630902a,tally,PMT-1937,bank,T26072400232,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M2a4991ae374e3558,tally,PMT-1938,bank,T26072400234,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M57d15a1ec9492196,tally,PMT-1939,bank,T26072800249,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M712c397103d3a6a0,tally,PMT-1940,bank,T26072400237,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Med1d8aa6bd5ccd24,tally,PMT-1941,bank,T26072400238,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M8c4dbd2a8c7428ed,tally,PMT-1942,bank,T26072700244,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M8d341fe997a6d9a4,tally,PMT-1943,bank,T26072700245,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M71d2af560eb357ad,tally,PMT-1944,bank,T26072800253,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M5dbd3098af13fede,tally,PMT-1945,bank,T26072800262,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M69e468a959cfec96,tally,PMT-1946,bank,T26072800276,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M16870b366a085c1a,tally,PMT-1947,bank,T26072800286,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mb084f8b641f2b524,tally,PMT-1948,bank,T26072800288,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mfc40135231dc7ca0,tally,PMT-1949,bank,T26072700246,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M903adc4fd53924cf,tally,PMT-1950,bank,T26072800250,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Me8597dcbafdd2a2b,tally,PMT-1951,bank,T26072800252,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M73d66f25efbc7f45,tally,PMT-1952,bank,T26072800255,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mfa0964526fa68133,tally,PMT-1953,bank,T26072800256,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M187d44dad2225df6,tally,PMT-1954,bank,T26072800258,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Me38312732a719e9e,tally,PMT-1955,bank,T26072800260,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M3332264afb9b98e3,tally,PMT-1956,bank,T26072800263,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M5db81065ed150573,tally,PMT-1957,bank,T26072800264,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mcd33cb5fb83ca209,tally,PMT-1958,bank,T26072800266,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M55c64de233c1f809,tally,PMT-1959,bank,T26072800267,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M05abe647c54635db,tally,PMT-1960,bank,T26072800269,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mef93f7597ab593a5,tally,PMT-1961,bank,T26072800270,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mb01c47b0c33aef52,tally,PMT-1962,bank,T26072800271,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mb2e9bc2caee689cf,tally,PMT-1963,bank,T26072800273,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Me080dd4ff0c25167,tally,PMT-1964,bank,T26072800274,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M1a2c785fa149268a,tally,PMT-1965,bank,T26072800277,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M84512c30756b6293,tally,PMT-1966,bank,T26072800279,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M1252a7200e1efc72,tally,PMT-1967,bank,T26072800281,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M882f2831a5167209,tally,PMT-1968,bank,T26072800283,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mc4d23cf37825d9ab,tally,PMT-1969,bank,T26072800284,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M00c21c6edd13ce92,tally,PMT-1970,bank,T26072800287,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mbe599deaca9aacfd,tally,PMT-1971,bank,T26072800289,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Me1628d09ee627a82,tally,PMT-1972,bank,T26073100307,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M4c27231af5bae26b,tally,PMT-1973,bank,T26073100313,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M85f2ef2f22c3906f,tally,PMT-1974,bank,T26073100317,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M2c026a61c837deee,tally,PMT-1975,bank,T26073100319,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M689f8d1a3383ce04,tally,PMT-1976,bank,T26073100321,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M24c3398935a2326e,tally,PMT-1977,bank,T26073000294,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M6441736858ead11f,tally,PMT-1978,bank,T26073100298,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M07e1872b99bf7905,tally,PMT-1979,bank,T26073100300,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M34e9181a99daab49,tally,PMT-1980,bank,T26073100302,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M728a37bbfde3decd,tally,PMT-1981,bank,T26073100303,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M6057f0fa89cc1eb7,tally,PMT-1982,bank,T26073100304,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mca09e99bcf73bf86,tally,PMT-1983,bank,T26073100306,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mfc31dfbd011aa7f7,tally,PMT-1984,bank,T26073100308,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mc6caa07eacd055b7,tally,PMT-1985,bank,T26073100309,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M515a4582fa2c853f,tally,PMT-1986,bank,T26073100311,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M2477ccdd4717ed1c,tally,PMT-1987,bank,T26073100315,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Md1ba00512659771c,tally,PMT-1988,bank,T26080600382,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mc0d2bb1cbb88d53d,tally,PMT-1989,bank,T26073100323,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mbf249e63e12893c5,tally,PMT-1990,bank,T26073100324,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mb27682f6fea5c869,tally,PMT-1991,bank,T26073100326,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M1f90ef93db93ce74,tally,PMT-1992,bank,T26073100328,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M990d234e9252b7de,tally,RCT-0411,bank,T26070100001,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M500bfef67ce1828d,tally,RCT-0412,bank,T26070100002,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M0dffa031c79dc3d4,tally,RCT-0413,bank,T26070200003,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M0e1c6407de383726,tally,RCT-0414,bank,T26070300005,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M702caf5e4d9a8d71,tally,RCT-0415,bank,T26070400052,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Ma92314d48ae2bb4f,tally,RCT-0416,bank,T26070200004,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M9adf94260df50d47,tally,RCT-0417,bank,T26070400053,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M36209680a6de6f96,tally,RCT-0418,bank,T26070600054,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M65a1d3d6706d7a27,tally,RCT-0419,bank,T26070600055,fuzzy,0.800000,"bank.grouped_vouchers: party/type, direction, date and cash evidence"
+M65a1d3d6706d7a27,tally,RCT-0420,bank,T26070600055,fuzzy,0.800000,"bank.grouped_vouchers: party/type, direction, date and cash evidence"
+Mde8041389b371f9f,tally,RCT-0421,bank,T26070600056,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M344ea4904047a707,tally,RCT-0422,bank,T26070900082,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M1701ca4b4a9bf161,tally,RCT-0423,bank,T26070800080,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Me11cadd32f193679,tally,RCT-0424,bank,T26071300102,fuzzy,0.800000,"bank.amount_difference: party/type, direction, date and cash evidence"
+Md22d812444e239e9,tally,RCT-0425,bank,T26071300103,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mbd76199f583dd5fc,tally,RCT-0426,bank,T26071300104,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M537d734658ac19cb,tally,RCT-0427,bank,T26071300105,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M6e97b86458529e71,tally,RCT-0428,bank,T26071100097,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M8da832a28fa086ee,tally,RCT-0429,bank,T26071400106,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mc7066bba11dc5e4d,tally,RCT-0430,bank,T26071400107,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M6ef2968fee08c1a1,tally,RCT-0431,bank,T26071600140,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M172129a8f72a386d,tally,RCT-0432,bank,T26071700142,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M884a9b2eea824417,tally,RCT-0433,bank,T26072000172,fuzzy,0.800000,"bank.amount_difference: party/type, direction, date and cash evidence"
+M9cea56356dc93789,tally,RCT-0434,bank,T26071800171,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M8072860fe66dbe43,tally,RCT-0435,bank,T26072000175,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M36209680a6de6f96,tally,RCT-0436,bank,T26072100179,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M7b34487dbef55bb9,tally,RCT-0437,bank,T26072000173,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M0066453bca4a4ca2,tally,RCT-0438,bank,T26072100180,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M02e594f6eec36eab,tally,RCT-0439,bank,T26072000174,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mf63346dc7d5c38c0,tally,RCT-0440,bank,T26072500239,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mefebbdf0b5c0eb4e,tally,RCT-0441,bank,T26072300217,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mfe79a4fce876acea,tally,RCT-0442,bank,T26072400218,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M0dffa031c79dc3d4,tally,RCT-0443,bank,T26072300216,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M8172aa524eb59e2f,tally,RCT-0444,bank,T26072200215,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mbc67599b5812dfec,tally,RCT-0445,bank,T26072400219,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Md0e05290b35c41af,tally,RCT-0446,bank,T26072700240,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M18ffc418b55cf5e8,tally,RCT-0447,bank,T26072700242,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M8295a7699d307247,tally,RCT-0448,bank,T26072800247,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M17be677e180d18dd,tally,RCT-0449,bank,T26072700241,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M733c07b29e561a86,tally,RCT-0450,bank,T26072700243,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Me11cadd32f193679,tally,RCT-0451,bank,T26072900290,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Md22d812444e239e9,tally,RCT-0452,bank,T26072900291,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M3ccfcb0b086e6c29,tally,RCT-0453,bank,T26072900292,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mae1e442ba3aa5fe8,tally,RCT-0454,bank,T26072800248,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Md7fba36d23159685,tally,RCT-0455,bank,T26073000293,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M15e4eadd27fb7805,tally,RCT-0456,bank,T26073100295,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+M4e9db26a8e2b57f5,tally,RCT-0457,bank,T26073100296,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"
+Mc5f4c70b54681c66,tally,RCT-0458,bank,T26080100332,exact,1.000000,"bank.exact_cash: party/type, direction, date and cash evidence"

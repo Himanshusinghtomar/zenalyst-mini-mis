@@ -1,0 +1,7 @@
+source,record_id,exception_type,note
+bank,T26091400789,unmatched,No unique supported counterpart; inspect source records and candidate evidence
+bank,T26091800864,needs_review,Several equally supported cash counterparts; no allocation was forced
+tally,PMT-2322,needs_review,Several equally supported cash counterparts; no allocation was forced
+tally,PMT-2325,needs_review,Several equally supported cash counterparts; no allocation was forced
+tally,PMT-2361,duplicate,Repeated payment entry; retained original PMT-2354
+tally,RCT-0530,amount_mismatch,Voucher 2332399.02; bank 2332369.52; difference 29.50 rupees

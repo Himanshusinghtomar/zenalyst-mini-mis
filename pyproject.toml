@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zenalyst-mini-mis"
+version = "0.1.0"
+description = "Explainable SAP, Tally and bank reconciliation with monthly MIS"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["ruff==0.17.7"]
+
+[project.scripts]
+run = "mini_mis.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mini_mis = ["storage/migrations/*.sql", "reporting/*.html", "reporting/*.css", "reporting/*.js"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]

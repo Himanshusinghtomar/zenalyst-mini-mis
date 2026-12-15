@@ -1,0 +1,33 @@
+{
+  "scope": "B01\u2013B07 implemented; private GitHub handover prepared locally",
+  "python": "3.12.13",
+  "engine_version": "0.1.0+0eb01d744cb0",
+  "checks": {
+    "ruff_lint": "passed",
+    "ruff_format": "passed",
+    "unittest_passed": 51,
+    "supplied_data_tests_enabled": true,
+    "production_answer_key_dependency": false,
+    "repeat_import_and_export_hashes": "passed",
+    "browser_desktop_mobile": "passed",
+    "live_nvidia_sample_compilation": "passed",
+    "bonus_july_exact_rows": 874,
+    "bonus_july_exact_fields": 7866,
+    "offline_reviewed_plan_replay": "byte-identical across all four scored files",
+    "changed_rules_executor_tests": "passed offline",
+    "html_guide_desktop_mobile": "passed offline: 1440px and 390px",
+    "html_local_links": "247 links verified"
+  },
+  "unverified": [
+    "hidden October accuracy",
+    "Docker execution",
+    "FreeAI live endpoint",
+    "50-client scale",
+    "additional live modified-rules compilation"
+  ],
+  "publication": {
+    "status": "ready locally; remote repository creation pending",
+    "intended_owner": "Himanshusinghtomar",
+    "intended_visibility": "private"
+  }
+}

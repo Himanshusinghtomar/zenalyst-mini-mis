@@ -1,0 +1,18 @@
+[
+  {
+    "mode": "desktop",
+    "viewport": 1440,
+    "pageWidth": 1440,
+    "sections": 12,
+    "offline": true,
+    "errors": []
+  },
+  {
+    "mode": "mobile",
+    "viewport": 390,
+    "pageWidth": 390,
+    "sections": 12,
+    "offline": true,
+    "errors": []
+  }
+]

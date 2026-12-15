@@ -1,0 +1,28 @@
+name: Code quality and deterministic tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install development tools
+        run: python -m pip install -e '.[dev]'
+      - name: Check readable formatting
+        run: python -m ruff format --check src tests scripts
+      - name: Lint
+        run: python -m ruff check src tests scripts
+      - name: Test without provider credentials
+        run: PYTHONPATH=src python -m unittest discover -s tests -v
+      - name: Check outgoing credential hygiene
+        run: python scripts/check_secrets.py --tracked

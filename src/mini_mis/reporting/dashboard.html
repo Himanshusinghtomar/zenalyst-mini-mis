@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zenalyst · Monthly MIS</title>
+<style>__MIS_STYLES__</style>
+</head>
+<body>
+<header>
+<div class="top">
+<div>
+<div class="brand">ZENALYST / FINANCE OPERATIONS</div>
+<h1>Monthly management report</h1>
+<p>Revenue, obligations and cash — with an explainable reconciliation trail.</p>
+</div>
+<div class="period">
+<label for="month">Reporting month</label>
+<select id="month">
+</select>
+</div>
+</div>
+</header>
+<main>
+<div class="meta">
+<span id="coverage">
+</span>
+<span id="status" class="badge">
+</span>
+</div>
+<div class="metrics" id="metrics" aria-live="polite">
+</div>
+<div class="split">
+<section class="panel">
+<h2>Monthly trend</h2>
+<svg id="trend" class="chart" role="img" aria-label="Revenue, expenses and net cash flow by month">
+</svg>
+<div class="legend">
+<span>
+<i class="dot" style="background:#087e75">
+</i>Revenue</span>
+<span>
+<i class="dot" style="background:#cf9c45">
+</i>Expenses</span>
+<span>
+<i class="dot" style="background:#6985ad">
+</i>Net cash flow</span>
+</div>
+</section>
+<section class="panel">
+<h2>Top five vendors</h2>
+<ol id="vendors" class="vendors">
+</ol>
+<p class="footnote">SAP purchase net amounts posted in the selected month.</p>
+</section>
+</div>
+<section class="panel">
+<div class="toolbar">
+<div>
+<h2>Exceptions to investigate</h2>
+<span id="exception-count" class="count">
+</span>
+</div>
+<label>Find an exception<input id="exception-search" placeholder="Record, type or note">
+</label>
+</div>
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Record</th>
+<th>Type</th>
+<th>Action / evidence</th>
+</tr>
+</thead>
+<tbody id="exceptions">
+</tbody>
+</table>
+</div>
+<p id="no-exceptions" class="empty" hidden>No exceptions for this month.</p>
+</section>
+<section class="panel">
+<div class="toolbar">
+<div>
+<h2>Reconciliation trace</h2>
+<span id="match-count" class="count">
+</span>
+</div>
+<label>Find a link<input id="match-search" placeholder="Invoice or voucher ID">
+</label>
+</div>
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>From</th>
+<th>To</th>
+<th>Rule</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody id="matches">
+</tbody>
+</table>
+</div>
+<p class="footnote">The first 100 matching links are displayed. The CSV contains the complete exported trace. Invoice → Tally and Tally → bank are separate relationships.</p>
+</section>
+<p class="footnote">Amounts in INR. Outstanding includes full invoice gross until the net-of-TDS target is covered. Bank cash flow and closing balance come from the actual statement. This report is a local immutable snapshot.</p>
+<p class="footnote">Run <code id="run-id">
+</code>
+</p>
+</main>
+<script id="mis-data" type="application/json">__MIS_PAYLOAD__</script>
+<script>__MIS_SCRIPT__</script>
+</body>
+</html>

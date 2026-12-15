@@ -1,0 +1,71 @@
+{
+  "month": "2026-07",
+  "links": {
+    "true_positives": 591,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "f1": 1.0
+  },
+  "exceptions": {
+    "true_positives": 5,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "f1": 1.0
+  },
+  "mis": {
+    "revenue": {
+      "actual": "49632299.00",
+      "expected": "49632299.0",
+      "exact": true,
+      "within_one_rupee": true
+    },
+    "expenses": {
+      "actual": "40326028.86",
+      "expected": "40326028.86",
+      "exact": true,
+      "within_one_rupee": true
+    },
+    "net_cash_flow": {
+      "actual": "-19604077.61",
+      "expected": "-19604077.61",
+      "exact": true,
+      "within_one_rupee": true
+    },
+    "closing_bank_balance": {
+      "actual": "16845922.39",
+      "expected": "16845922.39",
+      "exact": true,
+      "within_one_rupee": true
+    },
+    "receivables_outstanding": {
+      "actual": "100053528.96",
+      "expected": "100053528.96",
+      "exact": true,
+      "within_one_rupee": true
+    },
+    "payables_outstanding": {
+      "actual": "45643027.69",
+      "expected": "45643027.69",
+      "exact": true,
+      "within_one_rupee": true
+    },
+    "top_5_vendors": {
+      "ordered_vendors_match": true,
+      "exact_values": true
+    },
+    "unreconciled_count": {
+      "actual": "1",
+      "expected": "1",
+      "exact": true,
+      "within_one_rupee": true
+    },
+    "unreconciled_amount": {
+      "actual": "590.00",
+      "expected": "590.0",
+      "exact": true,
+      "within_one_rupee": true
+    }
+  },
+  "missing_links": [],
+  "extra_links": []
+}

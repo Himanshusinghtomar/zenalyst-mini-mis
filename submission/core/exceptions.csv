@@ -1,0 +1,17 @@
+source,record_id,exception_type,note
+bank,T26071700170,unmatched,No unique supported counterpart; inspect source records and candidate evidence
+bank,T26081200447,unmatched,No unique supported counterpart; inspect source records and candidate evidence
+bank,T26081700479,unmatched,No unique supported counterpart; inspect source records and candidate evidence
+bank,T26082100562,unmatched,No unique supported counterpart; inspect source records and candidate evidence
+bank,T26091400789,unmatched,No unique supported counterpart; inspect source records and candidate evidence
+bank,T26091800864,needs_review,Several equally supported cash counterparts; no allocation was forced
+tally,PMT-1841,duplicate,Repeated payment entry; retained original PMT-1831
+tally,PMT-1888,amount_mismatch,Voucher 105686.66; bank 105668.66; difference 18.00 rupees
+tally,PMT-2043,duplicate,Repeated payment entry; retained original PMT-2030
+tally,PMT-2322,needs_review,Several equally supported cash counterparts; no allocation was forced
+tally,PMT-2325,needs_review,Several equally supported cash counterparts; no allocation was forced
+tally,PMT-2361,duplicate,Repeated payment entry; retained original PMT-2354
+tally,RCT-0424,amount_mismatch,Voucher 292500.00; bank 292476.40; difference 23.60 rupees
+tally,RCT-0433,amount_mismatch,Voucher 450716.82; bank 450699.12; difference 17.70 rupees
+tally,RCT-0497,unmatched,No unique supported counterpart; inspect source records and candidate evidence
+tally,RCT-0530,amount_mismatch,Voucher 2332399.02; bank 2332369.52; difference 29.50 rupees

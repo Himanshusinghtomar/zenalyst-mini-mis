@@ -1,0 +1,28 @@
+[
+  {
+    "mode": "desktop",
+    "viewport": 1440,
+    "pageWidth": 1440,
+    "monthsChecked": [
+      "2026-07",
+      "2026-08",
+      "2026-09"
+    ],
+    "allMetricCardsEqualExports": true,
+    "exceptionSearchWorks": true,
+    "errors": []
+  },
+  {
+    "mode": "mobile",
+    "viewport": 390,
+    "pageWidth": 390,
+    "monthsChecked": [
+      "2026-07",
+      "2026-08",
+      "2026-09"
+    ],
+    "allMetricCardsEqualExports": true,
+    "exceptionSearchWorks": true,
+    "errors": []
+  }
+]

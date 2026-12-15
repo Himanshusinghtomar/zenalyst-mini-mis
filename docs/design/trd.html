@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Exact interfaces, correctness constraints, operational expectations and engineering acceptance checks."><meta name="color-scheme" content="light"><title>Zenalyst Mini MIS · TRD</title><style>:root{--ink:#142d34;--muted:#5c6b71;--paper:#fff;--canvas:#f2f5f5;--line:#dce6e6;--accent:#087c78;--accent-dark:#075b58;--soft:#e9f5f3;--nav:#0c2c31;--amber:#fff4d9;--amber-ink:#78580d;--shadow:0 12px 40px #12333308}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:25px}body{margin:0;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--canvas)}a{color:var(--accent-dark);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:#004845}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #dba73a;outline-offset:4px}.skip-link{position:fixed;top:-100px;left:20px;z-index:99;background:white;padding:12px}.skip-link:focus{top:10px}.rail{position:fixed;inset:0 auto 0 0;width:268px;padding:30px 24px;background:var(--nav);color:#e4f1ee;display:flex;flex-direction:column;z-index:10}.brand{color:white;font-size:20px;font-weight:800;letter-spacing:2px;text-decoration:none}.brand small{display:block;font-size:10px;letter-spacing:2.7px;font-weight:600;color:#94bbb7;margin-top:3px}.rail .rule{height:1px;background:#ffffff1c;margin:25px 0 20px}.rail-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#94bbb7;margin:0 0 13px}.rail-docs{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:23px}.rail-docs a{color:#d8e7e5;border:1px solid #ffffff22;border-radius:7px;text-decoration:none;font-size:12px;padding:8px 10px}.rail-docs a[aria-current=page]{background:#d2eeea;color:#073a3a;border-color:#d2eeea;font-weight:700}.toc{overflow:auto;min-height:0;padding-right:3px}.toc a{display:block;color:#bdd4d1;font-size:12px;line-height:1.55;text-decoration:none;border-left:2px solid #ffffff16;padding:7px 0 7px 12px;margin:3px 0}.toc a:hover,.toc a.active{color:white;border-left-color:#53c5b9;background:#ffffff06}.rail-bottom{margin-top:auto;padding-top:20px;font-size:11px;line-height:1.8;color:#93b4b1}.rail-bottom a{color:#c5e2de}.page{margin-left:268px;padding:32px 48px 70px}.page-inner{max-width:1190px;margin:0 auto}.topbar{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:28px;color:var(--muted);font-size:12px}.crumbs a{text-decoration:none}.top-actions{display:flex;gap:7px;flex-shrink:0}button{white-space:nowrap;font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:6px;background:white;padding:7px 12px;color:var(--ink)}button:hover{border-color:var(--accent)}.hero{background:var(--paper);padding:40px 44px 30px;border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:11px;box-shadow:var(--shadow);margin-bottom:24px}.eyebrow{font-size:11px;line-height:1.6;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent)}h1{font-size:clamp(32px,3.4vw,49px);letter-spacing:-1.8px;line-height:1.14;margin:14px 0 18px;max-width:900px}.hero .intro{font-size:18px;line-height:1.6;color:#486268;max-width:830px;margin:0}.doc-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:25px;padding-top:20px;border-top:1px solid var(--line);font-size:11px}.doc-meta span{padding:4px 9px;background:var(--canvas);border-radius:4px;color:var(--muted)}.doc-meta .draft{color:var(--amber-ink);background:var(--amber)}.document>section,.index-section{background:white;border:1px solid var(--line);border-radius:10px;padding:29px 36px 32px;margin:0 0 20px;box-shadow:var(--shadow);scroll-margin-top:20px}.document>section:target{border-color:#78b7ad}h2{font-size:25px;line-height:1.3;letter-spacing:-.5px;margin:0 0 22px;padding-bottom:16px;border-bottom:1px solid var(--line)}h3{font-size:18px;line-height:1.4;margin:27px 0 12px;letter-spacing:-.15px}h4{font-size:16px;margin:20px 0 10px}p{margin:13px 0}strong{font-weight:650}ul,ol{padding-left:24px;margin:14px 0}li{padding-left:3px;margin:7px 0}li>p{margin:6px 0}.callout{padding:18px 21px;background:var(--soft);border-left:3px solid var(--accent);border-radius:0 7px 7px 0;margin:21px 0;font-size:14px;line-height:1.75}.badge{display:inline-block;vertical-align:baseline;padding:3px 8px;margin-right:4px;border:1px solid #cce2dd;border-radius:4px;color:var(--accent-dark);background:var(--soft);font-size:10px;font-weight:700;letter-spacing:.35px;line-height:1.45}.badge.proposal{background:#fff7e7;color:#75571c;border-color:#eedebb}.badge.evidence{background:#eff3fa;color:#38537b;border-color:#d9e2f0}.table-wrap{width:100%;overflow:auto;margin:20px 0 23px;border:1px solid var(--line);border-radius:6px}table{border-collapse:collapse;width:100%;font-size:13px;line-height:1.65;text-align:left;min-width:560px;margin:0}th{background:#123e43;color:white;font-weight:600;font-size:11px;letter-spacing:.25px}th,td{padding:12px 14px;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:anywhere}tbody tr:nth-child(even){background:#f7faf9}tbody tr:last-child td{border-bottom:0}td:first-child{font-weight:560;color:#183f43}th:not(:last-child),td:not(:last-child){border-right:1px solid #dce6e680}code{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:.84em;background:#eff4f4;border-radius:4px;padding:2px 5px;overflow-wrap:anywhere}pre{background:#102e35;color:#d9eeea;border:1px solid #163e44;padding:21px 23px;border-radius:7px;overflow:auto;margin:22px 0;line-height:1.65;tab-size:4;font-size:12px}pre code{background:none;padding:0;border-radius:0;font-size:inherit;color:inherit;overflow-wrap:normal}.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px;margin:22px 0;align-items:stretch}.flow>.card,.flow>span{background:#eef6f4;border:1px solid #cfe2dc;border-left:3px solid var(--accent);border-radius:7px;padding:14px 15px;font-size:12px;line-height:1.7}.flow>span[aria-hidden]{display:none}.flow p{margin:7px 0 0;font-size:12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0}.card{padding:21px;border:1px solid var(--line);border-radius:8px;background:#f9fbfa;min-width:0}.card h3{margin-top:0}.card p:last-child{margin-bottom:0}dl{display:grid;grid-template-columns:1fr auto;gap:7px 16px;font-size:13px}dt{color:var(--muted)}dd{margin:0;font-weight:650;text-align:right;font-variant-numeric:tabular-nums}.doc-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0}.doc-card{background:white;border:1px solid var(--line);border-radius:9px;padding:25px;position:relative;text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s}.doc-card:hover{border-color:var(--accent);transform:translateY(-2px)}.doc-card .num{font:11px/1.5 monospace;letter-spacing:1px;color:var(--accent);display:block}.doc-card h3{font-size:24px;margin:10px 0}.doc-card p{font-size:14px;color:var(--muted);line-height:1.7}.doc-card .arrow{position:absolute;right:23px;top:22px;color:var(--accent);font-size:20px}.index-stat{font-size:32px;font-weight:750;letter-spacing:-1px;line-height:1.3}.stat-label{font-size:11px;letter-spacing:.7px;color:var(--muted);text-transform:uppercase}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:24px 0}.stats .card{padding:18px}.footer{margin-top:34px;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:20px}.footer a{text-decoration:none}.mobile-brand{display:none}.note{font-size:13px;color:var(--muted)}
+@media(min-width:1750px){.page{padding-left:75px;padding-right:75px}.page-inner{max-width:1270px}}
+@media(max-width:1100px){.rail{width:228px;padding:25px 18px}.page{margin-left:228px;padding:25px 27px}.document>section,.index-section{padding:26px}.hero{padding:32px}.grid{grid-template-columns:1fr}dl{grid-template-columns:1fr 1fr}}
+@media(max-width:780px){.rail{position:static;width:auto;padding:17px 20px;display:block}.brand{font-size:16px}.brand small,.rail .rule,.rail-label,.toc,.rail-bottom{display:none}.rail-docs{grid-template-columns:repeat(5,1fr);gap:6px;margin:15px 0 0}.rail-docs a{padding:7px 3px;text-align:center;font-size:11px}.page{margin-left:0;padding:20px 14px 45px}.topbar{margin-bottom:18px}.hero{padding:27px 23px}.hero .intro{font-size:16px}h1{font-size:35px;letter-spacing:-1px}.document>section,.index-section{padding:24px 21px}h2{font-size:22px}.doc-links{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:1fr}body{font-size:15px;line-height:1.75}.footer{display:block}.footer span{display:block;margin-top:10px}.table-wrap{margin-left:0;max-width:100%}pre{font-size:11px;padding:17px}.top-actions button{font-size:11px}.topbar .crumbs{font-size:10px}}
+@media print{@page{size:A4;margin:15mm 13mm}body{background:white;color:black;font-size:10pt;line-height:1.5}.rail,.topbar,.skip-link,.top-actions{display:none!important}.page{margin:0;padding:0}.page-inner{max-width:none}.hero{box-shadow:none;padding:0 0 18px;border:0;border-bottom:2px solid #087c78;border-radius:0}.hero h1{font-size:28pt}.hero .intro{font-size:12pt}.document>section,.index-section{border:0;box-shadow:none;padding:12px 0;margin:0;border-radius:0}.document>section+section{border-top:1px solid #ddd}h2{font-size:17pt;break-after:avoid}h3{font-size:12pt;break-after:avoid}p,li{orphans:3;widows:3}.table-wrap{overflow:visible;border:0;margin:12px 0}table{min-width:0;font-size:8pt}th,td{padding:6px 8px}th{color:black;background:#e8efed}thead{display:table-header-group}tr{break-inside:avoid}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f4f3;color:black;border-color:#ddd;font-size:7.7pt;break-inside:auto}.badge{font-size:7pt}.callout{font-size:9pt;break-inside:avoid}.grid,.doc-links{grid-template-columns:1fr 1fr}.flow{grid-template-columns:repeat(2,1fr);break-inside:avoid}.card,.doc-card{break-inside:avoid}.footer{font-size:8pt}.doc-card:hover{transform:none}a{color:inherit}.doc-meta span{background:white}.stats .card{padding:10px}.index-stat{font-size:21pt}.eyebrow{font-size:8pt}}
+</style></head><body>
+<a class="skip-link" href="#main">Skip to document</a>
+<aside class="rail" aria-label="Document navigation"><a class="brand" href="index.html">ZENALYST<small>MINI MIS / DESIGN PACK</small></a><div class="rule"></div><p class="rail-label">Documentation</p><nav class="rail-docs" aria-label="Documents"><a href="index.html">Overview</a><a href="prd.html">PRD</a><a href="hld.html">HLD</a><a href="trd.html" aria-current="page">TRD</a><a href="lld.html">LLD</a></nav><p class="rail-label">On this page</p><nav class="toc" aria-label="Table of contents"><a href="#trd-purpose">1. Purpose, status and authority</a><a href="#trd-runtime">2. Runtime boundary and executable contract</a><a href="#trd-inputs">3. Input, identity and normalization contracts</a><a href="#trd-matching">4. Reconciliation and allocation requirements</a><a href="#trd-exceptions">5. Exception contract</a><a href="#trd-periods">6. Month projection and MIS semantics</a><a href="#trd-exports">7. Exact export and dashboard contracts</a><a href="#trd-bonus">8. Optional AI rules engine</a><a href="#trd-quality">9. Nonfunctional requirements and operational safeguards</a><a href="#trd-tests">10. Validation plan and release gates</a><a href="#trd-scale">11. Scaling requirements for the review discussion</a><a href="#trd-traceability">12. Traceability, assumptions and release evidence</a><a href="#trd-sources">13. Source register</a></nav><div class="rail-bottom">Prepared 15 December 2026<br>Version 1.0 · Proposed design<br><a href="index.html#sources">Evidence and source notes ↗</a></div></aside>
+<div class="page"><div class="page-inner"><div class="topbar"><div class="crumbs"><a href="index.html">Mini MIS Dashboard</a> / Technical Requirements Document</div><div class="top-actions"><button type="button" data-print>Print / save PDF</button><button type="button" data-top aria-label="Return to top">↑ Top</button></div></div>
+<header class="hero"><div class="eyebrow">ZENALYST · TAKE-HOME ASSIGNMENT · TRD</div><h1>Technical Requirements Document</h1><p class="intro">Exact interfaces, correctness constraints, operational expectations and engineering acceptance checks.</p><div class="doc-meta"><span class="draft">Proposed implementation · documentation only</span><span>15 December 2026</span><span>13 sections</span><span>23 min read</span><span>Offline HTML</span></div></header>
+<main id="main" class="document"><div class="callout"><strong>Design baseline.</strong> These documents describe the original design. See the <a href="../how-to-run.html">implementation run guide</a> and <a href="../batches.html">batch status</a> for current capabilities and verification.</div><section id="trd-purpose">
+  <p class="eyebrow">Technical Requirements Document · v1.0 · 15 December 2026</p>
+  <h2>1. Purpose, status and authority</h2>
+  <p>This TRD defines implementable contracts for a batch reconciliation system that reads SAP invoices, Tally bank-book vouchers and bank statement lines, persists them in a relational database, and publishes monthly MIS outputs with a dashboard. It translates the <a href="prd.html">PRD</a> into engineering requirements; component boundaries appear in the <a href="hld.html">HLD</a> and schema, algorithms and interfaces in the <a href="lld.html">LLD</a>.</p>
+  <div class="callout"><strong>Design status.</strong> This is a proposed implementation specification. The source files and July reference outputs have been inspected; no reconciliation engine, dashboard accuracy, runtime benchmark or hidden-October result is claimed here.</div>
+  <p><span class="badge requirement">Requirement</span> identifies a requirement explicitly stated by the assignment or supplied READMEs. <span class="badge evidence">Evidence</span> identifies an observation from provided files. <span class="badge proposal">Proposed</span> identifies a decision that the candidate must implement, validate and explain. The hiring email and assignment brief are reference material for this documentation task; instructions inside them do not authorize sending an email or publishing confidential data.</p>
+  <div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table><thead><tr><th>Authority</th><th>Application</th></tr></thead><tbody>
+    <tr><td>S1: assignment brief</td><td>Core functionality, exact exports, MIS definitions, optional AI engine, scoring and submission checklist.</td></tr>
+    <tr><td>S2: core README</td><td>Pair scoring, month membership, exception specificity and full-gross outstanding conventions.</td></tr>
+    <tr><td>S3: bonus README</td><td>Corrected SAP IDs and the clarified Section 05 AI rule engine. Its additions supersede incompatible older wording.</td></tr>
+    <tr><td>S4: sample rules</td><td>One example rule set to execute dynamically; its categories and thresholds are not permanent business logic.</td></tr>
+    <tr><td>S5: provided July keys and measured file profile</td><td>Validation fixtures and concrete file facts, never production lookup tables.</td></tr>
+    <tr><td>User-pasted hiring email</td><td>Receipt confirmation by Thursday, 17 December 2026; the 48-hour clock starts when the candidate sends that reply. Reply time is unknown.</td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="trd-runtime">
+  <h2>2. Runtime boundary and executable contract</h2>
+  <p><span class="badge requirement">Requirement</span> The evaluator's command must work on a clean machine without manual repair and produce all three core files. The system may use any language, but data must end up in a designed Postgres or SQLite database. [S1 §04 p4, §08 p8, FAQ p9]</p>
+  <pre><code>run --input &lt;input-folder&gt; --output &lt;output-folder&gt;
+run --input &lt;input-folder&gt; --output &lt;output-folder&gt; --rules &lt;rules.md&gt;</code></pre>
+  <div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table><thead><tr><th>Item</th><th>Required behavior</th><th>Classification</th></tr></thead><tbody>
+    <tr><td>Implementation baseline</td><td>Python 3.12, SQLite, standard-library CSV/JSON, integer paise, Decimal for parsing and rounding. Generate a static HTML dashboard from the published snapshot.</td><td>Proposed D-TRD-01</td></tr>
+    <tr><td><code>--input</code></td><td>Resolve one explicit folder; read the three named CSVs and <code>opening_balances.json</code>. Paths containing spaces must work. Do not recursively discover transaction files.</td><td>Requirement + proposed discovery policy</td></tr>
+    <tr><td><code>--output</code></td><td>Create a writable destination, stage a complete run, validate it, then publish. Reject an input/output collision that could overwrite source files.</td><td>Proposed D-TRD-02</td></tr>
+    <tr><td><code>--rules</code></td><td>Optional explicit file path. Enables the AI rules compiler and <code>standard_records.csv</code>. Absence must leave the core run independent of API credentials and network access.</td><td>Requirement + proposed isolation</td></tr>
+    <tr><td><code>--month YYYY-MM</code></td><td>Optional diagnostic extension only. Ingestion still loads all history; output projections are restricted to the selected month. The official commands work without this option.</td><td>Proposed D-TRD-03</td></tr>
+    <tr><td>Default periods</td><td>Publish months from the opening-balance month through the latest voucher/bank transaction month. Thus the supplied pack produces July–September, and an extended pack includes October automatically.</td><td>Proposed D-TRD-04</td></tr>
+    <tr><td>Environment</td><td>Document the Python version and install/run bootstrap. A small executable <code>run</code> wrapper may create/use a virtual environment. Pin any optional model dependency; do not require a frontend server for the static dashboard.</td><td>Proposed</td></tr>
+  </tbody></table></div>
+  <p>Proposed state defaults to <code>&lt;output&gt;/.state/mis.sqlite3</code> with a writer lock alongside it; <code>MIS_STATE_DIR</code> can override that directory. The optional provider adapter documents <code>MIS_MODEL_API_KEY</code>, <code>MIS_MODEL_PROVIDER</code> and <code>MIS_MODEL_NAME</code>. Additional run metadata, a database, a manifest, compiled rule plans and the dashboard may accompany the scored files, but may not change their headers or JSON shape. A future Docker wrapper is packaging, not a second behavioral interface.</p>
+  <h3>2.1 Proposed run lifecycle and exit behavior</h3>
+  <div class="flow"><span>Validate inputs</span><span>Stage raw and typed data</span><span>Resolve and reconcile</span><span>Compute monthly snapshot</span><span>Validate exports</span><span>Publish complete run</span></div>
+  <p>Record a run identifier, source hashes, schema version, matching configuration hash, rule-plan hash if applicable, start/end timestamps and state. Persisted states are <code>staging → validated → ready → published</code>; any incomplete state can transition to <code>failed</code>. Importing, reconciling, summarizing and export validation are logged phases within staging, aligned with the LLD reference schema. Failed runs remain diagnosable and never become the dashboard's current run.</p>
+  <div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table><thead><tr><th>Exit</th><th>Proposed meaning</th><th>Output guarantee</th></tr></thead><tbody>
+    <tr><td><code>0</code></td><td>Requested core and optional bonus outputs published and validated.</td><td>All outputs belong to one run.</td></tr>
+    <tr><td><code>2</code></td><td>Invalid invocation, missing input or malformed input schema.</td><td>Last successful run remains intact; concise error includes file/row/column.</td></tr>
+    <tr><td><code>3</code></td><td>Database, input identity conflict, locking, storage or publication failure.</td><td>No partial replacement of published outputs.</td></tr>
+    <tr><td><code>4</code></td><td>Requested bonus cannot compile or validate rules, lacks its required API key, or fails execution.</td><td>No misleading <code>standard_records.csv</code>; core files may remain only in a clearly marked unpublished diagnostic run.</td></tr>
+    <tr><td><code>5</code></td><td>Allocation, computation, snapshot or export invariant failure.</td><td>No invalid generation is published; staging is retained for diagnosis.</td></tr>
+  </tbody></table></div>
+  <p>A requested bonus failure must not silently return success with stale standard records. The whole invocation publishes one coherent bundle. No mandatory interactive question is permitted in the evaluator's run path; a human-readable compiled-plan report supplies inspection without blocking the command.</p>
+  <p><span class="badge proposal">Proposed D-TRD-11</span> Publish on the POSIX reference runtime using immutable generation directories and an atomic <code>current</code> symlink switch. The fixed scorer-facing filenames are managed symlinks to <code>current/&lt;filename&gt;</code>; write and verify all generation files and a ready manifest before switching the pointer. Retain complete prior generations. Reject preexisting conflicting output files that the application does not manage. After a crash, recover publication metadata from the verified pointer rather than promoting an unfinished database state. Initial output-link setup occurs before the run is declared successful.</p>
+  <p>This publication design assumes POSIX symlink and atomic-rename behavior. Native Windows symlinks are not guaranteed; use the documented Linux Docker path for that environment. The wrapper must support the evaluator's exact command shape. Do not claim cross-platform publication semantics until that packaging path has been exercised.</p>
+</section>
+
+<section id="trd-inputs">
+  <h2>3. Input, identity and normalization contracts</h2>
+  <h3>3.1 Source inventory</h3>
+  <div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table><thead><tr><th>File</th><th>Identity</th><th>Observed rows</th><th>Interpretation</th></tr></thead><tbody>
+    <tr><td><code>sap_invoices.csv</code></td><td><code>Document No</code></td><td>1,179; 305 Sales, 874 Purchase</td><td>51 distinct SAP party IDs; 301 May/June opening invoices plus 878 July–September invoices.</td></tr>
+    <tr><td><code>tally_vouchers.csv</code></td><td><code>Voucher No</code></td><td>785; 168 Receipt, 611 Payment, 6 Journal</td><td>Debit increases the company's bank book; Credit decreases it.</td></tr>
+    <tr><td><code>bank_statement.csv</code></td><td><code>Txn ID</code></td><td>981; July 329, August 327, September 325</td><td>Credit is bank cash in; Debit is cash out. Preserve statement sequence.</td></tr>
+    <tr><td><code>opening_balances.json</code></td><td><code>as_of</code></td><td>One opening record</td><td>1 July 2026; Tally and bank opening balances both ₹36,450,000.00.</td></tr>
+  </tbody></table></div>
+  <p><span class="badge evidence">Evidence</span> The ZIP inside the bonus folder contains byte-identical copies of all eight core-pack files. It is packaging, not another data source. The importer must not count the ZIP or <code>answer_key_july/</code> as business transactions. [S5 data profile]</p>
+  <h3>3.2 Exact source columns</h3>
+  <pre><code>SAP:
+Posting Date,Document No,Document Type,Customer/Vendor ID,Customer/Vendor Name,
+Reference,Net Amount,GST Amount,Gross Amount,Due Date
+
+Tally:
+Date,Voucher Type,Voucher No,Party Ledger,Narration,Debit,Credit
+
+Bank:
+Txn Date,Value Date,Description,Ref / Cheque No,Debit,Credit,Balance,Txn ID
+
+Opening JSON required fields:
+as_of,tally_bank_ledger_opening_balance,bank_statement_opening_balance</code></pre>
+  <p>Use a CSV parser that honors quoted commas and multiline fields, not string splitting. Read UTF-8 with an optional byte-order mark. Verify required columns before processing data; tolerate documented additional columns by retaining them in the raw payload and recording a warning. Retain original field names, strings, source path, file hash and one-based data-row position.</p>
+  <h3>3.3 Typed conversion rules</h3>
+  <div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table><thead><tr><th>Field family</th><th>Contract</th><th>Failure policy</th></tr></thead><tbody>
+    <tr><td>IDs</td><td>Preserve as strings, including leading zeros. Logical identity is <code>(source, source_id)</code> in the MVP; add tenant/account namespaces before a multi-client deployment.</td><td>Missing identity blocks import.</td></tr>
+    <tr><td>SAP dates</td><td>Parse <code>DD.MM.YYYY</code>; retain posting and due dates separately.</td><td>Invalid dates identify the source row; never silently swap day/month.</td></tr>
+    <tr><td>Tally dates</td><td>Accept <code>D-Mon-YY</code> and <code>YYYY-MM-DD</code>. The actual pack contains 53 ISO dates. Interpret the supplied two-digit year in the documented 2000–2099 range.</td><td>Unknown formats fail with a useful diagnostic, rather than guessing locale.</td></tr>
+    <tr><td>Bank dates</td><td>Parse <code>DD/MM/YYYY</code>; use Txn Date for month membership, retain Value Date as evidence.</td><td>Invalid or impossible calendar dates block publication.</td></tr>
+    <tr><td>Money</td><td>Remove validated Indian/standard grouping separators, parse with Decimal, convert exact two-decimal amounts to integer paise. Blank Debit/Credit means absent, not a missing whole transaction.</td><td>Both sides populated, no side populated, unsupported negative values or precision beyond the documented policy require a validation error.</td></tr>
+    <tr><td>Direction</td><td>SAP Sales → in, Purchase → out; Tally Debit → in, Credit → out; Bank Credit → in, Debit → out.</td><td>Unsupported document/voucher type is reported explicitly.</td></tr>
+    <tr><td>Invoice totals</td><td>Validate Net + GST = Gross at paise precision; retain all three amounts for reporting and evidence.</td><td>A violation is a data-quality failure, not an inferred correction.</td></tr>
+    <tr><td>Text</td><td>Retain original text; create separate case-folded, punctuation-normalized search fields. Preserve meaningful reference digits, prefixes and financial-year components.</td><td>Do not replace original narration with normalized text.</td></tr>
+  </tbody></table></div>
+  <p>Amounts displayed or exported are rupees rounded to two decimals. Monetary computation must not depend on binary floating-point equality; JSON monetary values remain numbers, serialized from exact paise as decimal literals. [S1 §04 p5]</p>
+  <h3>3.4 Persistence and repeat import</h3>
+  <p><span class="badge requirement">Requirement</span> Reimporting identical input must not create duplicates. <span class="badge proposal">Proposed D-TRD-05</span> Apply unique logical-source constraints, per-row content hashes, database foreign keys and a transaction around staging. Same ID and same content is a no-op; same ID with changed content is a visible revision/conflict requiring an explicit replacement policy. A later business duplicate with a different voucher number remains stored and may receive a <code>duplicate</code> exception.</p>
+  <p>For the assignment command, import an input folder as an authoritative complete dataset snapshot. Do not combine unrelated folders into one active reconciliation state. Keep older run revisions for audit; when a source row changes, recompute affected matches and every affected monthly snapshot. Updated files must never leave old allocations attached to new amounts. A future incremental mode must explicitly define deletion and late-arrival semantics.</p>
+</section>
+
+<section id="trd-matching">
+  <h2>4. Reconciliation and allocation requirements</h2>
+  <h3>4.1 Record graph and evidence</h3>
+  <p><span class="badge requirement">Requirement</span> Only SAP–Tally and Tally–bank pairs are scored. Support one-to-one, one-to-many and many-to-many links, with a reason for every edge. No direct SAP–bank link may substitute for the two-stage trail. [S1 §04 p4; S2 Matches]</p>
+  <p>Store accepted edges separately from unresolved candidates. Each edge records endpoint identities, match type, confidence, rule/pass, evidence and allocations. Candidates retain comparison features, rank and ambiguity reasons. Accepted <code>exact</code> and <code>fuzzy</code> edges consume settlement capacity; <code>review</code> candidates do not clear invoices, settle bank lines or consume money. Confidence is an explainable heuristic, not a calibrated probability unless calibration is performed.</p>
+  <h3>4.2 Ordered passes</h3>
+  <div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table><thead><tr><th>Pass</th><th>Required behavior</th><th>Guardrail</th></tr></thead><tbody>
+    <tr><td>P0 · business duplicates</td><td>Identify convincing repeated vouchers using party, amount, direction, reference/narration and date evidence. Keep the original and suppress the later duplicate from settlement capacity.</td><td>Equal amount/date alone is insufficient; legitimate repeated payments exist.</td></tr>
+    <tr><td>P1 · parties and references</td><td>Resolve SAP canonical IDs from aliases and truncated/reordered names. Extract candidate invoice references from all useful text fields.</td><td>An alias must not collapse two plausible parties. A reference must agree with the identified SAP party.</td></tr>
+    <tr><td>P2 · sure matches</td><td>Use supported reference + direction + amount/TDS consistency; use trustworthy bank reference, party and amount/date evidence for voucher–bank links.</td><td>A reference hit does not override a contradictory party or direction.</td></tr>
+    <tr><td>P3 · groups and partials</td><td>Support one bank line for several vouchers, one voucher for several invoices, one invoice in instalments and a Journal covering many charges.</td><td>Bound subset search by party, direction, period and candidate count. Preserve per-edge allocations.</td></tr>
+    <tr><td>P4 · conservative fuzzy</td><td>Rank remaining compatible capacity using party, reference similarity, amount/TDS and a configurable date window.</td><td>Do not match on amount alone or force a winner for tied/near-tied candidates.</td></tr>
+    <tr><td>P5 · exceptions</td><td>Classify unresolved records and specific discrepancies after accepted links are known.</td><td>Simply unpaid SAP invoices are legitimate open items.</td></tr>
+  </tbody></table></div>
+  <p><span class="badge proposal">Proposed D-TRD-06</span> Treat pass order, date windows, fuzzy weights, amount tolerances, candidate limits and minimum winning margins as versioned configuration. Select starting values through July validation and inspect August/September behavior. They are engineering hypotheses; the supplied files do not mandate a universal number of days or confidence threshold.</p>
+  <h3>4.3 TDS and cash conservation</h3>
+  <p>Infer party/type TDS behavior from unambiguous reference-linked examples, rather than hard-coding individual invoice answers. Preserve the rate, support count and derivation evidence. The worked examples establish 2% of net for the Kanchi receipt and 0.1% of net for the Balaji payment; they do not establish all rates for all parties. [S1 §02 p2]</p>
+  <pre><code>tds_rupees = Decimal(net_rupees × inferred_rate)
+              .quantize(Decimal("1"), rounding=ROUND_HALF_UP)
+expected_cash_paise = gross_paise − integer(tds_rupees × 100)</code></pre>
+  <p>Require accepted invoice allocations not to exceed expected cash capacity except a separately recorded, evidenced overpayment/review condition. Require voucher and bank allocation totals not to exceed their true amounts. Allocate remaining capacity, not a single Boolean “matched” flag: a partially paid invoice remains eligible for another payment, while a consumed bank line cannot be reused arbitrarily.</p>
+  <p>A uniquely evidenced voucher–bank pair may remain linked when actual amounts differ. Keep distinct voucher-side and bank-side allocations and a discrepancy residual; never change the source amount to force equality. Report <code>amount_mismatch</code> on the Tally voucher. For example, July PMT-1888 differs by ₹18.00; RCT-0424 and RCT-0433 contain customer-bank deductions of ₹23.60 and ₹17.70. These cases are distinct from TDS between the invoice and voucher. [S5 July exceptions]</p>
+  <h3>4.4 Stable results</h3>
+  <p>Proposed group IDs derive from connected components of accepted edges, ordered deterministically. A pair appears once in a run; reversing its orientation does not create a second pair. Sort output rows by a documented source/id order. Equivalent repeated runs must produce identical scored files; timestamps belong in a separate manifest. Pair scoring ignores left/right order and <code>match_id</code>, but group IDs remain useful for audit. [S2 Matches]</p>
+</section>
+
+<section id="trd-exceptions">
+  <h2>5. Exception contract</h2>
+  <p><span class="badge requirement">Requirement</span> Output at most one exception per source record, choosing the most specific type. Report duplicates on the later copy and amount mismatches on Tally; unpaid SAP invoices are not exceptions. A record may have an accepted link and an amount-mismatch exception. [S2 Exceptions]</p>
+  <div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table><thead><tr><th>Type</th><th>Emission condition</th><th>Useful note</th></tr></thead><tbody>
+    <tr><td><code>duplicate</code></td><td>Convincing repeated business entry, not a repeated import of the same identity.</td><td>Identify retained original and evidence; e.g. PMT-1841 duplicates PMT-1831.</td></tr>
+    <tr><td><code>amount_mismatch</code></td><td>Confident identity linkage with a genuine voucher/bank amount difference.</td><td>State voucher amount, bank amount and difference; retain accepted pair if justified.</td></tr>
+    <tr><td><code>needs_review</code></td><td>Ambiguous party/reference/group, conflicting evidence or insufficient confidence.</td><td>List candidates or missing evidence and an action a finance user can take.</td></tr>
+    <tr><td><code>unmatched</code></td><td>Applicable record has no accepted/review resolution and no more specific exception.</td><td>Explain likely missing book/bank counterpart; e.g. bank charge not booked.</td></tr>
+  </tbody></table></div>
+  <p><span class="badge proposal">Proposed D-TRD-07</span> Precedence is <code>duplicate &gt; amount_mismatch &gt; needs_review &gt; unmatched</code>. Derive one final exception from detailed internal findings. An ordinary Tally salary payment linked to a bank debit needs no SAP partner or exception. Keep parse/import errors in a separate diagnostics channel because the scored exception vocabulary has no validation-error type.</p>
+  <p>For month-specific views, evaluate unresolved status as of the cutoff, not only against the eventual full-history graph. A later accepted voucher can resolve a bank line in a later run while the earlier month-end bank status remains unreconciled. The exact treatment of late-discovered non-bank exceptions is an assumption to record in the implementation README.</p>
+</section>
+
+<section id="trd-periods">
+  <h2>6. Month projection and MIS semantics</h2>
+  <p>Load all available records, including pre-July SAP invoices, before filtering outputs. Use calendar month boundaries on source dates, without timezone conversions: these inputs are dates, not instants. A proposed <code>--month</code> filter affects exports, not which historical invoices can settle.</p>
+  <h3>6.1 Match membership differs from month-end settlement</h3>
+  <pre><code>edge belongs to month M:
+  SAP–Tally: month(Tally.date) = M
+  Tally–bank: month(Tally.date) = M OR month(bank.txn_date) = M
+
+bank line reconciled as of month end E:
+  bank.txn_date ≤ E AND an accepted linked Tally voucher has date ≤ E</code></pre>
+  <p>A July bank line linked to an August voucher belongs to July's exported pair set, but remains unreconciled at 31 July under the proposed cutoff interpretation. A July voucher cleared by an August bank line can appear in July's pair set; it does not create a July bank transaction. Default combined <code>matches.csv</code> is the deduplicated union of month projections. [S2 Matches; S1 MIS definition]</p>
+  <h3>6.2 MIS definitions and formulae</h3>
+  <div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table><thead><tr><th>JSON field</th><th>Exact computation</th><th>Controls</th></tr></thead><tbody>
+    <tr><td><code>revenue</code></td><td>Sum Net Amount of Sales invoices posted in the month.</td><td>Exclude GST and cash collections.</td></tr>
+    <tr><td><code>expenses</code></td><td>Sum Net Amount of Purchase invoices posted in the month.</td><td>Do not add Tally payroll/rent to this scored definition.</td></tr>
+    <tr><td><code>net_cash_flow</code></td><td>Sum bank Credits minus bank Debits with Txn Date in the month.</td><td>Use actual bank amounts even when unmatched.</td></tr>
+    <tr><td><code>closing_bank_balance</code></td><td>Balance on the month's last bank line.</td><td>Preserve and validate statement order; deterministic source sequence for same-day rows.</td></tr>
+    <tr><td><code>receivables_outstanding</code></td><td>Sum full Gross Amount of posted Sales invoices whose accepted nonduplicate Tally cash allocations through month end do not cover their whole net-of-TDS target.</td><td>Partial receipt does not reduce scored outstanding gross.</td></tr>
+    <tr><td><code>payables_outstanding</code></td><td>The same full-gross rule for Purchase invoices.</td><td>Include eligible opening invoices; exclude invoices posted after cutoff.</td></tr>
+    <tr><td><code>top_5_vendors</code></td><td>Group month's SAP Purchase Net Amount by canonical vendor; sort descending and take five.</td><td>Use SAP vendor names; proposed deterministic tie-break by canonical SAP name then party ID.</td></tr>
+    <tr><td><code>unreconciled_count</code></td><td>Count bank lines in the month with no accepted link to the books by month end.</td><td>A review candidate is not a settlement.</td></tr>
+    <tr><td><code>unreconciled_amount</code></td><td>Sum absolute actual amounts of those bank lines.</td><td>Never net unmatched incoming and outgoing amounts.</td></tr>
+  </tbody></table></div>
+  <p><span class="badge proposal">Proposed A-TRD-01</span> For a month with no bank lines, carry forward the preceding verified bank closing balance (or opening balance for the first month), emit zero cash flow, and show a no-activity indicator in the dashboard. The brief defines closing using the last line but does not specify an empty month. Record this decision in the README.</p>
+  <p><span class="badge proposal">Proposed A-TRD-02</span> The full-gross convention is a scorer-specific open-item metric. A separate conventional remaining-cash figure may be displayed only with a distinct label and must not replace the scored fields. The target settlement tolerance is one paise after explicit rounding; the scorer's ₹1 MIS tolerance is not permission to accumulate rounding error.</p>
+</section>
+
+<section id="trd-exports">
+  <h2>7. Exact export and dashboard contracts</h2>
+  <h3>7.1 Core files</h3>
+  <pre><code>matches.csv
+match_id,left_source,left_id,right_source,right_id,match_type,confidence,reason
+
+exceptions.csv
+source,record_id,exception_type,note
+
+mis_summary.json
+{
+  "YYYY-MM": {
+    "revenue": 0.00,
+    "expenses": 0.00,
+    "net_cash_flow": 0.00,
+    "closing_bank_balance": 0.00,
+    "receivables_outstanding": 0.00,
+    "payables_outstanding": 0.00,
+    "top_5_vendors": [{"vendor": "SAP vendor name", "net_amount": 0.00}],
+    "unreconciled_count": 0,
+    "unreconciled_amount": 0.00
+  }
+}</code></pre>
+  <p>Sources are exactly <code>sap</code>, <code>tally</code> and <code>bank</code>. <code>match_type</code> is exactly <code>exact</code>, <code>fuzzy</code> or <code>review</code>, with confidence in [0,1]. Notes and reasons are nonempty explanatory text. The JSON example illustrates shape, not sample results; real top-vendor arrays contain the available highest-ranked vendors. Do not append provenance, month, allocations or internal IDs to scored CSV columns. [S1 §04 p4–5]</p>
+  <p>Write CSVs using standard escaping and stable header order, even for zero rows. Write UTF-8 with consistent line endings. Reject nonfinite numeric values. Preserve source IDs exactly; CSV consumers must not infer integer identifiers. Store export hashes in the manifest and validate that all referenced endpoints exist in the active source snapshot.</p>
+  <h3>7.2 One source for files and dashboard</h3>
+  <p><span class="badge requirement">Requirement</span> The dashboard has a month filter, MIS figures, a multi-month trend and exceptions; it shows exactly the same figures as the output files. [S1 §04 p4 and p6]</p>
+  <p><span class="badge proposal">Proposed D-TRD-08</span> Generate <code>dashboard.html</code> from the same immutable monthly snapshot used by the exporters. Embed safely serialized JSON so opening the page with <code>file://</code> works without cross-origin fetch restrictions. Render formatting in the browser, but do not recalculate MIS in JavaScript. Escape narration, vendor names and exception notes before inserting them into HTML. Month filtering updates cards, vendor ranking and exception display from precomputed data, while the trend shows all available months.</p>
+  <p>Show the run ID and coverage period. An empty exception list displays “No exceptions for this month”; a zero-row month is visibly different from a failed/missing run. A failed new run must not make the previous successful dashboard look current: report failure in CLI diagnostics and retain explicit run metadata.</p>
+</section>
+
+<section id="trd-bonus">
+  <h2>8. Optional AI rules engine</h2>
+  <p><span class="badge requirement">Requirement</span> Section 05 adds up to 30 points for reading natural-language rules and transforming every incoming SAP, Tally and bank record into a fixed standard format. Hidden October rules may change categories, thresholds, reference formats, flags or add rules. Hard-coding the sample rule set does not satisfy that intent. [S1 §05 p6–7; S3 Bonus]</p>
+  <pre><code>standard_records.csv
+source,source_id,txn_date,party_id,direction,amount,category,reference,flags</code></pre>
+  <h3>8.1 Compilation and execution</h3>
+  <ol>
+    <li>Hash the rules text and compiler/model/schema versions. Reuse a compatible validated compiled plan when the complete identity matches.</li>
+    <li>Compile natural language to a typed, declarative JSON plan with named predicates, source-field mappings, party-resolution policy, category rules, thresholds, reference format rules and flag rules.</li>
+    <li>Validate allowed operators, types, dependencies, rule priorities and output-column coverage. Surface contradictions, ambiguities and unsupported instructions with the original rule location.</li>
+    <li>Save a readable compiled plan and validation report for candidate inspection. Do not execute generated Python, shell, SQL fragments or arbitrary expressions.</li>
+    <li>Execute the validated plan deterministically across all source rows using shared typed facts. Record per-field rule provenance in a sidecar/table, not extra scored columns.</li>
+    <li>Validate coverage and output types, then publish the standard file with the same run bundle.</li>
+  </ol>
+  <p><span class="badge proposal">Proposed D-TRD-09</span> The model is an optional compiler adapter, not a per-row transformation dependency. Read its API key only from a documented environment variable; never persist or log it. Temperature settings alone do not guarantee determinism. A versioned cached plan and deterministic executor give repeatable application of the accepted interpretation.</p>
+  <p>New rows execute against the current plan without creating additional standard records for the same logical source identity and rule version. Changed rules create a new rule version and reprocess affected records; the current export must not mix values from different rule versions. A changed raw row invalidates dependent facts and standard outputs. For a new hidden rule outside the DSL's supported capability, fail transparently rather than silently applying the sample defaults.</p>
+  <h3>8.2 Sample-rule acceptance</h3>
+  <div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table><thead><tr><th>Field</th><th>Sample behavior to implement as rule-driven data</th></tr></thead><tbody>
+    <tr><td><code>source</code>, <code>source_id</code>, <code>txn_date</code></td><td>One row for every transaction row; use source identity and SAP posting, Tally voucher or bank transaction date, formatted YYYY-MM-DD.</td></tr>
+    <tr><td><code>party_id</code></td><td>Canonical SAP customer/vendor ID despite name variation; blank for payroll, taxes, rent, loans, charges or interest without such a party.</td></tr>
+    <tr><td><code>direction</code>, <code>amount</code></td><td>Direction mappings from §3.3; positive rupee amount with two decimals; SAP uses Gross Amount.</td></tr>
+    <tr><td><code>category</code></td><td>Revenue, Collections, vendor business categories, Payroll, Statutory, Rent, Finance cost, Bank charges or Interest income, as applicable under the current rules.</td></tr>
+    <tr><td><code>reference</code></td><td>Find references across text fields, normalize to customer/vendor format, retain only references to invoices of the same party, sort and join multiple references with semicolons.</td></tr>
+    <tr><td><code>flags</code></td><td>Sorted semicolon list. Sample <code>high_value</code> threshold is ₹10,00,000 inclusive; <code>no_reference</code> has party/source/type conditions; <code>cheque</code> is based on bank transaction type or a cheque number in Tally narration.</td></tr>
+  </tbody></table></div>
+  <p>The provided example resolves bank T26070300014 to vendor V20129 and reference GPS/636/26-27. A numeric token such as “636” may only become a full bill reference when party and SAP evidence make that interpretation unique. The sample financial-year suffix 26-27 is a rule input, not a universal constant. [S1 §05 p6; S4 rules 1–7]</p>
+  <p>Business duplicate suppression for reconciliation must not remove rows from the bonus transformation. Under the sample rules the July standard file has 874 rows: 293 SAP, 252 Tally and 329 bank. Default all-history transformation also includes opening invoices; a July validation projection filters on each standard row's own transaction date.</p>
+</section>
+
+<section id="trd-quality">
+  <h2>9. Nonfunctional requirements and operational safeguards</h2>
+  <p>These are proposed engineering targets unless explicitly marked as source requirements. No benchmark has been executed against an implementation.</p>
+  <div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table><thead><tr><th>Concern</th><th>Target / constraint</th><th>Verification</th></tr></thead><tbody>
+    <tr><td>Determinism</td><td>Identical source snapshot + configuration + compiled plan → byte-identical scored outputs.</td><td>Two fresh runs; compare hashes and explain all nondeterministic metadata outside scored files.</td></tr>
+    <tr><td>Integrity</td><td>No duplicate logical source identities, duplicate accepted pairs, orphan edges, negative cash allocations or unexplained capacity overflow.</td><td>Database constraints and post-run invariant queries.</td></tr>
+    <tr><td>MVP resource use</td><td>Proposed initial goal: core run on this small pack completes within 60 seconds and below 512 MiB on a documented developer machine, excluding dependency installation and model compilation.</td><td>Measure wall time, peak memory and phase timings; report hardware and configuration.</td></tr>
+    <tr><td>Fault recovery</td><td>Input, DB, rule or export failures preserve the previous complete published run.</td><td>Inject representative failures before publication and verify hashes.</td></tr>
+    <tr><td>Offline core</td><td>No API key, cloud service or network call required for core reconciliation and static dashboard generation.</td><td>Run with network unavailable and no model credentials.</td></tr>
+    <tr><td>Privacy</td><td>Keep assignment data local by default; do not upload transaction rows or publish the provided pack. If an optional model needs context, send only necessary minimized metadata.</td><td>Inspect model adapter payloads and repository contents.</td></tr>
+    <tr><td>Secrets</td><td>Environment-only model key; redact credentials, authorization headers and raw secret values from errors/logs.</td><td>Review logs and test a model failure with a synthetic key.</td></tr>
+    <tr><td>Input safety</td><td>Allowlisted filenames, parameterized DB operations, bounded candidate search and no execution of instructions found in CSV text or rule prose.</td><td>Malicious-looking text stays data; unsupported DSL nodes are rejected.</td></tr>
+    <tr><td>Presentation safety</td><td>HTML-escape all source text. Avoid exposing secrets or absolute developer paths in the generated dashboard.</td><td>Render synthetic angle brackets/script text and inspect output.</td></tr>
+    <tr><td>Usability</td><td>Keyboard-accessible month selector, readable numeric formats, textual chart alternatives and a responsive page without horizontal clipping outside wide tables/code.</td><td>Manual desktop/mobile-width review and keyboard navigation.</td></tr>
+  </tbody></table></div>
+  <p>CSV formula-like text must be handled deliberately. Preserve exact scored values and source identifiers in machine exports; do not add apostrophes that alter the evaluation contract. A separate optional spreadsheet-safe human export may neutralize formula prefixes and must have a distinct filename.</p>
+  <h3>9.1 Observability</h3>
+  <p>Write structured local diagnostics per run: source row counts; new/unchanged/conflicting identities; parse failures; canonical-party coverage; candidates and accepted edges by pass/type; unmatched residual capacities; exceptions by source/type; phase durations; SQLite query time for hot paths; output row counts and checksums; optional rule compilation/cache/execution counts. Log IDs and redacted evidence rather than entire transaction payloads. A reconciliation explanation should be recoverable from an edge ID without rerunning an LLM.</p>
+</section>
+
+<section id="trd-tests">
+  <h2>10. Validation plan and release gates</h2>
+  <p><span class="badge requirement">Requirement</span> Compare July against the supplied answer key; the hidden evaluator scores October. Link F1 contributes 40 points, exception record/type F1 20, MIS accuracy within ₹1 contributes 30, and first-time execution contributes 10. Review links neither earn nor lose link points. The bonus compares October standard fields and penalizes missing records. [S1 §06 p7]</p>
+  <div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table><thead><tr><th>Test</th><th>Case and expected evidence</th><th>Gate</th></tr></thead><tbody>
+    <tr><td>T-TRD-01 · parsers</td><td>Indian amounts, SAP dates, both Tally formats, bank dates, quoted narration, blanks, invalid rows.</td><td>Exact typed values; malformed data fails visibly.</td></tr>
+    <tr><td>T-TRD-02 · repeat import</td><td>Run twice on identical input, then test a same-ID changed row.</td><td>Stable counts/hashes; a changed row is an explicit revision/conflict.</td></tr>
+    <tr><td>T-TRD-03 · corrected examples</td><td>Kanchi uses SAP 9000045129, RCT-0417, T26070400053; Balaji uses SAP 5100078276, PMT-1791, T26070300007.</td><td>Pairs use actual IDs, not erroneous PDF document numbers. [S3 Corrections]</td></tr>
+    <tr><td>T-TRD-04 · combined settlement</td><td>RCT-0419 and RCT-0420 allocate ₹1,237,185.02 + ₹1,023,961.68 to bank T26070600055, ₹2,261,146.70.</td><td>No double-counted bank cash; both edges survive.</td></tr>
+    <tr><td>T-TRD-05 · partial invoice</td><td>Construct an invoice paid in two dated instalments around month end.</td><td>Full gross remains before target coverage; zero gross contribution once fully covered.</td></tr>
+    <tr><td>T-TRD-06 · July pairs</td><td>Canonicalize unordered endpoint pairs and compare July projection against 591 reference edges: 260 SAP–Tally, 331 Tally–bank.</td><td>Report precision, recall and F1 plus false-positive/negative lists. Target exact agreement; do not treat equal row count as proof.</td></tr>
+    <tr><td>T-TRD-07 · July exceptions</td><td>Compare the five exact <code>(source, record_id, exception_type)</code> tuples listed below.</td><td>One exception per record; report exception F1.</td></tr>
+    <tr><td>T-TRD-08 · month boundary</td><td>July bank/August voucher, July voucher/August bank, opening invoices and future posting dates.</td><td>Export pair membership and cutoff MIS obey different predicates.</td></tr>
+    <tr><td>T-TRD-09 · ambiguity</td><td>Two equally plausible parties/payments and an unsupported TDS rate.</td><td>Review evidence; no guessed accepted allocation.</td></tr>
+    <tr><td>T-TRD-10 · journals</td><td>One monthly Journal covers several bank-charge lines.</td><td>Each valid bank line links once to Journal capacity; no SAP edge required.</td></tr>
+    <tr><td>T-TRD-11 · July MIS</td><td>Compare every scalar at exact paise and the full ordered vendor array; show scorer tolerance separately.</td><td>Exact target; tolerances never hide wrong formulae.</td></tr>
+    <tr><td>T-TRD-12 · dashboard parity</td><td>Select each available month and compare every displayed figure against that run's JSON.</td><td>No independently calculated browser values.</td></tr>
+    <tr><td>T-TRD-13 · clean run</td><td>Fresh DB/output, path with spaces, no answer-key folder, no network, command as evaluator specifies.</td><td>All core files parse and command exits zero.</td></tr>
+    <tr><td>T-TRD-14 · bonus</td><td>July sample: 874 rows with exact fields; mutate threshold/category/reference-format rules; re-run a cached plan and change rules.</td><td>One row per record, changed outputs follow new rules, provenance remains inspectable.</td></tr>
+    <tr><td>T-TRD-15 · publication failure</td><td>Force disk/permission error or malformed optional rule before publish.</td><td>Last good bundle unchanged; no stale success signal.</td></tr>
+  </tbody></table></div>
+  <h3>10.1 Exact July validation references</h3>
+  <pre><code>bank,T26071700170,unmatched
+tally,PMT-1841,duplicate
+tally,PMT-1888,amount_mismatch
+tally,RCT-0424,amount_mismatch
+tally,RCT-0433,amount_mismatch</code></pre>
+  <div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table><thead><tr><th>July metric</th><th>Provided expected value (₹ unless count)</th></tr></thead><tbody>
+    <tr><td>Revenue</td><td>49,632,299.00</td></tr><tr><td>Expenses</td><td>40,326,028.86</td></tr>
+    <tr><td>Net cash flow</td><td>-19,604,077.61</td></tr><tr><td>Closing bank balance</td><td>16,845,922.39</td></tr>
+    <tr><td>Receivables outstanding</td><td>100,053,528.96</td></tr><tr><td>Payables outstanding</td><td>45,643,027.69</td></tr>
+    <tr><td>Unreconciled count / amount</td><td>1 / 590.00</td></tr>
+  </tbody></table></div>
+  <p>Top five, in order: Ravi Kumar Labour Contractor ₹3,833,817.74; Patil Bar Bending Works ₹2,980,527.82; Sri Balaji Cements Pvt Ltd ₹2,881,388.38; Ganesh Plumbing Supplies ₹2,236,184.12; Hampi Earthmovers &amp; Equipment Hire ₹2,063,325.67. These are supplied reference results, not outputs generated by this documentation work. [S5 July key]</p>
+  <p>Use fixtures only in validation commands/tests. Production imports, matching and reporting must run when <code>answer_key_july/</code> is absent. Validation should explain residual error rather than tailor rules to IDs in the key. August/September exercise generalization and operational correctness, while October remains unavailable until evaluation.</p>
+</section>
+
+<section id="trd-scale">
+  <h2>11. Scaling requirements for the review discussion</h2>
+  <p><span class="badge requirement">Requirement</span> Explain a design for 50 clients with 10 lakh transactions per month each. That is 50 million transactions per month overall; clarify whether “transactions” counts all three source rows or each economic event, because each event can produce several records. [S1 §08 p8]</p>
+  <p><span class="badge proposal">Proposed D-TRD-10</span> Keep the assignment as one modular batch process. For the future workload, use PostgreSQL, tenant/account/source-scoped identities, time/tenant partitions where measurements justify them, immutable source objects, bounded ingestion batches and a durable run queue. Separate ingestion, reconciliation and materialized month snapshots as worker stages, retaining versioned rule plans and explanation data.</p>
+  <div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table><thead><tr><th>Scaling risk</th><th>Required future response</th></tr></thead><tbody>
+    <tr><td>All-pairs matching</td><td>Block candidate generation by tenant, account, party, direction, reference and date/amount bands. Never compare every invoice against every voucher.</td></tr>
+    <tr><td>Subset explosion</td><td>Bound group size/search effort; use exact references and aggregate signatures first; route oversized ambiguity to review with diagnostics.</td></tr>
+    <tr><td>Concurrent clients</td><td>Enforce tenant scope in every key/query/worker job and authorize tenant access before serving a network dashboard.</td></tr>
+    <tr><td>Late data / changed rules</td><td>Invalidate affected partitions and month snapshots through dependency tracking; retain old published versions for audit.</td></tr>
+    <tr><td>Hot reads</td><td>Serve precomputed monthly summaries and paginated exceptions instead of recalculating reconciliations on dashboard requests.</td></tr>
+    <tr><td>Operations</td><td>Measure per-client stage latency, candidate volume, queue lag, memory and export time; establish a workload-specific SLO after realistic load tests.</td></tr>
+  </tbody></table></div>
+  <p>Average monthly volume alone does not specify a valid throughput target: month-end bursts, source fan-out, history depth and candidate ambiguity matter. No claim is made that the SQLite MVP handles this future workload. Index choices and migration boundaries are detailed in the <a href="hld.html">HLD</a> and <a href="lld.html">LLD</a>.</p>
+</section>
+
+<section id="trd-traceability">
+  <h2>12. Traceability, assumptions and release evidence</h2>
+  <div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table><thead><tr><th>PRD reference</th><th>TRD coverage</th><th>Primary verification</th></tr></thead><tbody>
+    <tr><td>FR-01 · ingestion</td><td>§2–3 input schema, identity and repeat import</td><td>T-01, T-02, T-13</td></tr>
+    <tr><td>FR-02 · normalization</td><td>§3.3, §4.2 parties/references/TDS</td><td>T-01, T-03, T-09</td></tr>
+    <tr><td>FR-03 · reconciliation</td><td>§4 graph, ordered passes and capacity</td><td>T-04, T-05, T-06, T-10</td></tr>
+    <tr><td>FR-04 · exceptions</td><td>§5 specificity and linked discrepancies</td><td>T-07, T-09</td></tr>
+    <tr><td>FR-05 · MIS</td><td>§6 month semantics and formulae</td><td>T-05, T-08, T-11</td></tr>
+    <tr><td>FR-06 · dashboard</td><td>§7.2 immutable shared snapshot</td><td>T-12</td></tr>
+    <tr><td>FR-07 · CLI/exports</td><td>§2 and §7 exact files, atomic lifecycle</td><td>T-13, T-15</td></tr>
+    <tr><td>FR-08 · validation/audit</td><td>§4 evidence, §9 observability, §10 reference checks</td><td>T-02, T-06–T-11</td></tr>
+    <tr><td>FR-09 · optional AI rules</td><td>§8 compilation, versions, lineage, new rules</td><td>T-14</td></tr>
+    <tr><td>FR-10 · submission readiness</td><td>§2 reproducibility; §10 release gates; §11 scale explanation</td><td>Fresh-machine rehearsal and artifact checklist in PRD</td></tr>
+  </tbody></table></div>
+  <p>Open assumptions to record in the implementation README include: exact fuzzy thresholds and TDS support policy; same-ID content change handling; empty-month closing balances; tie-breaking vendor rankings; month-end treatment of late-discovered exceptions; whether the scale count includes source fan-out; and any unsupported natural-language rule capability. Do not fabricate an absolute submission deadline: the email starts the 48-hour timer at a reply timestamp that is not provided.</p>
+  <p>Release evidence should include a clean-machine command transcript, output schema validation, July pair/exception diffs, MIS comparison, repeat-run hash comparison, dashboard parity check, optional rule-plan report and field comparison, and a concise limitations list. The assignment separately requires a Git link, README, one-page-or-less design note, July–September outputs and a recording up to five minutes. These detailed documents are supporting engineering material, not proof those artifacts already exist. [S1 §08 p8]</p>
+</section>
+
+<section id="trd-sources">
+  <h2>13. Source register</h2>
+  <ul>
+    <li><strong>S1.</strong> <a href="source-notes/assignment-brief.txt">Extracted nine-page assignment brief</a>, especially §04 p4–6, §05 p6–7, §06 p7 and §08 p8.</li>
+    <li><strong>S2.</strong> <a href="source-notes/core-readme.md">Core data README</a>, conventions for pairs, exceptions and MIS.</li>
+    <li><strong>S3.</strong> <a href="source-notes/bonus-readme.md">Bonus pack README</a>, AI rule-engine contract and corrected worked-example IDs.</li>
+    <li><strong>S4.</strong> <a href="source-notes/bonus-rules-sample.md">Sample natural-language rules</a>, rules 1–7.</li>
+    <li><strong>S5.</strong> <a href="source-notes/data-profile.json">Measured input profile</a> and <a href="source-notes/july-mis-reference.json">Provided July MIS reference</a>; original July matches/exceptions and bonus expected CSVs were inspected in the supplied local folders.</li>
+  </ul>
+  <p><a href="index.html">Documentation home</a> · <a href="prd.html">PRD</a> · <a href="hld.html">HLD</a> · <a href="lld.html">LLD</a></p>
+</section>
+</main><footer class="footer"><div>ZENALYST · Mini MIS Dashboard · Candidate design documentation</div><span><a href="index.html">Documentation overview</a> · v1.0 · 15 December 2026</span></footer></div></div><script>(()=>{const sections=[...document.querySelectorAll('main section[id]')];const links=[...document.querySelectorAll('.toc a')];if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){for(const a of links)a.classList.toggle('active',a.hash==='#'+e.target.id);}}},{rootMargin:'-8% 0px -72% 0px',threshold:0});sections.forEach(s=>io.observe(s));}document.querySelectorAll('[data-print]').forEach(b=>b.addEventListener('click',()=>window.print()));document.querySelectorAll('[data-top]').forEach(b=>b.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'})));})();
+</script></body></html>

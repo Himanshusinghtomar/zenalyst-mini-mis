@@ -1,0 +1,80 @@
+{
+  "2026-07": {
+    "closing_bank_balance": 16845922.39,
+    "expenses": 40326028.86,
+    "net_cash_flow": -19604077.61,
+    "payables_outstanding": 45643027.69,
+    "receivables_outstanding": 100053528.96,
+    "revenue": 49632299.00,
+    "top_5_vendors": [{
+        "net_amount": 3833817.74,
+        "vendor": "Ravi Kumar Labour Contractor"
+      }, {
+        "net_amount": 2980527.82,
+        "vendor": "Patil Bar Bending Works"
+      }, {
+        "net_amount": 2881388.38,
+        "vendor": "Sri Balaji Cements Pvt Ltd"
+      }, {
+        "net_amount": 2236184.12,
+        "vendor": "Ganesh Plumbing Supplies"
+      }, {
+        "net_amount": 2063325.67,
+        "vendor": "Hampi Earthmovers & Equipment Hire"
+      }],
+    "unreconciled_amount": 590.00,
+    "unreconciled_count": 1
+  },
+  "2026-08": {
+    "closing_bank_balance": 30115572.16,
+    "expenses": 38958815.11,
+    "net_cash_flow": 13269649.77,
+    "payables_outstanding": 46867001.79,
+    "receivables_outstanding": 106282003.18,
+    "revenue": 57558782.00,
+    "top_5_vendors": [{
+        "net_amount": 4931432.29,
+        "vendor": "Sri Balaji Cements Pvt Ltd"
+      }, {
+        "net_amount": 4316284.93,
+        "vendor": "Manjunath Shuttering Works"
+      }, {
+        "net_amount": 4117589.88,
+        "vendor": "Ravi Kumar Labour Contractor"
+      }, {
+        "net_amount": 2609265.23,
+        "vendor": "Vijayanagar Steel Traders"
+      }, {
+        "net_amount": 1752127.59,
+        "vendor": "Hampi Earthmovers & Equipment Hire"
+      }],
+    "unreconciled_amount": 603778.17,
+    "unreconciled_count": 3
+  },
+  "2026-09": {
+    "closing_bank_balance": 29922507.40,
+    "expenses": 37554633.21,
+    "net_cash_flow": -193064.76,
+    "payables_outstanding": 44912247.30,
+    "receivables_outstanding": 119769642.18,
+    "revenue": 50834332.00,
+    "top_5_vendors": [{
+        "net_amount": 3598584.97,
+        "vendor": "Vijayanagar Steel Traders"
+      }, {
+        "net_amount": 2877464.10,
+        "vendor": "Patil Bar Bending Works"
+      }, {
+        "net_amount": 2544633.27,
+        "vendor": "Ravi Kumar Labour Contractor"
+      }, {
+        "net_amount": 2451735.92,
+        "vendor": "Surya Electricals & Cables"
+      }, {
+        "net_amount": 2414649.34,
+        "vendor": "Annapurna Hardware Stores"
+      }],
+    "unreconciled_amount": 1199453.84,
+    "unreconciled_count": 2
+  }
+}

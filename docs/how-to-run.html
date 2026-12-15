@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zenalyst Mini MIS · How to run and review</title>
+  <style>
+    :root { --ink:#16383d; --muted:#5c7276; --teal:#087d72; --line:#d9e5e1; --bg:#f2f6f4; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:20px; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; }
+    a { color:#067366; text-underline-offset:3px; }
+    a:focus-visible,button:focus-visible { outline:3px solid #c89539; outline-offset:4px; }
+    aside { position:fixed; inset:0 auto 0 0; width:245px; background:#103238; color:#b9d4ce; padding:30px 22px; overflow:auto; }
+    .brand { color:white; font-size:18px; letter-spacing:2px; font-weight:750; text-decoration:none; }
+    aside small { display:block; letter-spacing:2px; font-size:10px; margin:5px 0 30px; }
+    nav a { display:block; text-decoration:none; color:#bdd5cf; font-size:12px; line-height:1.6; padding:9px 0 9px 11px; border-left:2px solid #ffffff16; margin:4px 0; }
+    nav a:hover { color:white; border-color:#61c9b4; }
+    main { margin-left:245px; padding:36px 38px 70px; }
+    .content { max-width:1150px; margin:auto; }
+    header,section { background:white; border:1px solid var(--line); border-radius:10px; padding:30px 34px; margin-bottom:22px; }
+    header { border-top:5px solid var(--teal); padding-top:35px; }
+    .eyebrow { color:var(--teal); font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; }
+    h1 { font-size:42px; line-height:1.15; letter-spacing:-1.4px; margin:18px 0; }
+    h2 { font-size:25px; line-height:1.35; letter-spacing:-.4px; margin:0 0 22px; padding-bottom:15px; border-bottom:1px solid var(--line); }
+    h3 { font-size:18px; margin-top:27px; }
+    p { margin:14px 0; }
+    .lead { color:var(--muted); font-size:18px; max-width:850px; }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; margin:22px 0 0; }
+    .tag { font-size:11px; background:#eaf4ef; color:#086d5f; padding:5px 9px; border-radius:5px; }
+    .note { background:#eaf5ef; border-left:3px solid var(--teal); padding:17px 21px; border-radius:0 7px 7px 0; font-size:14px; margin:22px 0; }
+    .pending { background:#fff4df; border-color:#c79639; }
+    .scroll { overflow:auto; border:1px solid var(--line); border-radius:7px; margin:20px 0; }
+    table { width:100%; min-width:600px; border-collapse:collapse; font-size:13px; line-height:1.65; }
+    th,td { padding:12px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top; overflow-wrap:anywhere; }
+    th { background:#123b3e; color:white; font-size:11px; }
+    tr:last-child td { border-bottom:0; }
+    tr:nth-child(even) { background:#f7faf8; }
+    code { background:#edf3ef; border-radius:4px; padding:2px 5px; font:.84em/1.6 "SFMono-Regular",Consolas,monospace; overflow-wrap:anywhere; }
+    pre { background:#103238; color:#dcf1e7; padding:20px 23px; border-radius:8px; overflow:auto; font-size:12px; line-height:1.7; margin:20px 0; }
+    pre code { color:inherit; background:none; padding:0; font:inherit; overflow-wrap:normal; }
+    .flow { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:23px 0; }
+    .flow div { background:#f0f7f2; border:1px solid #d4e5dc; padding:17px; border-radius:7px; font-size:13px; }
+    .flow strong { display:block; font-size:11px; letter-spacing:.7px; color:#087467; margin-bottom:7px; }
+    li { margin:8px 0; }
+    .links { display:flex; gap:18px; flex-wrap:wrap; font-size:13px; margin-top:20px; }
+    button { font:inherit; font-size:12px; border:1px solid var(--line); background:white; border-radius:6px; padding:8px 13px; cursor:pointer; }
+    footer { color:var(--muted); font-size:11px; margin-top:30px; }
+    @media(max-width:1050px) { aside{width:215px;} main{margin-left:215px;padding:25px;} .flow{grid-template-columns:1fr 1fr;} header,section{padding:26px;} }
+    @media(max-width:760px) { aside{position:static;width:100%;padding:20px;} aside small{margin-bottom:12px;} nav{display:none;} main{margin:0;padding:17px 13px 40px;} h1{font-size:33px;} h2{font-size:22px;} header,section{padding:23px;} .flow{grid-template-columns:1fr;} .lead{font-size:16px;} }
+    @media print { @page{size:A4;margin:15mm;} aside,.print{display:none;} body{background:white;font-size:10pt;} main{margin:0;padding:0;} header,section{border:0;padding:14px 0;margin:0;} h1{font-size:28pt;} h2{font-size:17pt;break-after:avoid;} h3{break-after:avoid;} pre{background:#f1f4f2;color:black;white-space:pre-wrap;overflow-wrap:anywhere;font-size:8pt;} .scroll{overflow:visible;border:0;} table{min-width:0;font-size:8pt;} th{color:black;background:#eaf1ed;} tr{break-inside:avoid;} thead{display:table-header-group;} .note{break-inside:avoid;} }
+  </style>
+</head>
+<body>
+<aside>
+  <a class="brand" href="../README.md">ZENALYST</a>
+  <small>MINI MIS / RUN GUIDE</small>
+  <nav aria-label="Contents">
+    <a href="#start">1. Start here</a><a href="#setup">2. Requirements and setup</a>
+    <a href="#data">3. Put the data in place</a><a href="#core">4. Run the core</a>
+    <a href="#ai">5. Configure the AI engine</a><a href="#bonus">6. Compile and apply rules</a>
+    <a href="#review">7. Inspect plans and lineage</a><a href="#validation">8. Verify the outputs</a>
+    <a href="#outputs">9. Files and persistence</a><a href="#docker">10. Docker</a>
+    <a href="#troubleshooting">11. Troubleshooting</a><a href="#sharing">12. Share with reviewers</a>
+  </nav>
+</aside>
+<main><div class="content">
+<header>
+  <div class="eyebrow">Candidate handover · 15 December 2026</div>
+  <h1>How to run and review<br>the Mini MIS Dashboard</h1>
+  <p class="lead">A practical guide to setup, one-command reconciliation, the optional AI rules engine, validation, and the files to share with Zenalyst.</p>
+  <div class="tags"><span class="tag">Python 3.12+</span><span class="tag">SQLite</span><span class="tag">No runtime package installation</span><span class="tag">Offline core and dashboard</span><span class="tag">NVIDIA / compatible model API</span></div>
+  <div class="links"><a href="../README.md">README</a><a href="REVIEWER_GUIDE.md">Reviewer guide</a><a href="batches.html">Batch history</a><a href="design/index.html">PRD · TRD · HLD · LLD</a><button class="print" type="button" onclick="window.print()">Print / save PDF</button></div>
+</header>
+
+<section id="start">
+<h2>1 · Start here</h2>
+<p>The core command reads SAP invoices, Tally vouchers and bank movements, stores them in a relational database, creates explainable links, flags exceptions and calculates monthly MIS. It publishes exact scorer files and a self-contained dashboard.</p>
+<div class="flow"><div><strong>01 / INPUT</strong>Four source files, plus optional written rules.</div><div><strong>02 / PROCESS</strong>Typed import, normalization, reconciliation and month-end projections.</div><div><strong>03 / PUBLISH</strong>CSV/JSON and dashboard from one immutable run.</div><div><strong>04 / REVIEW</strong>Compare July, inspect evidence, explain uncertain cases.</div></div>
+<p>The optional bonus uses a model to compile the rules once into a validated JSON plan. Applying that plan to records is deterministic and local. There is no per-row model call and no execution of generated Python or SQL.</p>
+<div class="note"><strong>Known core evidence.</strong> The supplied July key matches all 591 links, all five exceptions, every MIS figure and the ordered top-five vendor list. October is hidden. August/September outputs are generated; no answer keys were supplied for them.</div>
+<p id="live-status" class="note"><strong>Live NVIDIA verification passed:</strong> all 874 July standard records match all 7,866 expected fields exactly. A saved-plan replay produces byte-identical scored files offline. Category/threshold/reference mutations are tested locally; live changed-rule accuracy has not been measured.</p>
+</section>
+
+<section id="setup">
+<h2>2 · Requirements and setup</h2>
+<ul><li>Python 3.12 or newer on macOS or Linux. On Windows, use WSL or the Docker path because locking/publication use POSIX APIs.</li><li>The original assignment files, received separately from the assignment owner.</li><li>For a new AI compilation: internet access and a valid key for the selected provider. Core runs and applying an existing reviewed plan do not need a key.</li></ul>
+<pre><code>git clone git@github.com:Himanshusinghtomar/zenalyst-mini-mis.git
+cd zenalyst-mini-mis
+python3.12 --version
+./run --help</code></pre>
+<p>The checkout launcher sets the package path and chooses <code>python3.12</code> when available. Set <code>MIS_PYTHON=/absolute/path/to/python</code> to select another compatible interpreter. The application uses the Python standard library; package downloads are not part of a normal run.</p>
+<h3>Optional development environment</h3>
+<pre><code>python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -e '.[dev]'
+make check PYTHON=python</code></pre>
+<p>The development extra installs the pinned Ruff linter/formatter. Tests use <code>unittest</code>. GitHub Actions runs these checks without a provider key and without the confidential original transaction files.</p>
+</section>
+
+<section id="data">
+<h2>3 · Put the data in place</h2>
+<p>Keep the original input folder outside the repository. The importer reads only the named files below; it ignores answer-key folders, nested ZIPs and unrelated CSVs.</p>
+<pre><code>/path/to/Zenalyst_MIS_Assignment_Data/
+  sap_invoices.csv
+  tally_vouchers.csv
+  bank_statement.csv
+  opening_balances.json
+  answer_key_july/                 # developer validation only
+
+/path/to/1_add_to_candidate_data_folder/
+  bonus/
+    rules_sample.md
+    expected_july_standard_records.csv</code></pre>
+<div class="scroll"><table><thead><tr><th>File</th><th>Observed data</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>sap_invoices.csv</td><td>1,179 rows; 51 party IDs</td><td>Sales and purchase invoices, including 301 pre-July open invoices.</td></tr>
+<tr><td>tally_vouchers.csv</td><td>785 rows</td><td>Receipt, Payment and Journal entries. Debit is cash in.</td></tr>
+<tr><td>bank_statement.csv</td><td>981 rows</td><td>Actual movement and running balances. Credit is cash in.</td></tr>
+<tr><td>opening_balances.json</td><td>Opening date 1 July 2026</td><td>Opening book and bank balances.</td></tr>
+</tbody></table></div>
+<p>Paths containing spaces are supported. Quote paths in shell commands. Do not move the bonus ZIP into another transaction-import folder: it contains copies of the core data, not extra transactions.</p>
+<pre><code>DATA_DIR="/absolute/path/to/Zenalyst_MIS_Assignment_Data"
+RULES_FILE="/absolute/path/to/1_add_to_candidate_data_folder/bonus/rules_sample.md"</code></pre>
+</section>
+
+<section id="core">
+<h2>4 · Run the core</h2>
+<pre><code>./run --input "$DATA_DIR" --output ./outputs/core --verbose</code></pre>
+<p>A successful command ends with JSON containing <code>"status": "published"</code>. The console reports a run ID and imported/reused record counts. Rerunning the same inputs reuses source identities and revisions.</p>
+<pre><code>open ./outputs/core/dashboard.html       # macOS
+# Linux: open the same file in your browser</code></pre>
+<p>Select a reporting month to update all MIS cards, vendor rankings and exception rows. The trend uses the same published month snapshots. Exception search narrows the selected month's list. The reconciliation trace is explicitly a run-wide link list, with its own search.</p>
+<h3>Useful diagnostics</h3>
+<pre><code>./run --input "$DATA_DIR" --output ./outputs/july --month 2026-07
+./run --input "$DATA_DIR" --output ./outputs/import-check --ingest-only --verbose</code></pre>
+<p><code>--month</code> restricts projections while still loading all history. <code>--ingest-only</code> is an import diagnostic and does not claim a completed MIS publication. A normal core run never needs credentials, a model service or an answer-key folder.</p>
+</section>
+
+<section id="ai">
+<h2>5 · Configure the AI rules engine</h2>
+<p>NVIDIA is the default provider. The application uses its OpenAI-compatible Chat Completions endpoint directly over HTTPS, so the OpenAI SDK is not a runtime dependency.</p>
+<pre><code>cp .env.example .env
+chmod 600 .env
+# Edit .env locally and set your own key.
+
+MIS_MODEL_PROVIDER=nvidia
+MIS_MODEL_BASE_URL=https://integrate.api.nvidia.com/v1
+MIS_MODEL_NAME=nvidia/nemotron-3.5-super-vl-120b-a12b
+MIS_MODEL_API_KEY=YOUR_PROVIDER_KEY
+MIS_MODEL_TIMEOUT_SECONDS=180
+MIS_MODEL_MAX_TOKENS=16384</code></pre>
+<p><code>MIS_MODEL_API_KEY</code> is the environment-variable name; its value is the secret. For NVIDIA, <code>NVIDIA_API_KEY</code> is also accepted. Do not use the actual key string as the name inside <code>os.environ[...]</code>.</p>
+<div class="note"><strong>Data sent to a provider.</strong> Compiling a new plan sends the current rules text, the supported plan schema and the SAP party master (IDs, names and customer/vendor types). Invoice amounts, voucher rows and bank rows remain local. Applying a saved plan sends nothing. Select the provider according to the data-sharing permission for your environment.</div>
+<p>Configuration files are read only when explicitly passed with <code>--env-file</code>. They are parsed as data, never executed as shell scripts. Existing process environment settings take precedence. <code>.env</code>, local state and caches are excluded from Git and Docker build context.</p>
+<h3>Alternative endpoint from the supplied screenshot</h3>
+<pre><code>MIS_MODEL_PROVIDER=freeai
+MIS_MODEL_BASE_URL=https://www.freeai.com/api/v1
+MIS_MODEL_NAME=auto/coding:free
+MIS_MODEL_API_KEY=YOUR_FREEAI_KEY</code></pre>
+<p>The FreeAI configuration is supported by the generic compatible adapter and configuration tests. Its live service has not been validated here. It requires its own provider-issued key; a NVIDIA key is used only with NVIDIA. For another explicitly chosen HTTPS host, select <code>MIS_MODEL_PROVIDER=compatible</code> and provide its base URL and model.</p>
+<p>NVIDIA reference: <a href="https://docs.api.nvidia.com/nim/reference/nvidia-nemotron-3_5-super-vl-120b-a12b-infer">Chat Completions and structured output</a>. Sampling controls can reduce variation, but the saved, hashed plan is the reproducibility boundary.</p>
+</section>
+
+<section id="bonus">
+<h2>6 · Compile and apply written rules</h2>
+<pre><code>./run --env-file .env \
+  --input "$DATA_DIR" \
+  --output ./outputs/bonus \
+  --rules "$RULES_FILE" \
+  --verbose</code></pre>
+<p>Successful bonus runs publish the core files plus <code>standard_records.csv</code> and <code>compiled_rules.json</code>. Every source row is standardized, including old open SAP invoices and business-duplicate vouchers. Under the provided data, July's comparison covers 874 rows: 293 SAP, 252 Tally and 329 bank.</p>
+<pre><code>source,source_id,txn_date,party_id,direction,amount,category,reference,flags</code></pre>
+<p>The first compilation is cached by the rules content, SAP master context, provider/model, prompt fingerprint, compiler version and schema. Repeated executions reuse a matching validated plan. Changed rules or party-master context require a new compilation. Cache reuse validates the plan hash and its binding to the current inputs.</p>
+<h3>Apply an inspected plan offline</h3>
+<pre><code>./run --input "$DATA_DIR" \
+  --output ./outputs/reviewed-plan \
+  --rules "$RULES_FILE" \
+  --rules-plan ./outputs/bonus/compiled_rules.json</code></pre>
+<p>This path needs no API credential. The compiler checks that the explicit plan belongs to the current rules and SAP master, then revalidates it. Change the written rules and recompile instead of editing hashes or plan files in place.</p>
+<p>Ambiguous/contradictory rules, unsupported operations, missing vendor categories, invalid templates or stale plans stop the requested bonus run before publication. The engine does not fall back silently to the sample rules or execute generated code.</p>
+</section>
+
+<section id="review">
+<h2>7 · Inspect the plan and value lineage</h2>
+<p>Open <code>outputs/bonus/compiled_rules.json</code>. It contains provider/model identity, rules/master/plan hashes and the validated plan: source amount basis, categories, reference templates and typed flag conditions. It contains no API credential.</p>
+<p>The executor resolves normalized party/reference evidence, chooses the current plan's categories/templates, evaluates typed conditions and writes sorted semicolon-separated references and flags. Model-generated operations are limited to an allowlist of comparisons and Boolean combinations. No <code>eval</code>, arbitrary SQL or generated Python is allowed.</p>
+<p>Per-field lineage is stored in SQLite's <code>standard_record.lineage_json</code>. It records the plan hash, amount rule, party-resolution evidence, category rule path, canonical references and evaluated/matched flag IDs. The scored CSV keeps its exact nine columns; provenance does not add scoring columns.</p>
+<pre><code>sqlite3 ./outputs/bonus/.state/mis.sqlite3 \
+  'SELECT run_id, record_pk, lineage_json FROM standard_record LIMIT 3;'</code></pre>
+<p>The database retains separate run snapshots. Use the run ID from the active manifest when examining a particular publication. Business duplicates can be excluded from settlement while still retaining their standard row and lineage.</p>
+</section>
+
+<section id="validation">
+<h2>8 · Verify the results</h2>
+<h3>Unit and integration tests</h3>
+<pre><code>PYTHONPATH=src python3.12 -m unittest discover -s tests -v
+
+# Enable checks requiring the separately provided assignment data:
+MIS_TEST_DATA="$DATA_DIR" PYTHONPATH=src \
+  python3.12 -m unittest discover -s tests -v</code></pre>
+<p>Provider tests use an injected transport/fixture, so the regular test suite does not call a paid API. Tests requiring the original data are skipped when <code>MIS_TEST_DATA</code> is absent. Core replay checks copy only the four input files into a clean temporary folder and compare hashes across two runs.</p>
+<h3>Compare the core against July</h3>
+<pre><code>PYTHONPATH=src python3.12 -m mini_mis.validate \
+  --input "$DATA_DIR" \
+  --output ./outputs/core \
+  --reference "$DATA_DIR/answer_key_july" \
+  --month 2026-07 \
+  --report ./docs/evidence/july-validation.json</code></pre>
+<p>The comparator normalizes pair orientation, ignores match IDs, excludes review links from the accepted pair set, compares exceptions by source/record/type and checks MIS including the ordered vendor list. It is developer-only code; production does not import the July key.</p>
+<h3>Compare bonus fields</h3>
+<pre><code>PYTHONPATH=src python3.12 -m mini_mis.validate_rules \
+  --actual ./outputs/bonus/standard_records.csv \
+  --expected /absolute/path/to/bonus/expected_july_standard_records.csv \
+  --month 2026-07 \
+  --report ./docs/evidence/bonus-july-validation.json</code></pre>
+<p>Bonus comparison keys records by source/ID and compares all nine fields, including category, reference and flags. A correct row count alone is insufficient. Read the recorded field-difference report for any limitations.</p>
+<h3>Browser checks</h3>
+<p><code>scripts/check_dashboard.cjs</code> is an optional Playwright check. It opens the generated page offline at desktop and mobile widths, tests month-card parity and exception search, and checks overflow/JavaScript errors. It is not a production dependency.</p>
+</section>
+
+<section id="outputs">
+<h2>9 · Files, persistence and repeat runs</h2>
+<div class="scroll"><table><thead><tr><th>File</th><th>Purpose</th><th>Contract</th></tr></thead><tbody>
+<tr><td>matches.csv</td><td>Invoice→Tally and Tally→bank trace.</td><td>One row per pair, with group, type, confidence and reason.</td></tr>
+<tr><td>exceptions.csv</td><td>Actionable flagged records.</td><td>At most one most-specific exception per record.</td></tr>
+<tr><td>mis_summary.json</td><td>Monthly CFO figures.</td><td>Month keys YYYY-MM; rupee numbers rounded to two decimals.</td></tr>
+<tr><td>dashboard.html</td><td>Offline report and trace search.</td><td>Embedded data from the same snapshot; no network resources.</td></tr>
+<tr><td>standard_records.csv</td><td>Bonus standardized source records.</td><td>Exactly the nine specified columns; positive two-decimal amounts.</td></tr>
+<tr><td>compiled_rules.json</td><td>Inspectable, reusable bonus plan.</td><td>Non-secret plan and version/context hashes.</td></tr>
+<tr><td>manifest.json</td><td>Publication identity and checksums.</td><td>Run ID, source hashes, engine fingerprint and output file hashes.</td></tr>
+</tbody></table></div>
+<p>State defaults to <code>&lt;output&gt;/.state/mis.sqlite3</code>. <code>MIS_STATE_DIR</code> can relocate it. Writer locks protect both state and output resources. Changed content under an existing source ID is an explicit conflict; use a new state directory to inspect a corrected full snapshot until an in-place revision workflow is implemented.</p>
+<pre><code>outputs/core/
+  current -&gt; generations/&lt;run-id&gt;
+  matches.csv -&gt; current/matches.csv
+  exceptions.csv -&gt; current/exceptions.csv
+  mis_summary.json -&gt; current/mis_summary.json
+  dashboard.html -&gt; current/dashboard.html
+  manifest.json -&gt; current/manifest.json
+  generations/&lt;run-id&gt;/...
+  .state/mis.sqlite3</code></pre>
+<p>The publisher validates a complete staged generation before changing the active pointer. Failed imports, rule compilation or invariant checks preserve the previous publication. Existing unmanaged output files are protected. Source IDs stay strings, source row order is stored per import, and every month stores its own exception snapshot.</p>
+<p>For a completely fresh experiment, choose a new output folder. Do not edit files through the publication symlinks: that changes the supposedly immutable generation and will be detected on reuse.</p>
+</section>
+
+<section id="docker">
+<h2>10 · Optional Docker path</h2>
+<p>The Dockerfile packages the application without Python runtime package downloads. Docker execution has not been checked in the authoring environment because Docker is unavailable.</p>
+<pre><code>docker build -t zenalyst-mini-mis .
+mkdir -p outputs/docker
+
+docker run --rm --user "$(id -u):$(id -g)" \
+  -v "$DATA_DIR:/data:ro" \
+  -v "$PWD/outputs/docker:/output" \
+  zenalyst-mini-mis --input /data --output /output</code></pre>
+<p>For bonus use, add <code>--env-file .env</code> to <code>docker run</code>, mount the bonus folder read-only, and pass its container rules path. Credentials are environment settings, not baked into the image.</p>
+</section>
+
+<section id="troubleshooting">
+<h2>11 · Troubleshooting and exit codes</h2>
+<div class="scroll"><table><thead><tr><th>Symptom</th><th>Meaning / action</th></tr></thead><tbody>
+<tr><td>Python version/import error</td><td>Use Python 3.12+. Set MIS_PYTHON explicitly or activate the correct environment.</td></tr>
+<tr><td>Missing columns / invalid row</td><td>Keep the original CSV headers, quoting and amount/date formats. The error identifies the source/row.</td></tr>
+<tr><td>Bank continuity error</td><td>The statement is not in chronological order, an amount/balance is malformed, or opening metadata does not match the supplied statement.</td></tr>
+<tr><td>Changed source ID</td><td>The database already holds different content for that logical record. Use a new output/state directory for the corrected snapshot.</td></tr>
+<tr><td>Another run owns state</td><td>Wait for the active writer to finish. Do not bypass the lock or run concurrent writers against the same output.</td></tr>
+<tr><td>HTTP 401 / 403 from provider</td><td>Check the key for the selected provider locally. Credentials are never printed in the error.</td></tr>
+<tr><td>Provider timeout / rate limit</td><td>Check quota and availability. The adapter bounds retries; the previous published output is retained.</td></tr>
+<tr><td>Stale or invalid compiled plan</td><td>The current rules/master differ, the plan changed, or its operations are unsupported. Recompile the current rules and inspect diagnostics.</td></tr>
+<tr><td>Review / unmatched exceptions</td><td>These are valid financial outcomes requiring investigation, not application failures. Do not force a match merely to remove them.</td></tr>
+<tr><td>HTML shown as code on GitHub</td><td>Download/clone the repository, then open the HTML file locally in a browser.</td></tr>
+</tbody></table></div>
+<p>Exit codes: <strong>0</strong> published; <strong>2</strong> invalid input or arguments; <strong>3</strong> storage, lock or publication failure; <strong>4</strong> requested AI compilation/execution failure; <strong>5</strong> financial/output invariant failure. Read the concise stderr message and the run metadata.</p>
+</section>
+
+<section id="sharing">
+<h2>12 · What to share with reviewers</h2>
+<p>Keep the repository private while sharing the confidential assignment with its intended reviewers. Provide repository access using the GitHub account you choose; this project does not send invitations or the hiring email automatically.</p>
+<ol><li>README and this HTML run guide.</li><li>Code, behavior tests and CI configuration.</li><li>The generated July–September core outputs and recorded comparison evidence.</li><li>Bonus standard records and compiled plan when their validation is complete.</li><li>The concise design note and detailed PRD/TRD/HLD/LLD design baseline.</li><li>A candidate-owned recording up to five minutes, showing the command, dashboard and one explainable exception.</li></ol>
+<p>API credentials, the screenshot containing credentials, <code>.env</code>, local databases and caches are excluded. Original transaction inputs remain in the separately provided assignment folder. Review the outgoing file list and run the credential check before publication.</p>
+<p>Useful review starting points: <a href="../src/mini_mis/application.py">application workflow</a>, <a href="../src/mini_mis/ports.py">narrow dependency boundaries</a>, <a href="../src/mini_mis/reconcile/ledger.py">allocation conservation</a>, <a href="../src/mini_mis/reporting/monthly.py">MIS formulas</a>, <a href="../src/mini_mis/rules/compiler.py">rule compiler</a> and <a href="../src/mini_mis/rules/executor.py">deterministic executor</a>.</p>
+</section>
+<footer>Zenalyst Mini MIS · How to run and review · 15 December 2026 · Source credentials are never part of this document.</footer>
+</div></main>
+</body>
+</html>

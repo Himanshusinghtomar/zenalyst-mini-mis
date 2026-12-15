@@ -1,0 +1,67 @@
+[
+  {
+    "path": "[supplied core folder]/README.md",
+    "bytes": 3213,
+    "sha256": "6d1875df73f7657c8254e9fdf09a22b2469ed2a1e06664814a8168b59b6a5074"
+  },
+  {
+    "path": "[supplied core folder]/answer_key_july/exceptions.csv",
+    "bytes": 469,
+    "sha256": "53c96d2a0fe14b2a6082bb5d31ab88fbc95fea267ba6da69e47028f99ad45993"
+  },
+  {
+    "path": "[supplied core folder]/answer_key_july/matches.csv",
+    "bytes": 51721,
+    "sha256": "97a63718d33869cd16ed8d81533b5dc1805a455185feb4b2b508d708d2061856"
+  },
+  {
+    "path": "[supplied core folder]/answer_key_july/mis_summary.json",
+    "bytes": 826,
+    "sha256": "1f2b5a1958d1b2135508255633aeb74fd0a0a5e01c84bf5328e9d648cf5011b2"
+  },
+  {
+    "path": "[supplied core folder]/bank_statement.csv",
+    "bytes": 117116,
+    "sha256": "5ef125751afe8c5e9363baefb4dca8cabdaa96c86fcf2d184eae4c44f9b8509e"
+  },
+  {
+    "path": "[supplied core folder]/opening_balances.json",
+    "bytes": 178,
+    "sha256": "5900e1f165323ae58b9b00f4a05ebc1b6ee41f10eeb3cdc61372eb3c48f8bb49"
+  },
+  {
+    "path": "[supplied core folder]/sap_invoices.csv",
+    "bytes": 139954,
+    "sha256": "e8a74b531bbcc80cec149102aef7fb384f7dc1b013a39b5e77e0c36b755c3074"
+  },
+  {
+    "path": "[supplied core folder]/tally_vouchers.csv",
+    "bytes": 96111,
+    "sha256": "687ce3b9c362b1a1e746eb7ddd374df64ade5541574b59d4285ef7d19cf3b02d"
+  },
+  {
+    "path": "[supplied bonus folder]/README.md",
+    "bytes": 4420,
+    "sha256": "2d9961f4e9c8201a1e96e58dd8c8f26d19182c0361b255a81bbb73d8be1d7a7d"
+  },
+  {
+    "path": "[supplied bonus folder]/bonus/Zenalyst_MIS_Assignment_Data.zip",
+    "bytes": 411152,
+    "sha256": "73ab4481247d8046e191ff90980471c39932c0afcc9966dabc3a1a27e0ed5472"
+  },
+  {
+    "path": "[supplied bonus folder]/bonus/expected_july_standard_records.csv",
+    "bytes": 63728,
+    "sha256": "c9dccab15afae2dc329953439c1a035a2524c42f0f34f594b72928a2313eed95"
+  },
+  {
+    "path": "[supplied bonus folder]/bonus/rules_sample.md",
+    "bytes": 2890,
+    "sha256": "af78083f3b5ae0571fe0cd8b44d415b43a5520f8b3c5ab6de1876c7e1152197f"
+  },
+  {
+    "path": "[supplied assignment PDF]",
+    "bytes": 613811,
+    "sha256": "bad72ae261f8ee43965ca920e2062ab97c65c2053d8ade824a90ed62b3fae2cc"
+  }
+]

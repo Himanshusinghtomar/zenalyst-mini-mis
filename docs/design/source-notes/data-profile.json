@@ -1,0 +1,153 @@
+{
+  "bonus/expected_july_standard_records.csv": {
+    "path": "[supplied bonus folder]/bonus/expected_july_standard_records.csv",
+    "rows": 874,
+    "columns": [
+      "source",
+      "source_id",
+      "txn_date",
+      "party_id",
+      "direction",
+      "amount",
+      "category",
+      "reference",
+      "flags"
+    ],
+    "sources": {
+      "sap": 293,
+      "tally": 252,
+      "bank": 329
+    },
+    "categories": {
+      "Materials": 307,
+      "Logistics": 30,
+      "Subcontract": 167,
+      "Professional fees": 27,
+      "Equipment hire": 82,
+      "Revenue": 70,
+      "Bank charges": 83,
+      "Interest income": 2,
+      "Rent": 2,
+      "Statutory": 6,
+      "Finance cost": 2,
+      "Payroll": 2,
+      "Collections": 94
+    }
+  },
+  "answer_key_july/exceptions.csv": {
+    "path": "[supplied core folder]/answer_key_july/exceptions.csv",
+    "rows": 5,
+    "columns": [
+      "source",
+      "record_id",
+      "exception_type",
+      "note"
+    ]
+  },
+  "answer_key_july/matches.csv": {
+    "path": "[supplied core folder]/answer_key_july/matches.csv",
+    "rows": 591,
+    "columns": [
+      "match_id",
+      "left_source",
+      "left_id",
+      "right_source",
+      "right_id",
+      "match_type",
+      "confidence",
+      "reason"
+    ],
+    "types": {
+      "exact": 396,
+      "fuzzy": 195
+    },
+    "edge_types": {
+      "sap-tally": 260,
+      "tally-bank": 331
+    }
+  },
+  "bank_statement.csv": {
+    "path": "[supplied core folder]/bank_statement.csv",
+    "rows": 981,
+    "columns": [
+      "Txn Date",
+      "Value Date",
+      "Description",
+      "Ref / Cheque No",
+      "Debit",
+      "Credit",
+      "Balance",
+      "Txn ID"
+    ],
+    "months": {
+      "2026-07": 329,
+      "2026-08": 327,
+      "2026-09": 325
+    }
+  },
+  "sap_invoices.csv": {
+    "path": "[supplied core folder]/sap_invoices.csv",
+    "rows": 1179,
+    "columns": [
+      "Posting Date",
+      "Document No",
+      "Document Type",
+      "Customer/Vendor ID",
+      "Customer/Vendor Name",
+      "Reference",
+      "Net Amount",
+      "GST Amount",
+      "Gross Amount",
+      "Due Date"
+    ],
+    "types": {
+      "Sales": 305,
+      "Purchase": 874
+    },
+    "parties": 51,
+    "months": {
+      "2026-05": 42,
+      "2026-06": 259,
+      "2026-07": 293,
+      "2026-08": 289,
+      "2026-09": 296
+    }
+  },
+  "tally_vouchers.csv": {
+    "path": "[supplied core folder]/tally_vouchers.csv",
+    "rows": 785,
+    "columns": [
+      "Date",
+      "Voucher Type",
+      "Voucher No",
+      "Party Ledger",
+      "Narration",
+      "Debit",
+      "Credit"
+    ],
+    "types": {
+      "Receipt": 168,
+      "Payment": 611,
+      "Journal": 6
+    },
+    "months": {
+      "2026-07": 252,
+      "2026-08": 265,
+      "2026-09": 268
+    },
+    "date_formats": {
+      "D-Mon-YY": 732,
+      "YYYY-MM-DD": 53
+    }
+  },
+  "nested_zip_check": {
+    "Zenalyst_MIS_Assignment_Data/bank_statement.csv": true,
+    "Zenalyst_MIS_Assignment_Data/answer_key_july/exceptions.csv": true,
+    "Zenalyst_MIS_Assignment_Data/answer_key_july/matches.csv": true,
+    "Zenalyst_MIS_Assignment_Data/answer_key_july/mis_summary.json": true,
+    "Zenalyst_MIS_Assignment_Data/opening_balances.json": true,
+    "Zenalyst_MIS_Assignment_Data/README.md": true,
+    "Zenalyst_MIS_Assignment_Data/sap_invoices.csv": true,
+    "Zenalyst_MIS_Assignment_Data/tally_vouchers.csv": true
+  }
+}

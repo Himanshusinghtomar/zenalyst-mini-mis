@@ -1,0 +1,23 @@
+{
+  "application": "mini-mis",
+  "engine_version": "0.1.0+0eb01d744cb0",
+  "files": {
+    "dashboard.html": "91106e975aaae9f6e4ca29e50daf245c004a59764f836983b5dfad5db8eca389",
+    "exceptions.csv": "ef15eeb08e08805da9ddc8195da26664cddfff2fdab2004393a5729ebab3102d",
+    "matches.csv": "c614ae522703157a74470d9534f2e8289559bb2c1089e5eec177232f6ca8abcc",
+    "mis_summary.json": "e48de54ca41dcde4565c22c6e0901a67b69cc1498cc8e8c7e7a2d50764db245d"
+  },
+  "input_hashes": {
+    "bank_statement.csv": "5ef125751afe8c5e9363baefb4dca8cabdaa96c86fcf2d184eae4c44f9b8509e",
+    "opening_balances.json": "5900e1f165323ae58b9b00f4a05ebc1b6ee41f10eeb3cdc61372eb3c48f8bb49",
+    "sap_invoices.csv": "e8a74b531bbcc80cec149102aef7fb384f7dc1b013a39b5e77e0c36b755c3074",
+    "tally_vouchers.csv": "687ce3b9c362b1a1e746eb7ddd374df64ade5541574b59d4285ef7d19cf3b02d"
+  },
+  "months": [
+    "2026-07",
+    "2026-08",
+    "2026-09"
+  ],
+  "run_id": "8a84b852f5f147638a49bd2b1cdf01b6",
+  "schema_version": 1
+}

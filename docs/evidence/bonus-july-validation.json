@@ -1,0 +1,23 @@
+{
+  "month": "2026-07",
+  "actual_rows": 874,
+  "expected_rows": 874,
+  "exact_rows": 874,
+  "missing_records": [],
+  "extra_records": [],
+  "matching_fields": 7866,
+  "total_fields": 7866,
+  "field_accuracy": 1.0,
+  "per_field_matching_rows": {
+    "source": 874,
+    "source_id": 874,
+    "txn_date": 874,
+    "party_id": 874,
+    "direction": 874,
+    "amount": 874,
+    "category": 874,
+    "reference": 874,
+    "flags": 874
+  },
+  "differences": []
+}

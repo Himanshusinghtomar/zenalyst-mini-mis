@@ -1,0 +1,22 @@
+{
+  "2026-07/exceptions.csv": "ca8ce6799a077186e30fefd7a2d8ef606ba0e46288c06fe919fb1e7d8663e065",
+  "2026-07/matches.csv": "55f51e2125080af7fb33a5a91973fe93225d53dcd5faeb6468d35614b825b465",
+  "2026-07/mis_summary.json": "91243525b707c318e883b07e2437cd43c1d43027fbd53202fab9a2e8c5b6706d",
+  "2026-07/standard_records.csv": "b388cb28954a6d0cc4ac75265a515ce61d53e85e0cf5e7f88e92a1b7939d7c05",
+  "2026-08/exceptions.csv": "ee2443183c450d8579a3acc542c79e313dc30920eca509e97c5b51e9596d4d31",
+  "2026-08/matches.csv": "7c780ded67aaca2d4ec7c7b95a9172b9d6e9cc9e15b1c13165dc5dd0537e093c",
+  "2026-08/mis_summary.json": "9d7078bda18623f70000069d76df93de75ad7fc985d0b83cda57d7fc373fe59d",
+  "2026-08/standard_records.csv": "829135a3b35f2df05dcc4769a61f1b8f7734540d4700fcbe5d8a88821153e683",
+  "2026-09/exceptions.csv": "a2f6f1a1b4467b4826c471255bb8c86af9c1bb4e323335806ab4fe487665be1a",
+  "2026-09/matches.csv": "bb650420bf1e4155516f97db8113d4316fed5e4543cb65184970b63ac89dccfb",
+  "2026-09/mis_summary.json": "ed5597fe20091e2c64caf8a20298ae878e29ab86a1378640ebd348a80901ceee",
+  "2026-09/standard_records.csv": "31976f14cdcc9fa89b8a3f7cb3dc4f304bb96aa867a8977bd43d36c895953250",
+  "README.md": "fc7c30a82437fd60acef9307cc30397c486079d1f0b77812bf8462d7cbe91368",
+  "bonus/compiled_rules.json": "b6273ffb7c559d0a2663c94521e9ce2d36f12e88c1c64aec389da52dec70b3ae",
+  "bonus/standard_records.csv": "d4495adbc04867b9ecd18de1b72ddd1ebf58bcce61117a7d816b12bf600b0041",
+  "core/dashboard.html": "91106e975aaae9f6e4ca29e50daf245c004a59764f836983b5dfad5db8eca389",
+  "core/exceptions.csv": "ef15eeb08e08805da9ddc8195da26664cddfff2fdab2004393a5729ebab3102d",
+  "core/manifest.json": "0ecb96f06529e60854f88696535980057feda04b673b41450d7ef9bbfbd83b00",
+  "core/matches.csv": "c614ae522703157a74470d9534f2e8289559bb2c1089e5eec177232f6ca8abcc",
+  "core/mis_summary.json": "e48de54ca41dcde4565c22c6e0901a67b69cc1498cc8e8c7e7a2d50764db245d"
+}
